@@ -197,5 +197,121 @@
     "why": "It shows one way to make claims about AI-written low-level code mechanically checkable, and exactly which assumptions still need trust.",
     "action": "Read the trust boundaries before interpreting a claim of end-to-end correctness.",
     "discussion": "https://news.ycombinator.com/item?id=50953345"
+  },
+  {
+    "title": "Gemini’s Interactions API can update instructions without resetting cached context",
+    "source": "Google AI",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "published": "2026-12-03T18:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "score": 10,
+    "origin": "editorial",
+    "summary": "Google opened a public preview on December 3 that lets Gemini 4 applications update instructions or available functions partway through a session without invalidating earlier cached context. It runs through the beta Interactions API on both the Gemini API and Gemini Platform. New instructions are written as a separate system_input step, rather than replacing the original prefix or being passed off as a user message.\n\nUpdates persist across subsequent turns, and when two updates disagree, the newer one takes priority. The API records the steps in interaction history for inspection. Function tools can be added or removed, but this does not cover MCP server tools. The feature itself has no separate fee; new instructions are billed as normal input, and earlier turns remain eligible for cached rates.",
+    "action": "Keep permission checks on the server. Removing a function from the model’s menu is not a substitute for authorising requests."
+  },
+  {
+    "title": "Shopify adds translation provenance to the 2027-01 Admin API",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "published": "2026-12-17T17:00:00+00:00",
+    "url": "https://shopify.dev/changelog/posts/translations-can-record-their-source",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Shopify’s 2027-01 GraphQL Admin API adds an optional source value when apps register translations, and exposes the stored value when they read a Translation. AI means software produced it and a person did not review it; HUMAN includes both a human-written translation and machine work a person reviewed. UNKNOWN is available explicitly and is also the default when the field is omitted on the new API version.\n\nEach write replaces the previous source, so this is provenance for the current value, not an audit trail. Older API versions cannot supply the field and continue to store HUMAN on their writes. For translations that predate the change, Shopify distinguishes its own automatically generated translations from other existing entries. No migration is required.",
+    "action": "For multilingual apps, test both reviewed and unreviewed writes and read back the value in a dev store.",
+    "aliases": [
+      "https://shopify.dev/changelog/translations-can-record-their-source"
+    ]
+  },
+  {
+    "title": "Anthropic’s IPO closed at $83 after a $70–$78 roadshow range",
+    "source": "Anthropic",
+    "topic": "Industry",
+    "kind": "Discussion",
+    "published": "2026-11-10T00:00:00+00:00",
+    "url": "https://www.anthropic.com/news/ipo-close",
+    "score": 10,
+    "origin": "editorial",
+    "summary": "Anthropic opened its November 10 IPO roadshow with a proposed $70 to $78 price range and an initial 825 million-share public offering. The proposal was superseded: its shares began trading on Nasdaq as ANT on November 19, and the company reported closing the IPO on November 20 at $83 per share. The final deal comprised 1.127 billion shares after the underwriters fully exercised their option.\n\nAnthropic reported approximately $93.5 billion in gross public-offering proceeds, of which about $91.6 billion went to the company; existing shareholders sold the rest. A separate $26 billion private placement, also priced at $83 per share, included major chip and cloud firms. The combined $119.5 billion figure includes the proceeds paid to selling shareholders and is before expenses. It is not company revenue or the company’s valuation.",
+    "aliases": [
+      "https://www.anthropic.com/news/roadshow-launch"
+    ]
+  },
+  {
+    "title": "Google launches Gemini Live 1 and its simultaneous voice-and-video Duplex model",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Release",
+    "published": "2026-12-16T20:07:25+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Google introduced two real-time models on December 16. Gemini Live 1 is aimed at production voice agents and also powers Gemini Live in the mobile app. Gemini Live Duplex 1 targets interaction where both sides can overlap: it can keep listening and watching a permitted camera or screen while speaking, give brief listening cues, and distinguish some incidental sounds from a real interruption. Both models are available through AI Studio and the Live Interactions API.\n\nGoogle reports an 88.4% average for Duplex on four Full-Duplex-Bench tasks and 88.0% task completion for Live 1 on multilingual Tau-Bench Voice, versus 79.2% for its previous model. Those evaluate different behaviours, so they are not a direct comparison of the two releases. Both models support implicit caching, with Google advertising a 95% discount on cached input tokens, not on the whole session.",
+    "action": "Test interruptions and background voices with real recordings before choosing a model for phone support.",
+    "discussion": "https://news.ycombinator.com/item?id=50925298"
+  },
+  {
+    "title": "Redis confirms limited backup exposure and clears official releases",
+    "source": "Redis",
+    "topic": "Infrastructure",
+    "kind": "Action required",
+    "published": "2026-12-16T18:45:47+00:00",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Redis disclosed that a December incident exposed credentials in its development environment and led to the theft of 8.4 MB of backups from 26 entry-level databases purchased through third-party services. It says it contacted the affected owners directly. In its December 17 update Redis said its completed review found no altered or unauthorised software releases, including official containers, client libraries, modules and the Terraform provider. It also reported no production database compromise or service interruption.\n\nThe remaining customer action applies to Redis Open Source installations that use packages.redis.io: replace the old APT or RPM signing key before the next install or upgrade, following the vendor’s instructions. Redis re-signed existing packages and metadata; it says no general package rollback or reinstall is needed because of the incident.",
+    "action": "Check your package source before changing anything; Redis provides separate APT and RPM instructions in the notice.",
+    "discussion": "https://news.ycombinator.com/item?id=50923985"
+  },
+  {
+    "title": "Rachel Thomas argues AI should help people find the right problem, not just solve the given one",
+    "source": "fast.ai",
+    "topic": "Research",
+    "kind": "Deep read",
+    "published": "2026-12-16T16:23:17+00:00",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "In an essay based on her NeurIPS Education Track keynote, Rachel Thomas argues that AI tools are often built for the stage after the most consequential choice: deciding what problem to solve. She draws on older design and psychology research, including an art-school study where students who spent more time exploring possible still-life arrangements produced work judged more original. Industrial design studies she discusses found that possible solutions can change how people frame the problem in the first place.\n\nThomas distinguishes delegation, where the goal is clear enough to hand off, from collaboration, where the goal is still evolving and the human needs room to experiment. She points to small interactive steps as one design direction. The essay draws an analogy from earlier research; it does not measure whether a particular modern model improves or damages problem finding.",
+    "action": "Before delegating a fuzzy task, ask the model to lay out competing interpretations and what evidence would distinguish them.",
+    "discussion": "https://news.ycombinator.com/item?id=50921804"
+  },
+  {
+    "title": "Cloud Lab renders volumetric clouds in a browser without a build step",
+    "source": "Lovis Odin",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "published": "2026-12-16T10:14:21+00:00",
+    "url": "https://cloud-lab-lovis.vercel.app/",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Cloud Lab is a WebGL 2 demo and MIT-licensed renderer for flying through procedural clouds, changing the lighting without regenerating the formation, and examining the cloud density as a cutaway. The demo includes guided flights, independent controls for sun and camera, seeded formations and PNG export. The repository offers the renderer as JavaScript modules, shaders and a noise volume that can be hosted on a static site without runtime packages or a build step.\n\nThe render starts from a seeded shape, erodes it with three-dimensional noise and caches information about how light reaches the volume. It then integrates light along the view ray and applies post-processing. The motion is an animated field, not a fluid simulation. That makes it a useful reference for approximating a costly visual effect, not for modelling the weather.",
+    "action": "Try the cutaway and lighting controls, then compare the intermediate passes in the demo with the stages in the repository.",
+    "related": "https://github.com/lovisdotio/cloud-lab",
+    "discussion": "https://news.ycombinator.com/item?id=50917360"
+  },
+  {
+    "title": "ChatGPT adds earlier safety interventions developed with Moonshot",
+    "source": "OpenAI",
+    "topic": "Industry",
+    "kind": "Discussion",
+    "published": "2026-12-09T18:00:00+00:00",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "score": 10,
+    "origin": "editorial",
+    "summary": "OpenAI says it is rolling out new ChatGPT safety interventions developed with violence-prevention organisation Moonshot. They add in-chat warnings, the ability to end a concerning conversation, and temporary account restrictions alongside existing model refusals and account enforcement. The announcement distinguishes legitimate discussions, such as understanding a news story or asking how to stay safe, from interactions that raise concerns about harm. An ended conversation can present suggestions for obtaining real-world support.\n\nOpenAI reported that accounts with the protections enabled sent 43% fewer messages it classified as signalling a potential risk to others in its rollout comparison. That is a company-reported change in messages on the platform, not evidence that real-world violence fell by the same amount. The company said it plans to publish its first Community Safety Report in early 2027."
+  },
+  {
+    "title": "Canarics’ account of a Google Cloud suspension",
+    "source": "Canarics",
+    "topic": "Infrastructure",
+    "kind": "Discussion",
+    "published": "2026-12-17T16:45:43+00:00",
+    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "score": 9,
+    "origin": "source-only",
+    "discussion": "https://news.ycombinator.com/item?id=50938539"
   }
 ]
