@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T20:52:45+00:00",
+  "checkedAt": "2026-12-18T21:04:15+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -88,39 +88,43 @@
   ],
   "stories": [
     {
-      "id": "4c4897cedac81cde",
       "title": "Claude Code v2.1.353",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "published": "2026-12-18T20:34:55+00:00",
       "source": "Claude Code",
       "topic": "Dev tools",
       "kind": "Release",
-      "score": 8,
-      "summary": "Claude Code published version 2.1.353. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers…",
-      "discussion": "",
-      "origin": "automatic",
+      "score": 12,
+      "origin": "editorial",
+      "summary": "Claude Code 2.1.353 makes skills supplied by Model Context Protocol servers generally available. The release also changes headless JSON output: earlier_results can carry outputs from previous turns when background work causes an additional turn. Anthropic reports fixes for a fallback model leaving headless or SDK callers with an empty response, and later turns losing structured output promised by a JSON schema.\n\nInteractive users can dismiss a blocked site or command and continue to the next permission prompt. The notes also list fixes to saved edits, session resume and rewind, and HTTPS downloads in sandboxed sessions. These are changes to Claude Code itself, not claims about a new underlying model.",
+      "why": "Automated coding runners and downstream JSON parsers have the most to gain, but should tolerate the additional field.",
+      "action": "Before upgrading production jobs, rerun fixtures for background turns, model fallback, and parsing the final structured response.",
+      "id": "4c4897cedac81cde",
       "brief": true
     },
     {
-      "id": "dfe78eb2c592862a",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "title": "GitHub Copilot retires MAI-Code-1.1-Flash and Kimi K3",
+      "url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
       "published": "2026-12-18T19:18:01+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
       "kind": "Action required",
-      "score": 12,
-      "summary": "GitHub Changelog flagged a change that may affect existing users or integrations. Check the source for the affected versions, scope and dates.",
-      "excerpt": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat…",
-      "discussion": "",
-      "origin": "automatic",
+      "score": 13,
+      "origin": "editorial",
+      "summary": "GitHub’s notices put two changes on 18 December: the cloud-hosted MAI-Code-1.1-Flash retirement and Kimi K3’s retirement after it was moved off the earlier 14 December timetable. GitHub points MAI users to the current MAI Code Flash generation. It says the local build of the old MAI model is unaffected on supported Windows machines.\n\nKimi K3.1 Pro is rolling out on eligible usage-based plans, not annual plans still using premium requests. Business and Enterprise administrators must enable it before teammates can select it. That means GitHub recommending a replacement does not guarantee that every seat can use it.",
+      "why": "Tools that pin a model in config or documentation can fail after a provider changes its catalogue, even though the rest of Copilot is still working.",
+      "action": "Audit explicit model settings and test replacements on the plan and organisation policy you actually use.",
+      "related": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "aliases": [
+        "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026"
+      ],
+      "id": "dd0bb69b1262260e",
       "brief": true
     },
     {
-      "id": "808fdc0857f1583e",
+      "id": "97b2d4b858f48072",
       "title": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "url": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
       "published": "2026-12-18T18:58:43+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -133,39 +137,9 @@
       "brief": false
     },
     {
-      "id": "9682c94f8f63c69d",
-      "title": "rust-v0.180.0-alpha.8",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-      "published": "2026-12-18T17:57:32+00:00",
-      "source": "OpenAI Codex",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 8,
-      "summary": "OpenAI Codex published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Release 0.180.0-alpha.8",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": true
-    },
-    {
-      "id": "f897ccc678125540",
-      "title": "OpenAI Codex 0.180.0-alpha.7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
-      "published": "2026-12-18T17:40:55+00:00",
-      "source": "OpenAI Codex",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 8,
-      "summary": "OpenAI Codex published version 0.180.0-alpha.7. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "Release 0.180.0-alpha.7",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "4fa8e364d099e638",
+      "id": "121106b69782a68e",
       "title": "write_market_metafields scope restricted to app-owned market metafields",
-      "url": "https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields",
+      "url": "https://shopify.dev/changelog/posts/write_market_metafields-scope-restricted-to-app-owned-market-metafields",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -178,9 +152,9 @@
       "brief": false
     },
     {
-      "id": "972057246e1101e7",
+      "id": "f1b8e9b9051bf20e",
       "title": "Added `updatedAt` field to `InventoryTransfer`, `InventoryShipment`, and `InventoryCount`",
-      "url": "https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount",
+      "url": "https://shopify.dev/changelog/posts/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -193,9 +167,9 @@
       "brief": false
     },
     {
-      "id": "92579b03c800e766",
+      "id": "0a1a470847c21579",
       "title": "REST Admin API fulfillment responses will require protected customer data access for customer fields",
-      "url": "https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields",
+      "url": "https://shopify.dev/changelog/posts/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -208,9 +182,9 @@
       "brief": false
     },
     {
-      "id": "443bb2fcdaa60f9a",
+      "id": "81d79f7d66db5fe4",
       "title": "Record inventory counts and track stock by bin",
-      "url": "https://shopify.dev/changelog/record-inventory-counts-and-track-stock-by-bin",
+      "url": "https://shopify.dev/changelog/posts/record-inventory-counts-and-track-stock-by-bin",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -223,9 +197,9 @@
       "brief": false
     },
     {
-      "id": "73a502ff08af3c12",
+      "id": "11f19b7289b11e0f",
       "title": "Adding idempotency for `returnCreate`, `returnProcess`, and `returnRequest` mutations",
-      "url": "https://shopify.dev/changelog/adding-idempotency-for-returns-mutations",
+      "url": "https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -238,24 +212,29 @@
       "brief": false
     },
     {
-      "id": "bbc9f70e777a5d3f",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "title": "Gemini Helium replaces Hydrogen for high-volume tasks",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
       "published": "2026-12-18T16:33:12+00:00",
-      "source": "Hacker News",
+      "source": "Google AI",
       "topic": "AI models",
-      "kind": "Discussion",
-      "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "kind": "Release",
+      "score": 13,
+      "origin": "editorial",
+      "summary": "Google released gemini-helium on free and paid Gemini API and AI Studio tiers as the successor to Gemini 4 Hydrogen. It is aimed at jobs that run repeatedly: extraction, classification, code edits and parallel workers. Its maximum context is one million tokens, but the default per-request context is 64,000. HIGH is the default thinking setting; MINIMAL is an option for lower latency.\n\nVideo automatically routes between short-clip processing and selective sampling of longer recordings. PDFs default to page images alone; if your pipeline relies on the embedded text layer, explicitly request it. Google reports matching Hydrogen’s best aggregate intelligence result with over 40% fewer output tokens at the default setting. That is a vendor measurement, not a cost guarantee for every job.",
+      "why": "For a merchant workflow that does thousands of small jobs, a worker that is cheaper per correct result may matter more than a flagship model upgrade.",
+      "action": "Retest saved PDFs, long videos and structured extraction examples before changing defaults.",
+      "related": "https://aistudio.google.com/docs/changelog#12-18-2026",
       "discussion": "https://news.ycombinator.com/item?id=50953587",
-      "origin": "automatic",
+      "aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+      ],
+      "id": "8d09cdaec4275607",
       "brief": true
     },
     {
-      "id": "892416800e4edc3c",
+      "id": "532d7cb08d48d442",
       "title": "Merchant organization custom apps are now paused after 180 days of no activity",
-      "url": "https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
+      "url": "https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
       "published": "2026-12-18T16:30:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -266,21 +245,6 @@
       "discussion": "",
       "origin": "automatic",
       "brief": false
-    },
-    {
-      "id": "496e24f305498e1d",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "published": "2026-12-18T16:15:01+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
-      "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
-      "discussion": "https://news.ycombinator.com/item?id=50953345",
-      "origin": "automatic",
-      "brief": true
     },
     {
       "id": "4f3661a595576792",
@@ -298,9 +262,9 @@
       "brief": false
     },
     {
-      "id": "b625d908c2d8f99d",
+      "id": "1bf1b70a571487bc",
       "title": "AI Scan adds alerts for weak and classical cryptography",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "url": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
       "published": "2026-12-18T13:37:18+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -313,9 +277,9 @@
       "brief": false
     },
     {
-      "id": "3869b80349c8dd10",
+      "id": "72be13365bf738a6",
       "title": "Separate policy for Copilot in GitHub Mobile",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "url": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "published": "2026-12-18T13:32:36+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -329,16 +293,16 @@
     },
     {
       "title": "GPT-Live-1.2 adds simultaneous voice and video",
-      "published": "2026-12-18T12:00:00+00:00",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T12:00:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Release",
       "score": 14,
       "origin": "editorial",
-      "summary": "OpenAI added live visual input to its voice model. It can keep processing audio and video during a conversation; developers can use the capability through the API, and ChatGPT supports camera and screen sharing on mobile.",
-      "why": "A warehouse assistant could walk an operator through an unfamiliar screen without asking them to stop and send screenshots. That changes the interaction, but doesn’t solve accuracy or data-access constraints.",
-      "action": "If you prototype it, measure whether it follows the right screen state under interruptions. OpenAI notes that small text and quick movements can still be missed.",
+      "summary": "GPT-Live-1.2 follows live camera or screen input while it listens and talks. The practical difference is that a conversation can continue while you point at a device, move through a menu, or share progress. It is the default voice model for paid ChatGPT tiers from Plus upward, with mobile camera and screen sharing; Free and Go use the Quip voice variant. The API also exposes live video and an eagerness control for how readily the assistant speaks.\n\nOpenAI says the model led or tied on four of its five video tests. That is not a promise it will read fine print, follow quick motion, or know when you’ve finished a step. Those are explicit limitations.",
+      "why": "Live visual troubleshooting is a better fit than silently checking that physical work was done correctly.",
+      "action": "Test actual footage, small labels and interrupted instructions. Ask the operator to confirm critical steps.",
       "related": "https://developers.openai.com/api/docs/guides/realtime/",
       "id": "59a3bc9939b05d6b",
       "discussion": "https://news.ycombinator.com/item?id=50953208",
@@ -358,36 +322,6 @@
       "discussion": "",
       "origin": "automatic",
       "brief": false
-    },
-    {
-      "id": "97a202c3112bb658",
-      "title": "rust-v0.180.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
-      "published": "2026-12-18T11:00:59+00:00",
-      "source": "OpenAI Codex",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 8,
-      "summary": "OpenAI Codex published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Release 0.180.0-alpha.6",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "259b49d0f833a9c1",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "published": "2026-12-18T08:44:07+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
-      "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
-      "discussion": "https://news.ycombinator.com/item?id=50948647",
-      "origin": "automatic",
-      "brief": true
     },
     {
       "id": "0a47a8499f4a4b0c",
@@ -450,39 +384,9 @@
       "brief": false
     },
     {
-      "id": "010a610dd4131fb9",
-      "title": "OpenAI Codex 0.180.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
-      "published": "2026-12-18T04:24:19+00:00",
-      "source": "OpenAI Codex",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 8,
-      "summary": "OpenAI Codex published version 0.180.0-alpha.5. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "Release 0.180.0-alpha.5",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "9acf4336e462fd99",
-      "title": "OpenAI Codex 0.180.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
-      "published": "2026-12-18T04:12:45+00:00",
-      "source": "OpenAI Codex",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 8,
-      "summary": "OpenAI Codex published version 0.180.0-alpha.4. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "Release 0.180.0-alpha.4",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "71b662a530543c98",
+      "id": "3673ac648f52ee96",
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "url": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "published": "2026-12-18T00:58:37+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -495,9 +399,9 @@
       "brief": false
     },
     {
-      "id": "c95c04a9321362be",
+      "id": "9191af4e6d78589d",
       "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "url": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
       "published": "2026-12-18T00:46:43+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -571,38 +475,24 @@
     },
     {
       "title": "A coding agent built a terrain comparison worth inspecting",
-      "published": "2026-12-17T22:32:00+00:00",
       "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "published": "2026-12-17T22:32:00+00:00",
       "source": "Simon Willison",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 9,
       "origin": "editorial",
-      "summary": "Simon Willison used GPT-6.3 Astra to build a visual comparison of British mountain terrain and the Grand Canyon, testing whether the Brecon Beacons would fit when the terrain was inverted.",
-      "why": "The interesting part isn’t that an agent produced a UI. It’s the concrete question, inspectable output and prompts that let you evaluate the workflow.",
-      "action": "Read the linked prompts alongside the demo and ask which steps could be independently checked.",
+      "summary": "Simon Willison used GPT-6.3 Astra to build an interactive geometric test of whether UK mountain ranges would fit inside part of the Grand Canyon. The viewer compares ten mapped terrain outlines, upright or inverted, against two rim heights. A block fits only if its top lies below the chosen rim and the block does not intersect the canyon. In the demo the Brecon Beacons fit when inverted.\n\nThe underlying comparison uses a 32 by 24 km area near Phantom Ranch, not the whole canyon. It does not check stability or promise accuracy at tiny clearances. The demo and linked build prompts are useful even if you do not care about the geography.",
+      "why": "It is a useful example of an agent-assisted build that can be inspected. The question, data and definition of success are explicit, so a convincing-looking visual is not the only output.",
+      "action": "Open the interactive demo and vary the rim reference. Look at which geometry checks could be reproduced independently.",
+      "related": "https://tools.simonwillison.net/fits-in-grand-canyon",
       "id": "872a8b929c87769b",
       "brief": true
     },
     {
-      "id": "c9857b2e3eace077",
-      "title": "Important security updates released for Shopify’s official app packages",
-      "url": "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages",
-      "published": "2026-12-17T22:20:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Release",
-      "score": 9,
-      "summary": "Shopify Dev published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "We've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": true
-    },
-    {
-      "id": "66f996b9100e698a",
+      "id": "1bf31a400008c4c0",
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "url": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "published": "2026-12-17T21:38:38+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -630,9 +520,9 @@
       "brief": false
     },
     {
-      "id": "142053e0b61b2732",
+      "id": "c140b89a6ca11036",
       "title": "Introducing Partner Health for all partners",
-      "url": "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard",
+      "url": "https://shopify.dev/changelog/posts/introducing-partner-health-in-the-dev-dashboard",
       "published": "2026-12-17T20:30:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -658,6 +548,22 @@
       "discussion": "",
       "origin": "automatic",
       "brief": false
+    },
+    {
+      "title": "Rattle explores formally checked contracts for AI-written code",
+      "url": "https://github.com/anthropics/rattle",
+      "published": "2026-12-17T18:59:25+00:00",
+      "source": "Anthropic Releases",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 11,
+      "origin": "editorial",
+      "summary": "Rattle is an Anthropic research-preview language with Rust-like syntax. Programmers can attach preconditions and postconditions to functions. The toolchain proves contracts over the compiler’s intermediate form and checks that verified backends preserve those semantics against a model of an x86-64 Linux executable. Its demos include a small verified compiler, decompression and a ray tracer.\n\nThe front end that translates source into the intermediate form is trusted rather than formally proved. Processor and Linux models are tested against reality, not proved to match it, and there are no timing or side-channel guarantees. Anthropic describes the repo as unaudited and unmaintained. This is not a drop-in Rust replacement.",
+      "why": "It shows one way to make claims about AI-written low-level code mechanically checkable, and exactly which assumptions still need trust.",
+      "action": "Read the trust boundaries before interpreting a claim of end-to-end correctness.",
+      "discussion": "https://news.ycombinator.com/item?id=50953345",
+      "id": "496e24f305498e1d",
+      "brief": true
     },
     {
       "id": "8e7b1ebc00f5ca21",
@@ -690,9 +596,9 @@
       "brief": false
     },
     {
-      "id": "274b5567c95a22e2",
+      "id": "f8cc91a6207ada03",
       "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "url": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
       "published": "2026-12-17T17:45:23+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
@@ -765,24 +671,9 @@
       "brief": false
     },
     {
-      "id": "34b5c78da4b72cc6",
-      "title": "Shopify Functions cart input corrects discount allocations and fixed-amount values in API version 2027-04",
-      "url": "https://shopify.dev/changelog/functions-cart-input-corrected-discounts-2027-04",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Release",
-      "score": 9,
-      "summary": "Shopify Dev published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "As of API version 2027-04, the Shopify Functions cart input gives correct discount data for bundle lines, split lines, and…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "3047fb0ddf85a85b",
+      "id": "5a5b22f046bbb23c",
       "title": "Manage Events subscriptions for individual shops",
-      "url": "https://shopify.dev/changelog/manage-events-subscriptions-for-individual-shops",
+      "url": "https://shopify.dev/changelog/posts/manage-events-subscriptions-for-individual-shops",
       "published": "2026-12-17T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -795,9 +686,9 @@
       "brief": false
     },
     {
-      "id": "194b8a405340ad9f",
+      "id": "90be5862f792aa8e",
       "title": "Translations can record their source in API version 2027-01",
-      "url": "https://shopify.dev/changelog/translations-can-record-their-source",
+      "url": "https://shopify.dev/changelog/posts/translations-can-record-their-source",
       "published": "2026-12-17T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -810,9 +701,9 @@
       "brief": false
     },
     {
-      "id": "de2542b8a8aaf237",
+      "id": "bca9c45365970d09",
       "title": "New GraphQL Admin API mutations to edit individual draft order line items",
-      "url": "https://shopify.dev/changelog/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items",
+      "url": "https://shopify.dev/changelog/posts/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items",
       "published": "2026-12-17T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -825,9 +716,9 @@
       "brief": false
     },
     {
-      "id": "ce9079491a0491fb",
+      "id": "b963ab94a62057e4",
       "title": "`orderCreate` and REST `POST /orders` require `write_customers` to update an existing customer",
-      "url": "https://shopify.dev/changelog/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert",
+      "url": "https://shopify.dev/changelog/posts/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert",
       "published": "2026-12-17T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -840,9 +731,9 @@
       "brief": false
     },
     {
-      "id": "91345595185071ca",
+      "id": "8723581daa2d554d",
       "title": "Read and set channel mapping rules with the GraphQL Admin API",
-      "url": "https://shopify.dev/changelog/read-and-set-channel-mapping-rules-with-the-graphql-admin-api",
+      "url": "https://shopify.dev/changelog/posts/read-and-set-channel-mapping-rules-with-the-graphql-admin-api",
       "published": "2026-12-17T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -900,32 +791,49 @@
       "brief": false
     },
     {
-      "title": "Shopify patches official JavaScript app packages",
+      "title": "Why AI benchmark rankings don’t settle which model to use",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
       "published": "2026-12-17T12:00:00+00:00",
+      "source": "Hamel Husain & Antaripa Saha",
+      "topic": "Research",
+      "kind": "Deep read",
+      "score": 12,
+      "origin": "editorial",
+      "summary": "Hamel Husain and Antaripa Saha argue that public AI benchmarks can help shortlist models, but shouldn’t decide which one you ship. They inspect task logs across coding, computer use, retrieval and knowledge-work tests. They point to cases where a supposedly open-ended coding exercise supplied detailed implementation requirements, and where graders rejected valid outputs. Neither problem is visible in an aggregate ranking.\n\nThey also point to an evaluation of LiveMCPBench where the same agent and judge scored from 58% to 77% over 23 runs. That spread isn’t a claim about all benchmarks. It’s a reminder to account for task and judge variability before reading too much into a narrow lead.",
+      "why": "A leaderboard gap can disappear on real workflows, before factoring in cost, response time or consequences of errors.",
+      "action": "Inspect a few individual failures, then compare models over repeated runs of representative private examples.",
+      "related": "https://epoch.ai/data/benchmark-reviews-documentation/included-benchmarks",
+      "discussion": "https://news.ycombinator.com/item?id=50948647",
+      "id": "259b49d0f833a9c1",
+      "brief": true
+    },
+    {
+      "title": "Shopify patches official JavaScript app packages",
       "url": "https://shopify.dev/changelog/posts/important-security-updates-released-for-shopify-s-official-app-packages",
+      "published": "2026-12-17T12:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Action required",
       "score": 17,
       "origin": "editorial",
-      "summary": "Shopify published fixes across several official app packages, including its Node API library, Remix and React Router app packages, and Redis session storage.",
-      "why": "A maintained storefront theme and the dependencies of a separately deployed Shopify app are different things. This change is worth checking in the apps you maintain.",
-      "action": "Compare lockfiles against Shopify’s fixed versions, update affected packages and run your normal authentication and session smoke tests before release.",
+      "summary": "Shopify shipped security fixes for its official JavaScript, Ruby, PHP and Python app libraries. The patched JavaScript versions announced are shopify-api 15.1.5, shopify-app-remix 6.0.9, shopify-app-react-router 4.0.7, shopify-app-express 8.0.9 and shopify-app-session-storage-redis 9.0.0. They all use the @shopify/ package scope. Ruby fixes ship in shopify_api 16.4.2 and shopify_app 23.0.6; the PHP and Python app libraries both have a 1.2.0 update.\n\nShopify describes three of the advisories affecting the Ruby API library as critical and lists medium-severity issues across the wider set. A theme-only project does not have the same exposure as a separately deployed app; check what is actually running.",
+      "why": "A version in package.json is not necessarily the version currently deployed. Prioritise client-facing apps and check the lockfile and deployed image.",
+      "action": "Patch affected versions and run your normal authentication, session, proxy and webhook checks where those features are used.",
       "id": "43ad5750f55f7877",
       "brief": true
     },
     {
       "title": "Shopify corrects cart discount inputs for Functions",
-      "published": "2026-12-17T12:00:00+00:00",
       "url": "https://shopify.dev/changelog/posts/functions-cart-input-corrected-discounts-2027-04",
+      "published": "2026-12-17T12:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Action required",
       "score": 13,
       "origin": "editorial",
-      "summary": "Shopify documented corrected discount allocation and fixed-amount input values in the 2027-04 API version for Shopify Functions.",
-      "why": "Custom discount or cart rules may have worked around the old input values. Those workarounds are worth reviewing when you upgrade.",
-      "action": "Include a real discounted cart in your upgrade tests and check the values your Function receives as well as the resulting totals.",
+      "summary": "Shopify is changing three values surfaced to Functions in 2027-04 and unstable. Bundle lines will report the discounts allocated to their components rather than an empty list. A line split at checkout will carry only its own discount allocation instead of repeating the original line’s allocation. Fixed discount MoneyV2.amount values will use ordinary currency units rather than numbers 100 times too small.\n\nThis affects Functions reading CartLine.discountAllocations or DiscountApplication.value. Cart Transform and Fulfilment Constraints are excluded because their discount lists remain empty. Version 2027-01 and earlier keep the old behaviour. The target public version is April 2027; test on the release candidate first if the change affects you.",
+      "why": "A workaround that corrected the old input can produce a new error as soon as the API version is upgraded.",
+      "action": "Pair the version bump with removing affected workarounds. Test bundles, split quantities and fixed discounts against actual checkout totals.",
       "id": "03295cefc443f129",
       "brief": true
     },
@@ -1170,24 +1078,24 @@
       "brief": false
     },
     {
-      "id": "933d11b731c4abda",
-      "title": "`collection_type` query filter deprecated",
-      "url": "https://shopify.dev/changelog/collection-type-is-deprecated",
+      "title": "Shopify deprecates the collection_type filter",
+      "url": "https://shopify.dev/changelog/posts/collection-type-is-deprecated",
       "published": "2026-12-16T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Action required",
       "score": 12,
-      "summary": "Shopify Dev flagged a change that may affect existing users or integrations. Check the source for the affected versions, scope and dates.",
-      "excerpt": "As of API version 2027-01, collection_type is deprecated in the Admin GraphQL API, the Storefront API and the REST Admin…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "From API version 2027-01, Shopify deprecates collection_type filters because collections may contain both products selected by rules and products added by hand. In the GraphQL Admin API, it affects collections, collectionsCount, Product.collections and Shop.collections. Storefront API collection search is also affected. In REST, Shopify deprecated the Collection field that reports custom or smart.\n\nExisting queries continue to run and Shopify gives no removal date. Other search terms such as title are unaffected. The practical problem starts before removal: a binary filter does not capture how a hybrid collection is built, even if the request still succeeds.",
+      "why": "Look for this in merchandising apps, feed builders and admin reports that distinguish collections by their source.",
+      "action": "Find the field and filter in code and saved queries. Replace the assumption with the conditions the feature actually needs, then test with a manually adjusted rule-based collection.",
+      "id": "4fa379dd279e5d25",
       "brief": true
     },
     {
-      "id": "f99152852f446c2e",
+      "id": "497cf2b3deebecc5",
       "title": "New STORE_CREDIT_PAYMENT_FAILED error code for subscription billing attempts",
-      "url": "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts",
+      "url": "https://shopify.dev/changelog/posts/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts",
       "published": "2026-12-16T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -1200,9 +1108,9 @@
       "brief": false
     },
     {
-      "id": "0bbdbd4fc6b3b2b9",
+      "id": "eba8b3beb1e3c7a3",
       "title": "Function-backed Admin API objects now share consistent function references",
-      "url": "https://shopify.dev/changelog/function-backed-admin-api-objects-now-share-consistent-function-references",
+      "url": "https://shopify.dev/changelog/posts/function-backed-admin-api-objects-now-share-consistent-function-references",
       "published": "2026-12-16T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -1215,9 +1123,9 @@
       "brief": false
     },
     {
-      "id": "8c0f67eb83b12c60",
+      "id": "3556f973e022c81d",
       "title": "REST Admin API draft order create, update and complete now redact protected customer data",
-      "url": "https://shopify.dev/changelog/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data",
+      "url": "https://shopify.dev/changelog/posts/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data",
       "published": "2026-12-16T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -1320,9 +1228,9 @@
       "brief": false
     },
     {
-      "id": "e28abdcf12598f2a",
+      "id": "3cef9ca62357ef74",
       "title": "ShopifyQL `sessions` queries now include server-side-only sessions",
-      "url": "https://shopify.dev/changelog/prepare-session-queries-for-expanded-server-side-activity",
+      "url": "https://shopify.dev/changelog/posts/prepare-session-queries-for-expanded-server-side-activity",
       "published": "2026-12-16T14:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -1351,31 +1259,33 @@
     },
     {
       "title": "Cloudflare Workers can authenticate via an OIDC binding",
-      "published": "2026-12-16T12:00:00+00:00",
       "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+      "published": "2026-12-16T12:00:00+00:00",
       "source": "Cloudflare",
       "topic": "Infrastructure",
       "kind": "Release",
       "score": 13,
       "origin": "editorial",
-      "summary": "Cloudflare introduced OIDC bindings for Workers, letting supported outbound integrations authenticate without shipping static API credentials or handing tokens to the Worker code.",
-      "why": "If you add an AI service to a Worker, this could reduce the credentials you need to rotate and the exposure of tokens inside the runtime.",
-      "action": "Check the provider-specific setup and limitations first; this does not automatically replace every Worker secret.",
+      "summary": "Cloudflare’s beta gives Workers two ways to authenticate to external services without static keys. The federated_credentials binding supports AWS, Google Cloud, Anthropic and OpenAI. Your code calls a scoped fetch; the runtime checks the destination, exchanges the Worker’s identity for a temporary credential, caches it outside the Worker and signs the outbound request.\n\nThe other binding, oidc_tokens, hands the Worker a short-lived JWT for providers that can accept standard OIDC tokens. It is more general, but your application code can see that token. In either case, credential isolation does not stop the Worker from exercising the permissions you’ve granted. Preview and production also need the right trust configured separately.",
+      "why": "If a Worker calls an AI provider or touches storage, the first binding can remove a long-lived secret from code, logs and third-party dependencies.",
+      "action": "Prototype one low-privilege integration, with separately scoped preview access. Local development does not perform real request signing.",
+      "related": "https://developers.cloudflare.com/workers/configuration/federated-credentials/",
       "id": "e0b820f12fcf6e8d",
       "brief": true
     },
     {
       "title": "Anthropic and Arm are extending a standard for device control",
-      "published": "2026-12-16T12:00:00+00:00",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published": "2026-12-16T12:00:00+00:00",
       "source": "Anthropic Releases",
       "topic": "Research",
       "kind": "Deep read",
       "score": 10,
       "origin": "editorial",
-      "summary": "Anthropic announced work with Arm and HHMI Janelia to bring more physical devices into the Model Hardware Standard: a common way for software agents to work with instrument interfaces.",
-      "why": "For the robotics direction you’ve considered, the interesting bet is reusable integration with equipment that already works, rather than building a general-purpose robot.",
-      "action": "Look for hardware already supported, then ask which operator step would benefit. A standard alone doesn’t prove demand or make a deployment straightforward.",
+      "summary": "Anthropic, Arm and HHMI Janelia are extending the Model Hardware Standard, a proposed common interface for authorised software agents to operate instruments and other physical devices. Arm contributed networking for fleets and work on controllers that can sit inside a sensor, reducing the need for a separate computer. Anthropic says Universal Robots tested agent-driven programming within its robots’ safety limits, while AWS is adding support to Strands Agents.\n\nInfineon is working on chip compatibility; NXP and Oracle are exploring integrations. Distinguish those announcements from a widely deployed standard: the project is a research preview and the team says it is preparing to open-source it.",
+      "why": "Reusable links to sensors, cameras and machines may be more valuable than inventing the robot. The deployment and operator workflow remain real work.",
+      "action": "If exploring this, pick a device that already solves a physical job and test one supervised operator interaction first.",
+      "related": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
       "id": "cf141fdc12f8c7b1",
       "brief": true
     },
@@ -1695,9 +1605,9 @@
       "brief": false
     },
     {
-      "id": "ad3631eb20d94caa",
+      "id": "70163192a3ce226a",
       "title": "New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method",
-      "url": "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
+      "url": "https://shopify.dev/changelog/posts/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
       "published": "2026-12-15T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -1710,9 +1620,9 @@
       "brief": false
     },
     {
-      "id": "7186c8353a9955aa",
+      "id": "6795ab4a9956a93b",
       "title": "Change an order's shipping address during an order edit and get recalculated taxes",
-      "url": "https://shopify.dev/changelog/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes",
+      "url": "https://shopify.dev/changelog/posts/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes",
       "published": "2026-12-15T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -1720,21 +1630,6 @@
       "score": 6,
       "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
       "excerpt": "As of GraphQL Admin API version 2027-01 , you can use the orderEditUpdateShippingAddress mutation to change an order's shipping address…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "f17f0f53998a1a6c",
-      "title": "Shopify IDs no longer imply order",
-      "url": "https://shopify.dev/changelog/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order",
-      "published": "2026-12-15T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "On January 18, 2027, we're changing how Shopify generates IDs. Previously, IDs always went up: Newer IDs were higher numbers…",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -1831,16 +1726,16 @@
     },
     {
       "title": "Shopify IDs will no longer imply creation order",
-      "published": "2026-12-15T12:00:00+00:00",
       "url": "https://shopify.dev/changelog/posts/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order",
+      "published": "2026-12-15T12:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Action required",
       "score": 16,
       "origin": "editorial",
-      "summary": "Shopify says it is changing how it generates IDs on 18 January 2027, across API versions. Apps should treat IDs as identifiers rather than using their numeric ordering to infer when records were created.",
-      "why": "Any import or reconciliation code that treats a bigger ID as a newer order could start skipping records or misordering them.",
-      "action": "Look for numeric ID casts, greater-than checks and ID-based sync watermarks. Use an explicit timestamp or an API cursor appropriate to the operation.",
+      "summary": "From 18 January 2027, newly generated Shopify IDs will no longer increase in creation order. It applies across API versions. Existing IDs, global IDs and cursor pagination remain valid; the change is to what the numeric value can tell you. A newly created order can have a lower ID than one your app already stored.\n\nSeparately, from API version 2027-04, REST Admin responses and JSON webhooks encode IDs as strings to avoid precision loss, and GraphQL connections default to creation-time ordering. Shopify is deprecating ID-based sorting and filtering, including since_id, and documents how creation time will be used instead.",
+      "why": "A sync that saves only the highest numeric ID as its watermark may silently miss newer records. It could pass against existing fixtures and still fail after the January change.",
+      "action": "Move sync watermarks to timestamps or suitable API cursors; remove integer casts and check webhook schemas before adopting 2027-04.",
       "id": "47c4b8ea819ab671",
       "brief": true
     },
@@ -2100,9 +1995,9 @@
       "brief": false
     },
     {
-      "id": "15173c1145a50949",
+      "id": "31cc73f88193e307",
       "title": "Manage merchant tax registrations with the Tax Registration API and webhook",
-      "url": "https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook",
+      "url": "https://shopify.dev/changelog/posts/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook",
       "published": "2026-12-14T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2115,9 +2010,9 @@
       "brief": false
     },
     {
-      "id": "604922f3653e49c6",
+      "id": "d64728e485927845",
       "title": "Resolved market metafields on Localization in API version 2027-01",
-      "url": "https://shopify.dev/changelog/resolved-market-metafields-on-localization-in-api-version-2027-01",
+      "url": "https://shopify.dev/changelog/posts/resolved-market-metafields-on-localization-in-api-version-2027-01",
       "published": "2026-12-14T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2130,9 +2025,9 @@
       "brief": false
     },
     {
-      "id": "962b69f3ad30906b",
+      "id": "645fba18ffc54695",
       "title": "Shop Campaigns data in ShopifyQL's `shop_campaign_insights` is now grouped by order date",
-      "url": "https://shopify.dev/changelog/shop-campaigns-data-in-shopifyql-s-shop_campaign_insights-is-now-grouped-by-order-date",
+      "url": "https://shopify.dev/changelog/posts/shop-campaigns-data-in-shopifyql-s-shop_campaign_insights-is-now-grouped-by-order-date",
       "published": "2026-12-14T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2145,9 +2040,9 @@
       "brief": false
     },
     {
-      "id": "65c235160c17af74",
+      "id": "52a8e9e9a47638de",
       "title": "Customer's last order now respects your app's order access scopes",
-      "url": "https://shopify.dev/changelog/customer-last-order-now-respects-the-callers-order-access-scopes",
+      "url": "https://shopify.dev/changelog/posts/customer-last-order-now-respects-the-callers-order-access-scopes",
       "published": "2026-12-14T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2340,9 +2235,9 @@
       "brief": false
     },
     {
-      "id": "f5cb7ac22ddd4af7",
+      "id": "4c5126a16f797465",
       "title": "Order source identifiers are limited to 255 characters",
-      "url": "https://shopify.dev/changelog/order-source-identifiers-are-limited-to-255-characters",
+      "url": "https://shopify.dev/changelog/posts/order-source-identifiers-are-limited-to-255-characters",
       "published": "2026-12-12T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2370,9 +2265,9 @@
       "brief": false
     },
     {
-      "id": "2f72361422dcd657",
+      "id": "a785af523543b943",
       "title": "Polaris 2.1-r.c available to test",
-      "url": "https://shopify.dev/changelog/polaris-2-1-r-c-1",
+      "url": "https://shopify.dev/changelog/posts/polaris-2-1-r-c-1",
       "published": "2026-12-11T23:30:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2400,9 +2295,9 @@
       "brief": false
     },
     {
-      "id": "d398762a3c27dcdc",
+      "id": "094b8f57ed01d320",
       "title": "App security updates: Patch your ID token validation",
-      "url": "https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation",
+      "url": "https://shopify.dev/changelog/posts/app-security-updates-patch-your-id-token-validation",
       "published": "2026-12-11T21:45:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2445,9 +2340,9 @@
       "brief": false
     },
     {
-      "id": "3664f96a99fd3ac9",
+      "id": "ecc4d9ebe32fac8f",
       "title": "Public apps without an IP allowlist will be uninstalled",
-      "url": "https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled",
+      "url": "https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled",
       "published": "2026-12-11T18:45:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2460,9 +2355,9 @@
       "brief": false
     },
     {
-      "id": "a0f90a7a8152f398",
+      "id": "f8627e87d7f9dd8d",
       "title": "Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01",
-      "url": "https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes",
+      "url": "https://shopify.dev/changelog/posts/read-created-and-updated-sources-with-collectionupdatepayload-changes",
       "published": "2026-12-11T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2475,9 +2370,9 @@
       "brief": false
     },
     {
-      "id": "e14d7a28c9a75e6a",
+      "id": "504672b6c2d75c99",
       "title": "Add linkedCollections field to CollectionSource in API version 2027-01",
-      "url": "https://shopify.dev/changelog/add-linkedcollections-field-to-collectionsource",
+      "url": "https://shopify.dev/changelog/posts/add-linkedcollections-field-to-collectionsource",
       "published": "2026-12-11T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2490,9 +2385,9 @@
       "brief": false
     },
     {
-      "id": "c145098038ef9def",
+      "id": "06ea38b3d1ba7570",
       "title": "Write-off order balances with the GraphQL Admin API and Customer Account API",
-      "url": "https://shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api",
+      "url": "https://shopify.dev/changelog/posts/write-offs-in-the-graphql-admin-and-customer-api",
       "published": "2026-12-11T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2520,9 +2415,9 @@
       "brief": false
     },
     {
-      "id": "4231aa5fca583f9f",
+      "id": "d7e00ed6ec881984",
       "title": "New `blog_reference` and `list.blog_reference` metafield definition types",
-      "url": "https://shopify.dev/changelog/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference",
+      "url": "https://shopify.dev/changelog/posts/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference",
       "published": "2026-12-11T15:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2535,9 +2430,9 @@
       "brief": false
     },
     {
-      "id": "cc0a0525cb0b8535",
+      "id": "520e91f3e3c327fe",
       "title": "Search metaobjects in Shopify Functions",
-      "url": "https://shopify.dev/changelog/search-metaobjects-in-shopify-functions",
+      "url": "https://shopify.dev/changelog/posts/search-metaobjects-in-shopify-functions",
       "published": "2026-12-11T14:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2566,16 +2461,16 @@
     },
     {
       "title": "GPT-6.3 Astra arrives in the OpenAI API",
-      "published": "2026-12-11T12:00:00+00:00",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11T12:00:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Release",
       "score": 12,
       "origin": "editorial",
-      "summary": "OpenAI released GPT-6.3 Astra for demanding coding, analysis and research. Its announcement provides evaluations; the API release notes document the rollout.",
-      "why": "For your workflow ideas, model choice only matters if it improves real cases, such as turning messy order input into reliable structured data without additional review.",
-      "action": "Replay a small set of old cases against the model you already use. Compare output correctness, latency and cost before switching.",
+      "summary": "GPT-6.3 Astra is available in the API under gpt-6.3-astra and began rolling out to eligible paid ChatGPT and Codex users. It can reason over recorded sound and motion, rather than being limited to a transcript or isolated frames. Separately, persistent mode in Codex and the Responses API gives heavy jobs room to work for hours. That is different from the low-latency live voice product.\n\nStandard API pricing is $8 per million input tokens, $0.40 for cached input and $40 for output. In OpenAI’s results, Astra scored 67.3% on Terminal-Bench 4.1 versus 65.8% for Claude Fable 5.2, but Fable was slightly ahead on FrontierCode-AA 2.0. Neither benchmark alone is a reason to replace a production model.",
+      "why": "Treat it as a candidate for tasks that need several tool calls or evidence contained in recordings. Measure total job cost, not just price per token.",
+      "action": "Replay hard examples you already have and compare completion rate, elapsed time and total cost. Limit what long-running runs can change.",
       "related": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "id": "c530ccf1893932c2",
       "brief": true
@@ -2731,9 +2626,9 @@
       "brief": false
     },
     {
-      "id": "2e83f2605421db6b",
+      "id": "274eaebacf1fd667",
       "title": "Multiple payment accounts for third-party payment providers",
-      "url": "https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers",
+      "url": "https://shopify.dev/changelog/posts/multiple-payment-accounts-for-third-party-payment-providers",
       "published": "2026-12-10T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2776,9 +2671,9 @@
       "brief": false
     },
     {
-      "id": "ab69f035a7a997e8",
+      "id": "b3d7d2ce559fcff5",
       "title": "`LineItem` now includes `returnPromises`",
-      "url": "https://shopify.dev/changelog/lineitem-now-includes-returnpromises",
+      "url": "https://shopify.dev/changelog/posts/lineitem-now-includes-returnpromises",
       "published": "2026-12-10T15:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2806,9 +2701,9 @@
       "brief": false
     },
     {
-      "id": "210a922ae7031286",
+      "id": "85719b1651b75c76",
       "title": "Declarative collection reorders with operation in API version 2027-01",
-      "url": "https://shopify.dev/changelog/declarative-collection-reorders-with-operation",
+      "url": "https://shopify.dev/changelog/posts/declarative-collection-reorders-with-operation",
       "published": "2026-12-10T13:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2836,9 +2731,9 @@
       "brief": false
     },
     {
-      "id": "793c4a5af51cf6ca",
+      "id": "7d1b62b906ee6ea0",
       "title": "Mastercard Transaction Link Identifier in the Payments Apps API",
-      "url": "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api",
+      "url": "https://shopify.dev/changelog/posts/mastercard-transaction-link-identifier-in-the-payments-apps-api",
       "published": "2026-12-10T11:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -2956,9 +2851,9 @@
       "brief": false
     },
     {
-      "id": "5cddb4c8c4ab10b9",
+      "id": "949ba764e141002c",
       "title": "New custom apps must enable access to protected customer data",
-      "url": "https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data",
+      "url": "https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data",
       "published": "2026-12-10T00:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -3061,9 +2956,9 @@
       "brief": false
     },
     {
-      "id": "bd5fe4da07d57b8f",
+      "id": "03c272efe653ace6",
       "title": "Read variant-scoped collection membership with memberships in API version 2027-01",
-      "url": "https://shopify.dev/changelog/read-variant-scoped-collection-membership-with-memberships",
+      "url": "https://shopify.dev/changelog/posts/read-variant-scoped-collection-membership-with-memberships",
       "published": "2026-12-09T15:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -3196,9 +3091,9 @@
       "brief": false
     },
     {
-      "id": "337e446ea7dbce4d",
+      "id": "77c76277ee99f7de",
       "title": "Dev Dashboard logs show errors from POS UI extensions",
-      "url": "https://shopify.dev/changelog/dev-dashboard-logs-show-errors-from-pos-ui-extensions",
+      "url": "https://shopify.dev/changelog/posts/dev-dashboard-logs-show-errors-from-pos-ui-extensions",
       "published": "2026-12-08T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -3211,9 +3106,9 @@
       "brief": false
     },
     {
-      "id": "fac2852adadf1f57",
+      "id": "138ed620640de934",
       "title": "Service account tokens can no longer read an app's client secret",
-      "url": "https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets",
+      "url": "https://shopify.dev/changelog/posts/service-account-tokens-no-longer-receive-app-client-secrets",
       "published": "2026-12-08T14:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -3316,9 +3211,9 @@
       "brief": false
     },
     {
-      "id": "0f19885ad812753b",
+      "id": "b7b396eafda941c6",
       "title": "Transfer custom apps to merchant organizations",
-      "url": "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations",
+      "url": "https://shopify.dev/changelog/posts/transfer-custom-apps-to-merchant-organizations",
       "published": "2026-12-05T20:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
@@ -3331,9 +3226,9 @@
       "brief": false
     },
     {
-      "id": "d96a700c34724929",
+      "id": "e739aa40babafda1",
       "title": "Shopify Functions can compute input query variables at runtime with prepare targets",
-      "url": "https://shopify.dev/changelog/prepare-targets-for-shopify-functions",
+      "url": "https://shopify.dev/changelog/posts/prepare-targets-for-shopify-functions",
       "published": "2026-12-05T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
