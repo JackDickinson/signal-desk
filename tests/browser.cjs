@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 (async()=>{
-  const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
+  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH || undefined,headless:true,args:['--no-sandbox']});
   const base=process.env.TEST_URL || 'http://127.0.0.1:8047';
   for(const width of [320,390,1366]) {
     const page=await browser.newPage({viewport:{width,height:850},hasTouch:width<600});
@@ -13,7 +13,7 @@ const assert = require('node:assert/strict');
     await page.locator('#topic').selectOption('Shopify');
     assert.equal(await page.locator('.story .meta span:nth-child(2)').evaluateAll(a=>a.every(x=>x.textContent==='Shopify')),true);
     await page.locator('#query').fill('Creation');
-    await page.getByRole('button',{name:'Shopify IDs will no longer imply creation order'}).click();
+    await page.getByRole('button',{name:'Shopify IDs will no longer imply creation order',exact:true}).click();
     assert.equal(await page.locator('#reader').isVisible(),true);
     assert.match(await page.locator('#reading').innerText(),/18 January 2027/);
     assert.equal(await page.getByRole('link',{name:'Read the full original'}).getAttribute('href'),'https://shopify.dev/changelog/posts/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order');
