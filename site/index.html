@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="A low-noise briefing on AI, software and commerce engineering.">
+<title>Signal Desk</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+<script src="./app.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to stories</a>
+<header class="top"><div class="bar shell">
+<a class="brand" href="./" aria-label="Signal Desk home"><img src="./mark.svg" width="34" height="34" alt=""><span>Signal Desk <small>PERSONAL EDITION</small></span></a>
+<button id="settings" type="button" class="button" aria-haspopup="dialog"><b aria-hidden="true">Aa</b> Reading settings</button>
+</div></header>
+<main id="content" class="shell">
+<section class="intro">
+<div class="eyebrow"><span class="pip"></span> THE TECH BRIEF <span class="slash">/</span> <span id="today"></span></div>
+<h1>Know what changed.</h1>
+<p>AI releases, developer tools and the Shopify changes worth your time. Source first, noise last.</p>
+<div id="freshness" class="freshness" aria-live="polite">Loading the desk…</div>
+</section>
+<section class="workspace" aria-label="Stories">
+<div class="toolbar">
+<nav class="tabs" aria-label="Story views">
+<button data-view="brief" aria-pressed="true">Brief</button><button data-view="all" aria-pressed="false">All stories</button><button data-view="saved" aria-pressed="false">Saved <span id="saved-count">0</span></button>
+</nav>
+<label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Search stories…" aria-label="Search stories"></label>
+</div>
+<div class="filters">
+<label>Topic<select id="topic"><option value="">All topics</option></select></label>
+<label>Signal<select id="kind"><option value="">All signals</option><option>Action required</option><option>Release</option><option>Deep read</option><option>Discussion</option></select></label>
+<label>Source<select id="source"><option value="">All sources</option></select></label>
+<label>Period<select id="period"><option value="0">All dates</option><option value="1">Today</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
+<label>Sort<select id="order"><option value="signal">Most relevant</option><option value="latest">Newest first</option></select></label>
+<label class="check"><input type="checkbox" id="unread"> Unread only</label>
+</div>
+<div class="subhead"><div><h2 id="view-heading">The briefing</h2><p id="result" aria-live="polite"></p></div><button class="linklike" id="clear" type="button" hidden>Reset filters</button></div>
+<div id="stories"></div>
+<button class="button more" id="more" type="button" hidden>Show more</button>
+</section>
+<footer><span>Signal Desk <span class="slash">/</span> Your reading list and settings stay on this device.</span><button class="linklike" id="sources" type="button">Sources & methodology</button></footer>
+</main>
+
+<dialog id="reader"><div class="dialog-head"><button type="button" class="linklike" data-close="reader">← Back to stories</button><button id="reader-save" type="button" class="button">Save</button></div><article id="reading" class="reading"></article></dialog>
+<dialog id="prefs"><div class="dialog-head"><strong>Reading settings</strong><button type="button" class="linklike" data-close="prefs">Done</button></div>
+<div class="setting-content">
+<label>Appearance<select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+<label>Reading font<select id="font"><option value="serif">Georgia · serif</option><option value="sans">System sans</option><option value="mono">System mono</option></select></label>
+<label>Text size <output id="size-value" for="size"></output><input type="range" id="size" min="14" max="25" value="17"></label>
+<label>Line spacing<select id="spacing"><option value="1.55">Compact</option><option value="1.7">Comfortable</option><option value="1.95">Extra space</option></select></label>
+<label>Reading width<select id="width"><option value="53">Narrow</option><option value="64">Standard</option><option value="74">Wide</option></select></label>
+<p class="sample">A good briefing tells you what changed, why it matters, and where to read more.</p>
+<button id="reset-prefs" class="linklike" type="button">Restore defaults</button>
+</div></dialog>
+<dialog id="method"><div class="dialog-head"><strong>Sources & methodology</strong><button type="button" class="linklike" data-close="method">Done</button></div><div class="reading" id="method-content"></div></dialog>
+<noscript>This reader needs JavaScript to filter and display the feed. <a href="./data/feed.json">Read the feed data.</a></noscript>
+</body></html>

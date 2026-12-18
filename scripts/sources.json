@@ -1,0 +1,16 @@
+[
+ {"name":"OpenAI","topic":"AI models","weight":5,"home":"https://openai.com/news/","feed":"https://openai.com/news/rss.xml"},
+ {"name":"Anthropic Releases","topic":"AI models","weight":5,"home":"https://www.anthropic.com/news","feed":"https://www.anthropic.com/news/rss.xml","fallbackPage":"https://www.anthropic.com/news"},
+ {"name":"Claude Code","topic":"Dev tools","weight":4,"home":"https://github.com/anthropics/claude-code/releases","feed":"https://github.com/anthropics/claude-code/releases.atom"},
+ {"name":"OpenAI Codex","topic":"Dev tools","weight":4,"home":"https://github.com/openai/codex/releases","feed":"https://github.com/openai/codex/releases.atom"},
+ {"name":"Google AI","topic":"AI models","weight":4,"home":"https://blog.google/innovation-and-ai/technology/ai/","feed":"https://blog.google/innovation-and-ai/technology/ai/rss/"},
+ {"name":"Hugging Face","topic":"Research","weight":2,"home":"https://huggingface.co/blog","feed":"https://huggingface.co/blog/feed.xml"},
+ {"name":"Simon Willison","topic":"Dev tools","weight":3,"home":"https://simonwillison.net/","feed":"https://simonwillison.net/atom/everything/"},
+ {"name":"GitHub Changelog","topic":"Dev tools","weight":2,"home":"https://github.blog/changelog/","feed":"https://github.blog/changelog/feed/"},
+ {"name":"Shopify Dev","topic":"Shopify","weight":4,"home":"https://shopify.dev/changelog","feed":"https://shopify.dev/changelog/feed.xml"},
+ {"name":"Cloudflare","topic":"Infrastructure","weight":3,"home":"https://blog.cloudflare.com/","feed":"https://blog.cloudflare.com/rss/"},
+ {"name":"Next.js","topic":"Dev tools","weight":2,"home":"https://nextjs.org/blog","feed":"https://github.com/vercel/next.js/releases.atom"},
+ {"name":"React","topic":"Dev tools","weight":2,"home":"https://react.dev/blog","feed":"https://react.dev/rss.xml"},
+ {"name":"Python Insider","topic":"Dev tools","weight":2,"home":"https://blog.python.org/","feed":"https://blog.python.org/feeds/posts/default"},
+ {"name":"Hacker News","topic":"Industry","weight":1,"home":"https://news.ycombinator.com/","provider":"hn"}
+]

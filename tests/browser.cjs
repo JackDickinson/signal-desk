@@ -1,0 +1,48 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+(async()=>{
+  const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
+  const base=process.env.TEST_URL || 'http://127.0.0.1:8047';
+  for(const width of [320,390,1366]) {
+    const page=await browser.newPage({viewport:{width,height:850},hasTouch:width<600});
+    const errors=[]; page.on('pageerror',e=>errors.push(e.message));
+    await page.goto(base);
+    await page.locator('.story').first().waitFor();
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await page.getByRole('button',{name:'All stories'}).click();
+    await page.locator('#topic').selectOption('Shopify');
+    assert.equal(await page.locator('.story .meta span:nth-child(2)').evaluateAll(a=>a.every(x=>x.textContent==='Shopify')),true);
+    await page.locator('#query').fill('Creation');
+    await page.getByRole('button',{name:'Shopify IDs will no longer imply creation order'}).click();
+    assert.equal(await page.locator('#reader').isVisible(),true);
+    assert.match(await page.locator('#reading').innerText(),/18 January 2027/);
+    assert.equal(await page.getByRole('link',{name:'Read the full original'}).getAttribute('href'),'https://shopify.dev/changelog/posts/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order');
+    await page.getByRole('button',{name:'Save',exact:true}).click();
+    await page.getByText('Read your own copy',{exact:true}).click();
+    await page.locator('#reader textarea').fill('Private reading test <script>');
+    await page.getByRole('button',{name:'Read pasted text'}).click();
+    assert.equal(await page.locator('.pasted').textContent(),'Private reading test <script>');
+    await page.getByRole('button',{name:'Back to stories'}).click();
+    assert.equal(await page.locator('#query').inputValue(),'Creation');
+    await page.getByRole('button',{name:'Saved 1'}).click();
+    assert.equal(await page.locator('.story').count(),1);
+    await page.locator('#unread').check();
+    assert.equal(await page.locator('.story').count(),0);
+    await page.getByRole('button',{name:'Reset filters'}).click();
+    await page.getByRole('button',{name:'Reading settings'}).click();
+    await page.locator('#theme').selectOption('dark');
+    await page.locator('#font').selectOption('mono');
+    await page.locator('#size').fill('25');
+    await page.getByRole('button',{name:'Done',exact:true}).click();
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await page.reload();
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+    assert.equal(await page.evaluate(()=>getComputedStyle(document.body).fontSize),'25px');
+    await page.getByRole('button',{name:'Saved 1'}).click();
+    assert.equal(await page.locator('.story').count(),1);
+    assert.deepEqual(errors,[]);
+    console.log('passed',width);
+    await page.close();
+  }
+  await browser.close();
+})().catch((error)=>{console.error(error);process.exit(1);});
