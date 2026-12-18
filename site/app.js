@@ -49,8 +49,8 @@ const snapshots = storage.get('saved-stories', {});
 const read = new Set(storage.get('read', []));
 const tabNames = {brief:'The briefing',all:'All stories',saved:'Saved stories'};
 let view = 'brief', visible = 15, payload = {}, items = [], active;
-const fields = ['query','topic','kind','source','period','order','unread'];
-const original = {query:'',topic:'',kind:'',source:'',period:'0',order:'signal'};
+const fields = ['query','topic','kind','source','period','order','coverage','unread'];
+const original = {query:'',topic:'',kind:'',source:'',period:'0',order:'signal',coverage:''};
 $('today').textContent = pretty(Date.now()).toUpperCase();
 function makeMeta(story) {
   const meta = el('div', '', 'meta');
@@ -73,17 +73,20 @@ function updateReaderSave() {
   $('reader-save').setAttribute('aria-pressed', String(on));
 }
 function withSection(parent,title,content) {
-  if (content) parent.append(el('h3',title),el('p',content));
+  if (!content) return;
+  parent.append(el('h3',title));
+  for (const paragraph of content.trim().split(/\n{2,}/)) parent.append(el('p',paragraph));
 }
 function openStory(story) {
   active = story;
   read.add(story.id); storage.set('read',[...read]);
   const pane = $('reading');
   pane.replaceChildren(makeMeta(story),el('h2',story.title));
-  withSection(pane,story.origin === 'editorial' ? 'Original summary' : 'What changed',story.summary);
+  if (story.origin === 'editorial') withSection(pane,'What you need to know',story.summary);
+  else withSection(pane,'Source listing',story.origin === 'source-only' ? 'The original could not be verified. No summary has been written.' : 'This article has not been reviewed yet. The original is linked below.');
   withSection(pane,'Why it matters',story.why);
   withSection(pane,'What to do next',story.action);
-  if (story.excerpt) withSection(pane,'Brief publisher excerpt',story.excerpt);
+  if (story.origin !== 'editorial' && story.excerpt) withSection(pane,'Brief publisher excerpt',story.excerpt);
   const links = el('div','','source-tools');
   links.append(external(story.kind === 'Discussion' ? 'Read the original ↗' : 'Read the full original ↗',story.url,'orig'));
   if (safeURL(story.discussion)) links.append(external('Community discussion ↗',story.discussion,'orig'));
@@ -116,10 +119,16 @@ function makeCard(story) {
   const h3 = el('h3'); const btn = el('button',story.title,'headline');
   btn.type='button'; btn.dataset.open = story.id; btn.onclick=() => openStory(story); h3.append(btn);
   main.append(makeMeta(story),h3);
-  if (story.origin === 'editorial' || !story.excerpt) main.append(el('p',story.summary));
+  if (story.origin === 'editorial') {
+    const words = story.summary.split(/\s+/);
+    const lede = story.lede || (words.length > 34 ? words.slice(0,34).join(' ').replace(/[,;:]$/, '') + '…' : story.summary);
+    main.append(el('p',lede));
+  }
   else {
     const p=el('p');
-    p.append(el('span','From the source: ','excerpt-label'),document.createTextNode(story.excerpt));
+    const note = story.origin === 'source-only' ? 'Source not verified' : 'Not yet reviewed';
+    p.append(el('span',note,'excerpt-label'));
+    if (story.excerpt) p.append(document.createTextNode(' · ' + story.excerpt));
     main.append(p);
   }
   const side = el('div','','story-actions');
@@ -147,13 +156,14 @@ function render() {
   const catalogue = view === 'saved' ? [...new Map([...Object.values(snapshots),...items].map(s=>[s.id,s])).values()] : items;
   let filtered = catalogue.filter((s) =>
     (view !== 'brief' || s.brief) && (view !== 'saved' || saved.has(s.id)) &&
+    (!$('coverage').value || (s.origin === 'editorial') === ($('coverage').value === 'reviewed')) &&
     (!$('topic').value || s.topic === $('topic').value) && (!$('kind').value || s.kind === $('kind').value) &&
     (!$('source').value || s.source === $('source').value) && (!$('unread').checked || !read.has(s.id)) &&
     (!cutoff || (cutoff === 1 ? today(s.published) === today() : Date.now()-new Date(s.published).valueOf() < cutoff*86400000)) &&
     tokens.every((t) => [s.title,s.summary,s.source,s.topic,s.kind,s.why,s.excerpt].join(' ').toLowerCase().includes(t))
   );
   filtered.sort((a,b) => ($('order').value === 'signal' ? b.score-a.score : 0) || b.published.localeCompare(a.published));
-  $('result').textContent = filtered.length + (filtered.length === 1 ? ' story' : ' stories') + (view === 'brief' ? ' · selected from the latest week' : '');
+  $('result').textContent = filtered.length + (filtered.length === 1 ? ' story' : ' stories') + (view === 'brief' ? ' · source-checked reads from the past week' : ' · ' + filtered.filter(s=>s.origin==='editorial').length + ' reviewed');
   $('stories').replaceChildren(...filtered.slice(0,visible).map(makeCard));
   $('more').hidden = filtered.length <= visible;
   if (!filtered.length) $('stories').append(el('p', view === 'saved' && !saved.size ? 'Save a story with the star to read it later.' : 'No stories match. Try a different view or reset your filters.', 'empty'));
@@ -190,7 +200,7 @@ async function load() {
   const m = $('method-content');
   m.append(el('h2','How stories earn a place'),
     el('p','The Brief favours first-party releases, changes that may require action, and useful engineering reads. All stories includes lower-ranked coverage. “Discussion” measures community attention, not correctness or adoption. Models, Shopify, developer tools and infrastructure receive extra weight. No requirement to fill a daily quota.'),
-    el('p','An original summary is labelled in the reader when one exists. Automatic entries are based on the source headline and metadata; some include a short, labelled publisher excerpt. Read the linked original for complete context. Your saves and reading settings are local to this browser.'),
+    el('p','The Brief only shows articles that have been read and written up with original context. All stories is the wider index, and labels what has not been reviewed or could not be verified. Short source excerpts are not summaries. Your saves and settings stay in this browser.'),
     external('Reading layout guidance: W3C WCAG ↗','https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation','orig'),
     el('h3','Monitored sources'));
   const ul = el('ul');

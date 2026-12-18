@@ -15,7 +15,7 @@ class FeedTests(unittest.TestCase):
         d=m.from_xml(b'''<rss><channel><item><title>Breaking changes for Admin API</title><link>https://shopify.dev/changelog/abc?utm_source=x</link><pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate><description><![CDATA[<script>ignore me</script><p>one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty twentyone</p>]]></description></item></channel></rss>''',CFG,NOW)
         self.assertEqual(len(d),1)
         self.assertEqual(d[0]['kind'],'Action required')
-        self.assertEqual(d[0]['url'],'https://shopify.dev/changelog/abc')
+        self.assertEqual(d[0]['url'],'https://shopify.dev/changelog/posts/abc')
         self.assertNotIn('ignore',d[0]['excerpt'])
         self.assertEqual(len(d[0]['excerpt'].split()),20)
         self.assertNotIn('fullText',d[0])
@@ -42,6 +42,15 @@ class FeedTests(unittest.TestCase):
         self.assertIsNone(m.entry('Apply to our webinar','','https://test.com/s',NOW,CFG,NOW))
         self.assertIsNone(m.entry('0.21.1-alpha.8','','https://github.com/test/test/releases/tag/0.21.1-alpha.8',NOW,CFG,NOW))
         self.assertIsNone(m.entry('Test','','https://test.com/s',datetime(2000,1,1,tzinfo=timezone.utc),CFG,NOW))
+    def test_brief_only_contains_reviewed_stories(self):
+        auto=m.entry('Breaking Shopify API update','','https://test.com/story',NOW,CFG,NOW)
+        self.assertFalse(m.merge([],[],[auto],NOW)[0]['brief'])
+    def test_alias_and_old_prereleases_are_removed(self):
+        self.assertEqual(m.link('https://shopify.dev/changelog/collection-type-is-deprecated'),
+                         m.link('https://shopify.dev/changelog/posts/collection-type-is-deprecated'))
+        old=m.entry('Release notes','','https://github.com/test/test/releases/tag/v1.0.0',NOW,CFG,NOW)
+        old['url']='https://github.com/test/test/releases/tag/v1.0.0-alpha.8'
+        self.assertEqual(m.merge([],[old],[],NOW),[])
     def test_source_failure_is_not_success(self):
         with patch.object(m,'fetch',side_effect=OSError('test outage')):
             _,status,rows=m.run_source(CFG,NOW)
@@ -49,6 +58,7 @@ class FeedTests(unittest.TestCase):
     def test_editorial_provenance(self):
         for item in json.loads(m.SEED.read_text()):
             self.assertTrue(m.link(item['url']))
-            self.assertEqual(item['origin'],'editorial')
-            self.assertTrue(item['summary'])
+            self.assertIn(item['origin'],('editorial','source-only'))
+            if item['origin']=='editorial':
+                self.assertTrue(item['summary'])
             self.assertNotIn('fullText',item)

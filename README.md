@@ -30,8 +30,9 @@ releases and important changes above community chatter, cuts low-signal keywords
 normalises links and caps the Brief by topic. Hacker News is an attention signal,
 not verification. Not every release will make the Brief or appear in a monitored feed.
 `scripts/editorial.json` contains original notes and the direct reference links.
-Automatically collected stories include an automated description and, when available,
-a clearly labelled short publisher-feed excerpt. The source gets the full read.
+Only reviewed stories with an original write-up enter the Brief. The wider index
+includes source links and marks anything still awaiting review or not verified.
+A daily editorial pass adds substantive notes about scope, rollout, caveats and impact.
 Do not put complete articles into the public feed unless the publisher explicitly permits
 redistribution. Licensed entries may use fullText, license and licenseUrl in the
 editorial file, with attribution in the text. The reader can also style text pasted

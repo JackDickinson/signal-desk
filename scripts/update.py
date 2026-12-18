@@ -44,7 +44,12 @@ def link(value):
     u = urlsplit(str(value or '').strip())
     if u.scheme != 'https' or not u.hostname or u.username or u.password: return ''
     pairs = [(k,v) for k,v in parse_qsl(u.query) if not k.lower().startswith('utm_') and k.lower() not in ('ref','trk','fbclid','gclid')]
-    return urlunsplit((u.scheme,u.netloc,u.path.rstrip('/') or '/',urlencode(sorted(pairs)),''))
+    path=u.path.rstrip('/') or '/'
+    host=u.netloc.lower()
+    if host=='shopify.dev' and re.fullmatch(r'/changelog/[^/]+',path) and path!='/changelog/feed.xml':
+        path=path.replace('/changelog/','/changelog/posts/',1)
+    if host in ('blog.github.com','github.blog'): host='github.blog'
+    return urlunsplit((u.scheme,host,path,urlencode(sorted(pairs)),''))
 
 def dated(value):
     try: d = datetime.fromisoformat(value.replace('Z','+00:00'))
@@ -173,9 +178,15 @@ def run_source(cfg,now):
 
 def merge(ed, prior, fetched, now):
     stories={}
+    aliases={}
+    for row in ed:
+        if row.get('origin')=='editorial' and link(row['url']):
+            aliases.update({link(x):link(row['url']) for x in row.get('aliases',[]) if link(x)})
     cutoff=now-timedelta(days=210)
     for s in [*prior,*fetched,*ed]:
         url=link(s['url'])
+        url=aliases.get(url,url)
+        if '/releases/tag/' in url and re.search(r'[-.](alpha|beta|canary|nightly|rc)(?:[.-]|\d|$)',url,re.I): continue
         dt=dated(s['published'])
         if not url or not dt or dt<cutoff: continue
         previous=stories.get(url,{})
@@ -198,7 +209,7 @@ def merge(ed, prior, fetched, now):
     grouped={}
     for s in sorted(ordered,key=lambda s:(s['score'],s['published']),reverse=True):
         if len(chosen)>=16: break
-        if dated(s['published'])<now-timedelta(days=8) or s['score']<6: continue
+        if s.get('origin')!='editorial' or dated(s['published'])<now-timedelta(days=8) or s['score']<6: continue
         topic=s['topic']
         if grouped.get(topic,0)>=5: continue
         if s['kind']=='Discussion' and sum(x=='Discussion' for x in chosen.values())>=3: continue
