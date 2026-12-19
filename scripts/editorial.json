@@ -313,5 +313,142 @@
     "score": 9,
     "origin": "source-only",
     "discussion": "https://news.ycombinator.com/item?id=50938539"
+  },
+  {
+    "title": "Shopify narrows the market-metafield write permission",
+    "url": "https://shopify.dev/changelog/posts/write_market_metafields-scope-restricted-to-app-owned-market-metafields",
+    "published": "2026-12-18T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Action required",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify is restricting `write_market_metafields` to namespaces owned by the app. Writing merchant-owned Market metafields, including fields in `custom`, requires `write_markets`. The restriction applies across supported GraphQL Admin API versions and affects definitions as well as values. A single disallowed Market entry in a `metafieldsSet` batch blocks the whole batch. The read scope still covers both kinds of fields.\n\nShopify says existing apps writing to live custom namespaces will receive at least 30 days' notice. If the data belongs to the app, start writing it in `$app` and update the readers; writing into a new namespace doesn't move old values or change what themes or Functions read. If the merchant owns the data and the app needs to keep editing it, request the broader scope instead.",
+    "aliases": [
+      "https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields"
+    ]
+  },
+  {
+    "title": "Shopify adds last-updated timestamps to three inventory objects",
+    "url": "https://shopify.dev/changelog/posts/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount",
+    "published": "2026-12-18T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "The Shopify GraphQL Admin API adds a required `updatedAt` timestamp to inventory transfers, shipments and counts in version `2027-01`. It reports the last change as a UTC timestamp and works when fetching one record or selecting nodes from the corresponding list. The existing read scopes are enough, and apps that don't ask for the new field aren't required to change anything.\n\nFor a warehouse integration that already polls these objects, the timestamp supplies a way to tell which records have changed since a prior sync. It isn't a new notification channel. Don't assume the presence of a field means the list API can filter or sort by it; check the connection's schema before redesigning the sync.",
+    "aliases": [
+      "https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount"
+    ]
+  },
+  {
+    "title": "Shopify REST fulfillment will omit unapproved customer data",
+    "url": "https://shopify.dev/changelog/posts/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields",
+    "published": "2026-12-18T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Action required",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "From January 19, 2027, Shopify will start rolling out protected customer data checks on REST fulfillment responses across all API versions. Apps without matching approvals lose the relevant name, email, phone or address fields in fulfillment destinations, and the extra phone field under delivery instructions is covered too. Fulfillment events can lose address and coordinate fields. Requests still succeed and unrelated fields are unchanged, which means a label or courier integration could fail downstream without seeing a new HTTP error.\n\nShopify says to request the necessary access before rollout if your app depends on the data. GraphQL already applies the same checks, so migrating isn't a substitute for approval. Test your shipping and fulfillment code against a response where those properties are absent.",
+    "aliases": [
+      "https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields"
+    ]
+  },
+  {
+    "title": "Shopify exposes bin-level stock and physical counts",
+    "url": "https://shopify.dev/changelog/posts/record-inventory-counts-and-track-stock-by-bin",
+    "published": "2026-12-18T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify's `2027-01` Admin GraphQL release candidate adds the ability to track inventory inside a location, move stock between bins and specify which bins a picker used. A count can be recorded against a particular bin; leaving it out targets the default bin. Damaged or quarantined units can live in dedicated bins rather than relying on older inventory state names. For location totals, the new model exposes fields on `InventoryLocationItem`.\n\nThe older calls still work in `2027-01`, but combining them with bins is risky: Shopify can apply the entire difference from a legacy available-stock adjustment to the default bin while leaving the stock in other bins untouched. Warehouse apps should test counts, moves and location totals together before mixing the two models.",
+    "aliases": [
+      "https://shopify.dev/changelog/record-inventory-counts-and-track-stock-by-bin"
+    ]
+  },
+  {
+    "title": "Shopify makes three return mutations safe to retry with a key",
+    "url": "https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations",
+    "published": "2026-12-18T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Starting in GraphQL Admin API `2027-01`, `returnCreate`, `returnProcess` and `returnRequest` accept the optional `@idempotent` directive. If a response is lost and the same operation is retried with the same key, Shopify can return the original result instead of creating a second return or processing another refund. Omitting the directive preserves existing behavior, and these mutations do not accept it in `2026-10` or earlier.\n\nStore one key per intended operation and reuse it on transport retries; a new key on every attempt makes the protection ineffective. Shopify distinguishes an in-flight request using the same key from a key reused with changed parameters. Treat intentional edits as new operations rather than silently resending a different payload under the old key.",
+    "aliases": [
+      "https://shopify.dev/changelog/adding-idempotency-for-returns-mutations"
+    ]
+  },
+  {
+    "title": "Shopify pauses inactive merchant-owned custom apps after 180 days",
+    "url": "https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
+    "published": "2026-12-18T16:30:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify now pauses API access for merchant-organization custom apps after 180 days without activity, including admin-created custom apps that have moved to the Dev Dashboard. An app can still show as installed while calls using its tokens receive a `403`. Its credentials, scopes and webhook subscriptions are retained. Public apps and partner-owned custom apps are outside this change.\n\nThis matters for rarely used scripts, such as a seasonal export or an operation run only during a migration. Before assuming a new `403` means a token or scope is wrong, have someone in the owning merchant organization check the app overview. If access is paused, they can reactivate it there and verify their identity if prompted; no reinstall or code update is needed.",
+    "aliases": [
+      "https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity"
+    ]
+  },
+  {
+    "title": "How ChatGPT streams custom interfaces instead of only text",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "published": "2026-12-18T08:00:00+00:00",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "OpenAI describes the response system behind interactive ChatGPT answers like a recipe scaler or a selectable chart. It uses JSX, JavaScript and Markdown rather than asking the model to write an entire web page. The server incrementally compiles the output, so the client can show an unfinished block and start work such as image fetching before the rest of the answer has arrived.\n\nOn the device, an isolated runtime executes the generated logic and sends interface changes to native renderers. Local state is meant to persist as new output arrives, so moving a slider needn't be undone by the next batch of tokens. For product builders, the interesting design choice is separating generated interaction logic from rendering: the model can decide what the controls do without needing to produce the entire interface from scratch.",
+    "aliases": [
+      "https://openai.com/index/how-we-built-intelligent-ui"
+    ]
+  },
+  {
+    "title": "Codex 0.179.0 improves terminal navigation and reconnects",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "published": "2026-12-17T22:54:28+00:00",
+    "source": "OpenAI Codex",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Codex 0.179.0 adds a terminal focus mode that hides both sidebars without losing the draft, along with Vim-style transcript selection and a way to expand individual commands in grouped output. The agents overview also supports pinning Cloud tasks, with local pins when shared sections are unavailable. On macOS and Linux you can open or reveal a file from the sidebar.\n\nThe release notes also describe fixes for restoring MCP tools after a temporary HTTP startup failure and preventing duplicate or incomplete replies after reconnecting to Cloud threads. It preserves read-only sandbox restrictions for symlinked directories and requires separate approval before retrying a sandboxed command outside the sandbox. The notes don't quantify any reliability or speed improvement."
+  },
+  {
+    "title": "Shopify will gate key agency and app actions on Partner Health",
+    "url": "https://shopify.dev/changelog/posts/introducing-partner-health-in-the-dev-dashboard",
+    "published": "2026-12-17T20:30:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Action required",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Shopify is rolling out a Partner Health checklist for all Partner organizations. It starts as visibility only, but from early January 2027 an organization needs Good standing to request merchant collaborator access, distribute or release apps, manage Catalog API keys, install third-party apps on development stores or transfer a client store to a merchant. An exact January enforcement date isn't given in the notice.\n\nAn owner or administrator should open Organization settings in the Dev Dashboard, complete the primary business entity details and finish identity verification. Enforcement is organization-level rather than a requirement for each teammate to verify identity for those actions. Handle any separate Hyperwallet verification request in Payouts if it appears. For an agency, check standing before the next client onboarding rather than discovering the block at handover.",
+    "aliases": [
+      "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard"
+    ]
+  },
+  {
+    "title": "Shopify lets apps manage Events subscriptions shop by shop",
+    "url": "https://shopify.dev/changelog/posts/manage-events-subscriptions-for-individual-shops",
+    "published": "2026-12-17T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "In Shopify Admin GraphQL `2027-01`, apps can configure Events subscriptions separately for each installed shop without publishing a new app version. A rules app could let one merchant sync product title changes and another listen for title or vendor changes, with different queries and delivery destinations. With that flexibility comes upkeep: to deploy a query or API-version change, the app must resubmit the complete configuration for each affected subscription on each shop.\n\nShopify recommends a simpler setup if only an on/off switch differs per merchant. Put the shared subscription in `shopify.app.toml`, then use an app-owned boolean metafield as its delivery filter. That keeps the schema and version in one deployment rather than creating a shop-by-shop migration you didn't need.",
+    "aliases": [
+      "https://shopify.dev/changelog/manage-events-subscriptions-for-individual-shops"
+    ]
   }
 ]
