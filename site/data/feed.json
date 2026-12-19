@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T22:36:23+00:00",
+  "checkedAt": "2026-12-19T02:36:23+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -65,7 +65,7 @@
       "name": "Next.js",
       "home": "https://nextjs.org/blog",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "React",
@@ -83,10 +83,25 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 29
+      "count": 30
     }
   ],
   "stories": [
+    {
+      "id": "316b1e8d862ccac3",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "published": "2026-12-18T23:17:24+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 8,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50958822",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "a6d48510c5e02ad0",
       "title": "Polaris 2.1 release candidate update",
@@ -133,6 +148,36 @@
       "brief": true
     },
     {
+      "id": "25836cce9a584c55",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "published": "2026-12-18T19:58:31+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 5,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "59056a2989d41c4a",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "published": "2026-12-18T19:54:46+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 5,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
       "title": "GitHub Copilot retires MAI-Code-1.1-Flash and Kimi K3",
       "url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
       "published": "2026-12-18T19:18:01+00:00",
@@ -167,78 +212,98 @@
       "brief": false
     },
     {
-      "id": "121106b69782a68e",
-      "title": "write_market_metafields scope restricted to app-owned market metafields",
-      "url": "https://shopify.dev/changelog/posts/write_market_metafields-scope-restricted-to-app-owned-market-metafields",
-      "published": "2026-12-18T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "You can no longer use the write_market_metafields access scope to write to merchant-owned market metafields or definitions. This is a…",
+      "id": "7d7402a027ce7cb3",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "published": "2026-12-18T17:30:39+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Release",
+      "score": 7,
+      "summary": "Simon Willison published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
+      "excerpt": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have…",
       "discussion": "",
       "origin": "automatic",
       "brief": false
     },
     {
-      "id": "f1b8e9b9051bf20e",
-      "title": "Added `updatedAt` field to `InventoryTransfer`, `InventoryShipment`, and `InventoryCount`",
+      "title": "Shopify narrows the market-metafield write permission",
+      "url": "https://shopify.dev/changelog/posts/write_market_metafields-scope-restricted-to-app-owned-market-metafields",
+      "published": "2026-12-18T17:00:00+00:00",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Action required",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "Shopify is restricting `write_market_metafields` to namespaces owned by the app. Writing merchant-owned Market metafields, including fields in `custom`, requires `write_markets`. The restriction applies across supported GraphQL Admin API versions and affects definitions as well as values. A single disallowed Market entry in a `metafieldsSet` batch blocks the whole batch. The read scope still covers both kinds of fields.\n\nShopify says existing apps writing to live custom namespaces will receive at least 30 days' notice. If the data belongs to the app, start writing it in `$app` and update the readers; writing into a new namespace doesn't move old values or change what themes or Functions read. If the merchant owns the data and the app needs to keep editing it, request the broader scope instead.",
+      "aliases": [
+        "https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields"
+      ],
+      "id": "121106b69782a68e",
+      "brief": false
+    },
+    {
+      "title": "Shopify adds last-updated timestamps to three inventory objects",
       "url": "https://shopify.dev/changelog/posts/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "The GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer , InventoryShipment , and InventoryCount starting in API version…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "The Shopify GraphQL Admin API adds a required `updatedAt` timestamp to inventory transfers, shipments and counts in version `2027-01`. It reports the last change as a UTC timestamp and works when fetching one record or selecting nodes from the corresponding list. The existing read scopes are enough, and apps that don't ask for the new field aren't required to change anything.\n\nFor a warehouse integration that already polls these objects, the timestamp supplies a way to tell which records have changed since a prior sync. It isn't a new notification channel. Don't assume the presence of a field means the list API can filter or sort by it; check the connection's schema before redesigning the sync.",
+      "aliases": [
+        "https://shopify.dev/changelog/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount"
+      ],
+      "id": "f1b8e9b9051bf20e",
       "brief": false
     },
     {
-      "id": "0a1a470847c21579",
-      "title": "REST Admin API fulfillment responses will require protected customer data access for customer fields",
+      "title": "Shopify REST fulfillment will omit unapproved customer data",
       "url": "https://shopify.dev/changelog/posts/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
-      "kind": "Deep read",
+      "kind": "Action required",
       "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting January 19, 2027, REST Admin API fulfillment responses will apply protected customer data rules in all API versions, rolling…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "From January 19, 2027, Shopify will start rolling out protected customer data checks on REST fulfillment responses across all API versions. Apps without matching approvals lose the relevant name, email, phone or address fields in fulfillment destinations, and the extra phone field under delivery instructions is covered too. Fulfillment events can lose address and coordinate fields. Requests still succeed and unrelated fields are unchanged, which means a label or courier integration could fail downstream without seeing a new HTTP error.\n\nShopify says to request the necessary access before rollout if your app depends on the data. GraphQL already applies the same checks, so migrating isn't a substitute for approval. Test your shipping and fulfillment code against a response where those properties are absent.",
+      "aliases": [
+        "https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields"
+      ],
+      "id": "0a1a470847c21579",
       "brief": false
     },
     {
-      "id": "81d79f7d66db5fe4",
-      "title": "Record inventory counts and track stock by bin",
+      "title": "Shopify exposes bin-level stock and physical counts",
       "url": "https://shopify.dev/changelog/posts/record-inventory-counts-and-track-stock-by-bin",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "The 2027-01 release candidate of the GraphQL Admin API adds bin-based inventory and count APIs so you can track stock…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify's `2027-01` Admin GraphQL release candidate adds the ability to track inventory inside a location, move stock between bins and specify which bins a picker used. A count can be recorded against a particular bin; leaving it out targets the default bin. Damaged or quarantined units can live in dedicated bins rather than relying on older inventory state names. For location totals, the new model exposes fields on `InventoryLocationItem`.\n\nThe older calls still work in `2027-01`, but combining them with bins is risky: Shopify can apply the entire difference from a legacy available-stock adjustment to the default bin while leaving the stock in other bins untouched. Warehouse apps should test counts, moves and location totals together before mixing the two models.",
+      "aliases": [
+        "https://shopify.dev/changelog/record-inventory-counts-and-track-stock-by-bin"
+      ],
+      "id": "81d79f7d66db5fe4",
       "brief": false
     },
     {
-      "id": "11f19b7289b11e0f",
-      "title": "Adding idempotency for `returnCreate`, `returnProcess`, and `returnRequest` mutations",
+      "title": "Shopify makes three return mutations safe to retry with a key",
       "url": "https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations",
       "published": "2026-12-18T17:00:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting in API version 2027-01, the returnCreate , returnProcess , and returnRequest mutations in the GraphQL Admin API accept the…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Starting in GraphQL Admin API `2027-01`, `returnCreate`, `returnProcess` and `returnRequest` accept the optional `@idempotent` directive. If a response is lost and the same operation is retried with the same key, Shopify can return the original result instead of creating a second return or processing another refund. Omitting the directive preserves existing behavior, and these mutations do not accept it in `2026-10` or earlier.\n\nStore one key per intended operation and reuse it on transport retries; a new key on every attempt makes the protection ineffective. Shopify distinguishes an in-flight request using the same key from a key reused with changed parameters. Treat intentional edits as new operations rather than silently resending a different payload under the old key.",
+      "aliases": [
+        "https://shopify.dev/changelog/adding-idempotency-for-returns-mutations"
+      ],
+      "id": "11f19b7289b11e0f",
       "brief": false
     },
     {
@@ -262,18 +327,19 @@
       "brief": true
     },
     {
-      "id": "532d7cb08d48d442",
-      "title": "Merchant organization custom apps are now paused after 180 days of no activity",
+      "title": "Shopify pauses inactive merchant-owned custom apps after 180 days",
       "url": "https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
       "published": "2026-12-18T16:30:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Shopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify now pauses API access for merchant-organization custom apps after 180 days without activity, including admin-created custom apps that have moved to the Dev Dashboard. An app can still show as installed while calls using its tokens receive a `403`. Its credentials, scopes and webhook subscriptions are retained. Public apps and partner-owned custom apps are outside this change.\n\nThis matters for rarely used scripts, such as a seasonal export or an operation run only during a migration. Before assuming a new `403` means a token or scope is wrong, have someone in the owning merchant organization check the app overview. If access is paused, they can reactivate it there and verify their identity if prompted; no reinstall or code update is needed.",
+      "aliases": [
+        "https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity"
+      ],
+      "id": "532d7cb08d48d442",
       "brief": false
     },
     {
@@ -287,6 +353,21 @@
       "score": 7,
       "summary": "Google AI published a technical update. Open the original for the details.",
       "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "c8b759bbf9024fbb",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "published": "2026-12-18T15:33:37+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 5,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def…",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -369,18 +450,19 @@
       "brief": false
     },
     {
-      "id": "88243b2551bd3a7b",
-      "title": "How we built Intelligent UI in ChatGPT",
+      "title": "How ChatGPT streams custom interfaces instead of only text",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "published": "2026-12-18T08:00:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI describes the response system behind interactive ChatGPT answers like a recipe scaler or a selectable chart. It uses JSX, JavaScript and Markdown rather than asking the model to write an entire web page. The server incrementally compiles the output, so the client can show an unfinished block and start work such as image fetching before the rest of the answer has arrived.\n\nOn the device, an isolated runtime executes the generated logic and sends interface changes to native renderers. Local state is meant to persist as new output arrives, so moving a slider needn't be undone by the next batch of tokens. For product builders, the interesting design choice is separating generated interaction logic from rendering: the model can decide what the controls do without needing to produce the entire interface from scratch.",
+      "aliases": [
+        "https://openai.com/index/how-we-built-intelligent-ui"
+      ],
+      "id": "88243b2551bd3a7b",
       "brief": false
     },
     {
@@ -395,6 +477,21 @@
       "summary": "Simon Willison published a technical update. Open the original for the details.",
       "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT…",
       "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "2a26ba02543d4e69",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "published": "2026-12-18T05:30:04+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 8,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50947359",
       "origin": "automatic",
       "brief": false
     },
@@ -489,18 +586,76 @@
       "brief": false
     },
     {
-      "id": "fdbc306787800d20",
-      "title": "OpenAI Codex 0.179.0",
+      "id": "5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 8,
+      "summary": "OpenAI published a technical update. Open the original for the details.",
+      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "cafa28babd98a68f",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 7,
+      "summary": "OpenAI published a technical update. Open the original for the details.",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 8,
+      "summary": "OpenAI published a technical update. Open the original for the details.",
+      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "d6aa18c5f02ff355",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "Anthropic Releases",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 8,
+      "summary": "Anthropic Releases published a technical update. Open the original for the details.",
+      "excerpt": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "title": "Codex 0.179.0 improves terminal navigation and reconnects",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
       "published": "2026-12-17T22:54:28+00:00",
       "source": "OpenAI Codex",
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "OpenAI Codex published version 0.179.0. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Codex 0.179.0 adds a terminal focus mode that hides both sidebars without losing the draft, along with Vim-style transcript selection and a way to expand individual commands in grouped output. The agents overview also supports pinning Cloud tasks, with local pins when shared sections are unavailable. On macOS and Linux you can open or reveal a file from the sidebar.\n\nThe release notes also describe fixes for restoring MCP tools after a temporary HTTP startup failure and preventing duplicate or incomplete replies after reconnecting to Cloud threads. It preserves read-only sandbox restrictions for symlinked directories and requires separate approval before retrying a sandboxed command outside the sandbox. The notes don't quantify any reliability or speed improvement.",
+      "id": "fdbc306787800d20",
       "brief": false
     },
     {
@@ -550,18 +705,19 @@
       "brief": false
     },
     {
-      "id": "c140b89a6ca11036",
-      "title": "Introducing Partner Health for all partners",
+      "title": "Shopify will gate key agency and app actions on Partner Health",
       "url": "https://shopify.dev/changelog/posts/introducing-partner-health-in-the-dev-dashboard",
       "published": "2026-12-17T20:30:00+00:00",
       "source": "Shopify Dev",
       "topic": "Shopify",
-      "kind": "Release",
+      "kind": "Action required",
       "score": 8,
-      "summary": "Shopify Dev published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Partner Health is rolling out to Partner organizations in the Dev Dashboard and Organization settings. You can see your organization’s…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify is rolling out a Partner Health checklist for all Partner organizations. It starts as visibility only, but from early January 2027 an organization needs Good standing to request merchant collaborator access, distribute or release apps, manage Catalog API keys, install third-party apps on development stores or transfer a client store to a merchant. An exact January enforcement date isn't given in the notice.\n\nAn owner or administrator should open Organization settings in the Dev Dashboard, complete the primary business entity details and finish identity verification. Enforcement is organization-level rather than a requirement for each teammate to verify identity for those actions. Handle any separate Hyperwallet verification request in Payouts if it appears. For an agency, check standing before the next client onboarding rather than discovering the block at handover.",
+      "aliases": [
+        "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard"
+      ],
+      "id": "c140b89a6ca11036",
       "brief": false
     },
     {
@@ -673,6 +829,22 @@
       "brief": true
     },
     {
+      "title": "Shopify lets apps manage Events subscriptions shop by shop",
+      "url": "https://shopify.dev/changelog/posts/manage-events-subscriptions-for-individual-shops",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Deep read",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "In Shopify Admin GraphQL `2027-01`, apps can configure Events subscriptions separately for each installed shop without publishing a new app version. A rules app could let one merchant sync product title changes and another listen for title or vendor changes, with different queries and delivery destinations. With that flexibility comes upkeep: to deploy a query or API-version change, the app must resubmit the complete configuration for each affected subscription on each shop.\n\nShopify recommends a simpler setup if only an on/off switch differs per merchant. Put the shared subscription in `shopify.app.toml`, then use an app-owned boolean metafield as its delivery filter. That keeps the schema and version in one deployment rather than creating a shop-by-shop migration you didn't need.",
+      "aliases": [
+        "https://shopify.dev/changelog/manage-events-subscriptions-for-individual-shops"
+      ],
+      "id": "5a5b22f046bbb23c",
+      "brief": false
+    },
+    {
       "id": "87588e29dd0215bb",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -713,21 +885,6 @@
       "score": 6,
       "summary": "Google AI published a technical update. Open the original for the details.",
       "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "5a5b22f046bbb23c",
-      "title": "Manage Events subscriptions for individual shops",
-      "url": "https://shopify.dev/changelog/posts/manage-events-subscriptions-for-individual-shops",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting with version 2027-01 of the GraphQL Admin API, your app can create and manage Events subscriptions for individual shops…",
       "discussion": "",
       "origin": "automatic",
       "brief": false
