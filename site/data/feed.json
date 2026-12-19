@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T05:27:08+00:00",
+  "checkedAt": "2026-12-19T06:36:14+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -197,18 +197,19 @@
       "brief": true
     },
     {
-      "id": "97b2d4b858f48072",
-      "title": "Gemini Helium in GitHub Copilot",
+      "title": "Gemini Helium is generally available in GitHub Copilot",
       "url": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
       "published": "2026-12-18T18:58:43+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 6,
-      "summary": "GitHub Changelog published a technical update. Open the original for the details.",
-      "excerpt": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "GitHub added Google's Gemini Helium to Copilot for tool-assisted development work. GitHub specifically points to multistep coding tasks that require several tool calls, and lists the Copilot app, CLI and VS Code as places to try it. The announcement is an availability update rather than evidence that Helium is faster or better than other models on your own repository.\n\nIt is billed at the provider's list pricing under usage-based billing. GitHub lists Pro, Pro+, Max, Business and Enterprise on that billing setup; annual plans still using premium requests don't include it. Business and Enterprise admins can control availability through model policies, and an organization that has left automatic enablement on may already see it.",
+      "aliases": [
+        "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot"
+      ],
+      "id": "97b2d4b858f48072",
       "brief": false
     },
     {
@@ -420,18 +421,19 @@
       "brief": true
     },
     {
-      "id": "88f5bfc0a828ea1a",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title": "OpenAI measured how closely researchers follow AI agents’ decisions",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "published": "2026-12-18T11:30:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 8,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI looked at how its own researchers oversee work carried out in Codex. From April to November, research-design decisions made by Codex grew 16-fold outside bulk workflows, while traffic rose eightfold. In a multiple-choice check on recent sessions, researchers identified what the agent had done on 51% of the decisions they personally rated most important, versus 33% expected from guessing.\n\nIn the observed October and November work, final answers surfaced just under half of agent design decisions. Researchers later objected to about 6% of decisions, but that does not imply approval of the rest. This is an internal observational study, not an industry-wide measure. One practical takeaway is to have an agent record consequential choices as it makes them, rather than relying on a polished end-of-run recap.",
+      "aliases": [
+        "https://openai.com/index/human-oversight-of-ai-research"
+      ],
+      "id": "88f5bfc0a828ea1a",
       "brief": false
     },
     {
@@ -496,18 +498,16 @@
       "brief": false
     },
     {
-      "id": "bfb1dfb3f52ab1a9",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "title": "NVIDIA finds Arabic prompts improved Arabic speech transcription",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "published": "2026-12-18T05:00:13+00:00",
       "source": "Hugging Face",
       "topic": "Research",
       "kind": "Release",
       "score": 6,
-      "summary": "Hugging Face published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "NVIDIA tested two instructions for Nemotron 3.5 Transcribe on all 6,189 clips in the SADA test set. The Arabic-language prompt reduced word error rate by 19.9% relative to the English prompt. The model weights, recordings, decoder and scorer stayed fixed. Follow-up tests suggest both the language and the exact wording mattered, so the whole improvement can't be assigned to language alone.\n\nNVIDIA also saw improvements across the six test sets it checked from the Open Universal Arabic ASR Leaderboard, but those Arabic and English runs used different hardware. The main result is specific to this model and evaluation, not a rule for every language. For a transcription product, benchmark native-language instructions on real dialects and code-switching before settling on a prompt.",
+      "id": "bfb1dfb3f52ab1a9",
       "brief": false
     },
     {
@@ -556,6 +556,19 @@
       "brief": false
     },
     {
+      "title": "One Qwen4 coding adapter spans three reasoning settings",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "Hugging Face",
+      "topic": "Research",
+      "kind": "Deep read",
+      "score": 5,
+      "origin": "editorial",
+      "summary": "Hugging Face's authors trained a single low-rank adapter for Qwen4-35B-A3B across the three reasoning settings in the Pi coding agent. It changes a small set of trainable weights while keeping the base model frozen. The aim was to retain useful behavior when the agent switches effort levels, since the authors found that gains from training at just one setting did not reliably carry over to the others.\n\nOn SWE-bench Pro Hard, the adapted model at high effort and the base model at high both reached a 69.3% solve rate averaged over three attempts, and the adapted high run used 21% fewer output tokens per solved attempt than the base model at low effort. That is a benchmark result for particular configurations, not a general cost guarantee.",
+      "id": "69748ed582278ac1",
+      "brief": false
+    },
+    {
       "id": "d83a856607b58afd",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -566,21 +579,6 @@
       "score": 7,
       "summary": "OpenAI published a technical update. Open the original for the details.",
       "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "69748ed582278ac1",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "published": "2026-12-18T00:00:00+00:00",
-      "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Deep read",
-      "score": 5,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -641,7 +639,7 @@
       "score": 8,
       "summary": "Anthropic Releases published a technical update. Open the original for the details.",
       "excerpt": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow…",
-      "discussion": "",
+      "discussion": "https://news.ycombinator.com/item?id=50960304",
       "origin": "automatic",
       "brief": false
     },
@@ -690,18 +688,19 @@
       "brief": false
     },
     {
-      "id": "11f9faa2f1c43a76",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "title": "Datasette Paper puts collaborative Markdown next to live data",
       "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
       "published": "2026-12-17T21:14:21+00:00",
       "source": "Simon Willison",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 5,
-      "summary": "Simon Willison published a technical update. Open the original for the details.",
-      "excerpt": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Datasette Paper, demonstrated by its developer Alex Garcia, adds collaborative Markdown documents to Datasette. Multiple authors can work in a document at once. Pasting a filtered Datasette table URL inserts the table, and slash commands can add a custom SQL query. The demo goes beyond a static link by displaying a map for an earthquake row using a custom Leaflet embed.\n\nThis gives a team a way to write the narrative and keep the underlying query in the same place. A weekly operations note could point to a filtered set of exceptions without pasting a new spreadsheet each time. The demonstration shows what's possible in the plugin, rather than establishing suitability for every permissions or deployment setup.",
+      "aliases": [
+        "https://simonwillison.net/2026/Dec/17/datasette-paper"
+      ],
+      "id": "11f9faa2f1c43a76",
       "brief": false
     },
     {
@@ -767,33 +766,32 @@
       "brief": false
     },
     {
-      "id": "ee706ac258555a12",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "title": "IBM tests Granite Switch as a faster routing layer",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "published": "2026-12-17T17:52:43+00:00",
       "source": "Hugging Face",
       "topic": "Research",
       "kind": "Release",
       "score": 7,
-      "summary": "Hugging Face published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "IBM's Granite Switch 4.1.2 updates the Decision adapter and packages several small checking functions, including citation generation and answerability checks, for other models to call. The architecture separates decisions such as routing a question from the model that handles the full response.\n\nIn an AskIBM lab test, an 8B model composed with three adapters took a median 3.65 seconds for a full turn, compared with 8.5 seconds for Claude Sonnet 5's routing call on its own. On 1,000 previously unseen real turns, it agreed with Claude on the answer-or-route choice 85% of the time. Agreement is not an independent measure of correctness, and the latency result is specific to IBM's test setup. It's evidence for benchmarking routing separately, not replacing the whole assistant.",
+      "id": "ee706ac258555a12",
       "brief": false
     },
     {
-      "id": "f8cc91a6207ada03",
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "title": "GitHub Copilot brings personal dotfiles to cloud sessions",
       "url": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
       "published": "2026-12-17T17:45:23+00:00",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 5,
-      "summary": "GitHub Changelog published a technical update. Open the original for the details.",
-      "excerpt": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "GitHub Copilot can now load a user's personal skills, agents and instructions from a `.copilot` directory in their dotfiles repository. Previously, personal customizations stored in a local home directory didn't follow cloud sessions. Repo-level customizations existed already, but those belonged to that project rather than following the user into other projects.\n\nChoose the dotfiles repository in Copilot's cloud settings and enable sync. Personal skills and agents appear under Installed on the Customize page, and agents are selectable when starting a cloud session from GitHub.com. The feature is available on GitHub.com and Enterprise Cloud, with Enterprise Server support planned for 3.25. Keep account-specific credentials out of a repo used to sync instructions.",
+      "aliases": [
+        "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles"
+      ],
+      "id": "f8cc91a6207ada03",
       "brief": false
     },
     {
@@ -845,6 +843,54 @@
       "brief": false
     },
     {
+      "title": "Shopify tests targeted edits to draft-order line items",
+      "url": "https://shopify.dev/changelog/posts/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Deep read",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "Shopify's unstable GraphQL Admin API adds separate mutations to add, update and remove individual line items on a draft order. Instead of submitting the whole list, an integration can change the affected lines and receive the recalculated draft order. Updates and removals address existing lines by `DraftOrderLineItem.uuid`. For updates, omitted fields retain their values; sending an explicit null clears a field.\n\nExisting `draftOrderUpdate` calls still work and still take the full list when changing line items. The new mutations require the same `write_draft_orders` permission as the old workflow but are not in a stable API version yet. This is worth prototyping for merchant quoting or back-office editing flows, not adopting as a stable production dependency today.",
+      "aliases": [
+        "https://shopify.dev/changelog/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items"
+      ],
+      "id": "bca9c45365970d09",
+      "brief": false
+    },
+    {
+      "title": "Shopify order creation stops updating customers without a separate scope",
+      "url": "https://shopify.dev/changelog/posts/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Action required",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "On February 1, 2027, Shopify will require `write_customers` to update existing customer records while creating orders, on both GraphQL and REST across API versions. A GraphQL `customer.toUpsert` matching an existing customer then fails without the scope and the order is not created. REST likewise returns `403` when customer identifiers are accompanied by fields to modify. A REST association using only an ID or email still works.\n\nA subtler change: without the scope, an order can still succeed while leaving the customer's existing default address unchanged. Separately, since December 2, order creation no longer changes an existing customer's email or Multipass identifier, even with the scope. Audit ERP and wholesale integrations for implicit customer writes, not just requests that already return an error.",
+      "aliases": [
+        "https://shopify.dev/changelog/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert"
+      ],
+      "id": "b963ab94a62057e4",
+      "brief": false
+    },
+    {
+      "title": "Shopify opens sales-channel attribute mappings to the Admin API",
+      "url": "https://shopify.dev/changelog/posts/read-and-set-channel-mapping-rules-with-the-graphql-admin-api",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Deep read",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "Shopify GraphQL Admin API `2027-01` exposes listing schemas and lets eligible apps set or delete rules mapping Shopify data to a channel's attributes. A catalogue integration can inspect which source supplies a brand, barcode or material field, then map it to a supported Shopify field or a metafield. It can also identify channels that actually expose a listing schema before loading the details.\n\nChannel apps can manage their own channel; other apps need the matching all-channel read or write access to manage mappings across a store. The update mutation accepts up to 100 additions and 100 deletions, and doesn't apply a partial update when an entry is invalid. This is useful for catalogue onboarding or feed maintenance where defaults don't match the merchant's data model.",
+      "aliases": [
+        "https://shopify.dev/changelog/read-and-set-channel-mapping-rules-with-the-graphql-admin-api"
+      ],
+      "id": "8723581daa2d554d",
+      "brief": false
+    },
+    {
       "id": "87588e29dd0215bb",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -885,51 +931,6 @@
       "score": 6,
       "summary": "Google AI published a technical update. Open the original for the details.",
       "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "bca9c45365970d09",
-      "title": "New GraphQL Admin API mutations to edit individual draft order line items",
-      "url": "https://shopify.dev/changelog/posts/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "In the unstable version of the GraphQL Admin API, you can add, change, and remove individual draft order line items…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "b963ab94a62057e4",
-      "title": "`orderCreate` and REST `POST /orders` require `write_customers` to update an existing customer",
-      "url": "https://shopify.dev/changelog/posts/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting February 1, 2027, the orderCreate mutation and the REST Admin API's POST /orders.json endpoint need the write_customers access scope…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "8723581daa2d554d",
-      "title": "Read and set channel mapping rules with the GraphQL Admin API",
-      "url": "https://shopify.dev/changelog/posts/read-and-set-channel-mapping-rules-with-the-graphql-admin-api",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Read and set channel mapping rules with the GraphQL Admin API As of GraphQL Admin API version 2027-01 , apps…",
       "discussion": "",
       "origin": "automatic",
       "brief": false
