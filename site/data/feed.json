@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T02:36:23+00:00",
+  "checkedAt": "2026-12-19T05:27:08+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -95,7 +95,7 @@
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
-      "score": 8,
+      "score": 9,
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=50958822",
@@ -488,7 +488,7 @@
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
-      "score": 8,
+      "score": 9,
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=50947359",
