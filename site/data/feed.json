@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T18:36:23+00:00",
+  "checkedAt": "2026-12-19T22:36:12+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,13 +83,28 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 30
+      "count": 31
     }
   ],
   "stories": [
     {
+      "id": "8033923ccfbafa08",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "published": "2026-12-19T21:53:24+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 5,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
       "id": "da8a37e0b4973d67",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
       "published": "2026-12-19T16:14:51+00:00",
       "source": "Hacker News",
@@ -114,6 +129,21 @@
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=50965083",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "a99c6c9ba564fe37",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "published": "2026-12-19T13:39:22+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50964854",
       "origin": "automatic",
       "brief": false
     },
@@ -388,7 +418,6 @@
       "brief": false
     },
     {
-      "id": "4f3661a595576792",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "published": "2026-12-18T16:00:00+00:00",
@@ -396,10 +425,12 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "Google AI published a technical update. Open the original for the details.",
-      "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Google's year-end research roundup traces two shifts: Gemini is now a family of models aimed at different workloads, and the infrastructure underneath is becoming more specialised too. Helium is positioned for high-volume requests and parallel subagents; Hydrogen for efficient execution. On hardware, Google introduced separate eighth-generation TPUs for training and inference, then added variants aimed at longer-context workloads and confidential computing.\n\nThe retrospective also links to software developers can evaluate directly. Gemma 4 is available under Apache 2.0, while EmbeddingGemma 2 is designed for on-device search across several media types. The creative section highlights more controllable image editing and music tools that can build on an existing recording. This is a roadmap of work Google chose to highlight, not a side-by-side benchmark of the models or evidence that every product is widely available.",
+      "aliases": [
+        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+      ],
+      "id": "4f3661a595576792",
       "brief": false
     },
     {
@@ -1119,7 +1150,6 @@
       "brief": false
     },
     {
-      "id": "d5c838ae7e38afbc",
       "title": "re2-pyodide v1.1.20261208",
       "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
       "published": "2026-12-17T00:42:42+00:00",
@@ -1127,10 +1157,12 @@
       "topic": "Dev tools",
       "kind": "Release",
       "score": 7,
-      "summary": "Simon Willison published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Simon Willison published re2-pyodide, a WebAssembly build of the Google RE2 Python bindings for applications that run Python through Pyodide. The upstream google-re2 package already has wheels for many native platforms, but lacked an Emscripten wheel. This fills that distribution gap rather than introducing a different matching engine.\n\nIf you ship the same Python project natively and in the browser, Python environment markers can select the upstream wheel outside Emscripten and the new package inside it. RE2 is useful when you want predictable regex matching on untrusted input. The browser wheel is maintained separately for now, and Willison says he hopes to retire it if upstream starts shipping its own.",
+      "aliases": [
+        "https://simonwillison.net/2026/Dec/17/re2-pyodide"
+      ],
+      "id": "d5c838ae7e38afbc",
       "brief": false
     },
     {
@@ -2013,6 +2045,45 @@
       "brief": false
     },
     {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Anthropic Releases",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 8,
+      "origin": "editorial",
+      "summary": "Anthropic is proposing that governments require ongoing independent evaluation inside frontier AI developers rather than relying only on public releases or developer-written safety reports. It says it has already embedded a team from METR, although that arrangement does not match every part of its proposal. The company wants external evaluators to test both models and the developer's risk management practices.\n\nThe proposed evaluators would have access broadly comparable to internal safety staff, with safeguards for privately held and sensitive information. They could publish evidence-backed conclusions without a company's editorial approval, while giving the developer a chance to correct factual errors and allowing narrowly justified redactions. This is a policy proposal, not legislation or a finding that the arrangement works. Staffing an independent evaluator and deciding what to disclose remain open problems.",
+      "id": "18c4d44b746c5f8c",
+      "brief": false
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Hugging Face",
+      "topic": "Research",
+      "kind": "Release",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "Hugging Face's Diffusers.js preview runs supported image, video and music generation pipelines locally in a WebGPU browser. The models are implemented in JavaScript and read the same checkpoint files as the Python tooling. That means you can build a browser-based generation experience without sending each request to a hosted inference API.\n\nThe trade-off is upfront download and device capacity. First runs often fetch several gigabytes of weights before caching them, and supported pipelines and performance vary by hardware. The maintainers recommend Chromium-based browsers for now and pinning the exact package version because the preview API can change. Before choosing it for a customer-facing feature, measure cold-start time on their devices and check the licences for the model and any additional weights you ship.",
+      "id": "1e8315f87ebad291",
+      "brief": false
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Hugging Face",
+      "topic": "Research",
+      "kind": "Deep read",
+      "score": 5,
+      "origin": "editorial",
+      "summary": "Gradium released three open-weight English text-to-speech models in the Phonon line. Including the audio decoder, the 8-bit downloads are 11.5 MB, 14.6 MB and 22.1 MB. The smallest model has nine built-in voices. The team credits a substantially smaller codec for part of the reduction, rather than only shrinking the network that generates speech.\n\nGradium reports that its new 13M model scored 1.83% word error on its difficult-sentence set, against 2.08% for the older 31M model. Listeners in its blind test preferred the new model in 89 of 152 direct comparisons. These are publisher-run English tests, not a guarantee for names, pronunciations or real workloads. The small downloads make it worth testing on a constrained device before judging the quality from file size alone.",
+      "id": "b8d15c129b8995d5",
+      "brief": false
+    },
+    {
       "id": "8613b98d30c20058",
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -2023,51 +2094,6 @@
       "score": 8,
       "summary": "Anthropic Releases published a technical update. Open the original for the details.",
       "excerpt": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "18c4d44b746c5f8c",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "published": "2026-12-15T00:00:00+00:00",
-      "source": "Anthropic Releases",
-      "topic": "AI models",
-      "kind": "Deep read",
-      "score": 8,
-      "summary": "Anthropic Releases published a technical update. Open the original for the details.",
-      "excerpt": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "1e8315f87ebad291",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "published": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Release",
-      "score": 7,
-      "summary": "Hugging Face published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "b8d15c129b8995d5",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "published": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Deep read",
-      "score": 5,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -2178,7 +2204,6 @@
       "brief": false
     },
     {
-      "id": "db0dc8bb8f489155",
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "published": "2026-12-14T18:00:00+00:00",
@@ -2186,10 +2211,12 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Skydive adds live desktop collaboration to ChatGPT on macOS. You can talk or type while it views the screen and interacts with apps, and it can draw an overlay to show where to click. The user can steer or stop it during the session. Launch access covers Business Premium worldwide and Pro outside the UK, EEA and Switzerland. The announcement does not include Plus or give a firm Windows date.\n\nListening and actions draw from existing usage allowances. OpenAI reports about two minutes per task versus 11 minutes for its earlier setup on OSWorld 2.1, with similar accuracy in that comparison. That's a benchmark, not a guarantee for your apps. OpenAI says it does not retain raw screen video or microphone audio, but may retain text summaries, transcripts or action records after a safety flag.",
+      "aliases": [
+        "https://openai.com/index/meet-skydive"
+      ],
+      "id": "db0dc8bb8f489155",
       "brief": false
     },
     {
@@ -2238,7 +2265,6 @@
       "brief": false
     },
     {
-      "id": "31cc73f88193e307",
       "title": "Manage merchant tax registrations with the Tax Registration API and webhook",
       "url": "https://shopify.dev/changelog/posts/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook",
       "published": "2026-12-14T17:00:00+00:00",
@@ -2246,14 +2272,15 @@
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting in GraphQL Admin API 2027-01 , approved Shopify Tax Platform partners can query, upsert, delete, and subscribe to changes…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify's GraphQL Admin API 2027-01 lets approved Shopify Tax Platform partner apps read, upsert and delete a merchant's tax registrations. A companion update webhook fires when registrations are created, changed or removed, including changes through the new mutations. Use its event ID to deduplicate deliveries. The write mutations also support bulk operations for onboarding across multiple jurisdictions.\n\nThis is not a general tax-registration API for any Shopify app. It is for active, approved Tax Platform partners on the shop, and Shopify must approve their tax scopes. Reading registrations or receiving the webhook needs read_taxes; changing registrations needs write_taxes. It gives eligible apps a way to keep records in sync rather than relying on their own copy of registration settings.",
+      "aliases": [
+        "https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook"
+      ],
+      "id": "31cc73f88193e307",
       "brief": false
     },
     {
-      "id": "d64728e485927845",
       "title": "Resolved market metafields on Localization in API version 2027-01",
       "url": "https://shopify.dev/changelog/posts/resolved-market-metafields-on-localization-in-api-version-2027-01",
       "published": "2026-12-14T17:00:00+00:00",
@@ -2261,14 +2288,15 @@
       "topic": "Shopify",
       "kind": "Release",
       "score": 9,
-      "summary": "Shopify Dev published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "As of API version 2027-01 , the Storefront API, Function APIs, checkout UI extensions, and order status UI extensions add…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify API 2027-01 adds resolved market metafields to Localization on the Storefront API, Functions and checkout or order-status UI extensions. Rather than reading metadata from one market, Shopify considers the markets the buyer matches and returns the value from the most specific market that sets it. That is useful for overlapping contexts such as a B2B market within a region. Equal specificity is resolved alphabetically by market handle.\n\nOn Storefront, use marketsMetafield for one entry or marketsMetafields for up to 250 identifiers; the definitions need public storefront read access. Functions get a single-entry query and extensions declare the market keys they need. There is no immediate action required, but plan to migrate off the deprecated Localization.market field and test buyers who match more than one market.",
+      "aliases": [
+        "https://shopify.dev/changelog/resolved-market-metafields-on-localization-in-api-version-2027-01"
+      ],
+      "id": "d64728e485927845",
       "brief": false
     },
     {
-      "id": "645fba18ffc54695",
       "title": "Shop Campaigns data in ShopifyQL's `shop_campaign_insights` is now grouped by order date",
       "url": "https://shopify.dev/changelog/posts/shop-campaigns-data-in-shopifyql-s-shop_campaign_insights-is-now-grouped-by-order-date",
       "published": "2026-12-14T17:00:00+00:00",
@@ -2276,14 +2304,15 @@
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "What changed As of December 14, 2026, the shop_campaign_insights dataset in ShopifyQL counts Shop Campaigns orders, sales, and ad spend…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "ShopifyQL now groups Shop Campaigns orders, sales and spend by the day the order was placed, not the day it was billed. The change took effect on December 14. Most billing happens shortly after an order, but the older method could allocate a late charge to the following day or even a different reporting period.\n\nThe query syntax and fields are unchanged. Historical daily, weekly or monthly figures can move, and recent periods can still gain spend as orders are billed. Invoices continue to use billing date, so a reporting total and an invoice for the same calendar period may differ. If you cache or export this data, re-query past periods rather than comparing old snapshots with fresh totals as if their definitions matched.",
+      "aliases": [
+        "https://shopify.dev/changelog/shop-campaigns-data-in-shopifyql-s-shop_campaign_insights-is-now-grouped-by-order-date"
+      ],
+      "id": "645fba18ffc54695",
       "brief": false
     },
     {
-      "id": "52a8e9e9a47638de",
       "title": "Customer's last order now respects your app's order access scopes",
       "url": "https://shopify.dev/changelog/posts/customer-last-order-now-respects-the-callers-order-access-scopes",
       "published": "2026-12-14T17:00:00+00:00",
@@ -2291,10 +2320,12 @@
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "If your app can read only some of a store's orders, Customer.lastOrder now returns the customer's last order only if…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify now checks order access before returning a customer's last order. With a restricted order scope, Customer.lastOrder returns the actual latest order only if the app can read it. Otherwise it returns null, even when the app can read older orders. It does not fall back to the most recent visible order. Apps that can read all orders are unaffected.\n\nThe rule also applies to CustomerSegmentMember.lastOrderId and the legacy REST customer's last_order_id and last_order_name. Shopify says the change rolls out gradually across all API versions. In CRM, customer segments or workflows, don't interpret a null last order as proof that someone has never bought. Test a customer whose latest order came from a channel outside the app's permissions.",
+      "aliases": [
+        "https://shopify.dev/changelog/customer-last-order-now-respects-the-callers-order-access-scopes"
+      ],
+      "id": "52a8e9e9a47638de",
       "brief": false
     },
     {
