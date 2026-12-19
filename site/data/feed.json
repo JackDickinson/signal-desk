@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T10:36:33+00:00",
+  "checkedAt": "2026-12-19T14:36:20+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,10 +83,25 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 30
+      "count": 31
     }
   ],
   "stories": [
+    {
+      "id": "1747bbfdb23865a8",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "published": "2026-12-19T03:07:18+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50960937",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "316b1e8d862ccac3",
       "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -725,7 +740,6 @@
       "brief": false
     },
     {
-      "id": "26040c66e29ca444",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "published": "2026-12-17T19:24:18+00:00",
@@ -733,10 +747,9 @@
       "topic": "Research",
       "kind": "Deep read",
       "score": 4,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Allen Institute for AI released a vLLM plugin for Molmo 3 that can return points and segmentation masks, rather than relying on a language model to write image coordinates as text. Molmo 3 uses separate grounding components tied to image features. Getting them to run in an inference engine designed around ordinary token generation meant carrying extra image and location data through multiple stages of the request, including when the engine pauses and resumes it.\n\nThe plugin works without a fork of vLLM, but it does not support prefix caching, pipeline parallelism, speculative decoding, beam search or several default compilation modes. Those limitations are worth checking before swapping it into a serving stack. The engineering write-up also makes a broader point: models that fit existing serving engines are much easier to deploy, which can influence which architectures researchers pursue.",
+      "id": "26040c66e29ca444",
       "brief": false
     },
     {
@@ -894,7 +907,6 @@
       "brief": false
     },
     {
-      "id": "87588e29dd0215bb",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
       "published": "2026-12-17T17:00:00+00:00",
@@ -902,10 +914,28 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI's December 17 report describes how it handled election-related use of ChatGPT in 2026, from voter-information responses and neutrality safeguards to identifying AI-generated media. The company says its political safeguards were active in more than 59 million US political conversations in the week before election day and more than 646 million worldwide that week. Those are counts of conversations covered, not measurements of answer quality or effects on voters.\n\nThe report also explains the overlap between provenance metadata and Google's SynthID watermarking for generated images and audio. OpenAI added a public verification tool in May for uploaded media. This offers another signal when journalists or researchers check content, not a complete way to tell whether any arbitrary media is synthetic. The report is a first-party account; it does not independently establish the overall effect of the safeguards.",
+      "aliases": [
+        "https://openai.com/index/global-post-election-report"
+      ],
+      "id": "87588e29dd0215bb",
+      "brief": false
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Google AI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "Google Finance launched globally on iOS on December 17, following its Android debut earlier in 2026. The app combines market news, watchlists and interactive charts with portfolios that sync between mobile and web. An allocation view shows how concentrated your holdings are and where the day's moves came from, while annotations on stock charts supply context for notable price changes.\n\nThe AI feature answers questions about stocks, markets and portfolios and links to relevant web material. The useful distinction is between the quoted market data and the AI's explanation of what might have caused a move. Google's announcement describes the features but does not provide an accuracy evaluation for those explanations.",
+      "aliases": [
+        "https://blog.google/products-and-platforms/products/search/google-finance-ios-app"
+      ],
+      "id": "78f8c504bb7bc87e",
       "brief": false
     },
     {
@@ -924,21 +954,6 @@
       "brief": false
     },
     {
-      "id": "78f8c504bb7bc87e",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Google AI",
-      "topic": "AI models",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Google AI published a technical update. Open the original for the details.",
-      "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
       "title": "Canarics’ account of a Google Cloud suspension",
       "source": "Canarics",
       "topic": "Infrastructure",
@@ -952,7 +967,6 @@
       "brief": false
     },
     {
-      "id": "6d9927df02c46a23",
       "title": "Next.js v16.5.3",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
       "published": "2026-12-17T14:03:24+00:00",
@@ -960,14 +974,12 @@
       "topic": "Dev tools",
       "kind": "Release",
       "score": 6,
-      "summary": "Next.js published version 16.5.3. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "Note This release is backporting bug fixes. It does not include all pending features/changes on canary. Core Changes [lts-active] Make…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Next.js 16.5.3 is a maintenance release, not a roll-up of all the changes on canary. The December 17 notes say the team made the @next/mcp package public again and restored its deploy tests. The release also includes documentation for migrating webpack configuration to Turbopack and expands deploy-mode testing for repeated query matcher values.\n\nIf you're on the 16.5 line, use the release notes to decide whether this patch touches your workflow. In particular, the presence of a migration guide isn't a change to how your webpack configuration runs, and the new matcher coverage is listed as a test change rather than a new routing feature.",
+      "id": "6d9927df02c46a23",
       "brief": false
     },
     {
-      "id": "9c77a1b5e0b62915",
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
       "published": "2026-12-17T14:00:00+00:00",
@@ -975,10 +987,12 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Google AI published a technical update. Open the original for the details.",
-      "excerpt": "Scrolling collage of various artistic works",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Google's December 17 creative-tools retrospective is about what changed when artists could direct the model with more than a text prompt. For Connie He's animated short, the team adapted models to her painted concept art and let animators guide video generation with their own animation. In fashion, designers used Flow to preview combinations of fabrics, colours and staging before cutting physical samples.\n\nGoogle says the work is informing a collaborative version of Flow with a shared timeline, persistent character context and non-destructive edits. That's a product direction, not a claim that all of it is available today. The clearest examples in the piece show AI fitting into an existing process: the artist supplies the style or movement, and the tool helps explore variations without asking the artist to start from a blank prompt.",
+      "aliases": [
+        "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026"
+      ],
+      "id": "9c77a1b5e0b62915",
       "brief": false
     },
     {
@@ -1118,7 +1132,6 @@
       "brief": false
     },
     {
-      "id": "41ca1e71c1d1023b",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "url": "https://huggingface.co/blog/smolswarm",
       "published": "2026-12-17T00:00:00+00:00",
@@ -1126,10 +1139,9 @@
       "topic": "Research",
       "kind": "Deep read",
       "score": 4,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Hugging Face researchers trained Qwen3.5-9B agents on examples of their own successful group work, then tested how those agents collaborated on two maths benchmarks. Four trained teammates reached similar accuracy to 16 teammates using the base model while consuming fewer tokens. The gains largely held as trained teams grew to 16 agents, even though training used groups of four.\n\nThe authors also report that four collaborating agents beat a single agent with the same token allowance and were more than 2.4 times faster on their derived latency measure. That speed figure uses a replay at fixed inference speeds, not a production benchmark. Training on solo answers improved individual performance but made teams less effective. The team released the model, data and evaluation code; the results demonstrate collaboration on these maths tasks, not that adding agents helps arbitrary workflows.",
+      "id": "41ca1e71c1d1023b",
       "brief": false
     },
     {
@@ -1220,7 +1232,7 @@
       "action": "Test interruptions and background voices with real recordings before choosing a model for phone support.",
       "discussion": "https://news.ycombinator.com/item?id=50925298",
       "id": "aca19848d698d837",
-      "brief": false
+      "brief": true
     },
     {
       "id": "6992a219ca332afb",
@@ -1421,7 +1433,6 @@
       "brief": false
     },
     {
-      "id": "3cef9ca62357ef74",
       "title": "ShopifyQL `sessions` queries now include server-side-only sessions",
       "url": "https://shopify.dev/changelog/posts/prepare-session-queries-for-expanded-server-side-activity",
       "published": "2026-12-16T14:00:00+00:00",
@@ -1429,10 +1440,12 @@
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "What's changing Shopify Analytics now records sessions identified only through server-side events, alongside sessions with browser tracking. The session_browser_activity field…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify Analytics now distinguishes sessions observed by browser tracking from those seen only in server-side events. The ShopifyQL sessions field session_browser_activity reports detected when the browser fired and not_detected for server-side-only sessions. Shopify says server-side-only records extend back to September 21, 2026.\n\nThe default changes with API version 2027-04. Before then, an unfiltered query still counts browser-detected sessions only. In 2027-04 and later, and already in unstable, unfiltered queries count both. That can increase the denominator and change figures such as conversion rate without an equivalent change in shopping behaviour. Add an explicit WHERE filter for detected to preserve the old definition; a HAVING filter does not override the automatic filter on older versions. Shopify's own session reports and merchants' saved session reports already apply the detected filter.",
+      "aliases": [
+        "https://shopify.dev/changelog/prepare-session-queries-for-expanded-server-side-activity"
+      ],
+      "id": "3cef9ca62357ef74",
       "brief": false
     },
     {
@@ -1544,7 +1557,6 @@
       "brief": false
     },
     {
-      "id": "b9e09e746230010f",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "published": "2026-12-16T00:00:00+00:00",
@@ -1552,10 +1564,25 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Deutsche Telekom built a prototype that translates ordinary phone calls inside the carrier network, so neither caller needs a separate translation app or even a smartphone. The team reported taking roughly a year from OpenAI's first demo to a working network-integrated experience. It tested smaller laptop-to-laptop prototypes first, which it says Codex helped bring down from a day or more of work to hours for some experiments.\n\nThe hard part was preserving normal conversation. Starting translation earlier reduces awkward pauses but leaves less context for accents, interruptions and ambiguous phrases. The team also found that a model could try to act on a spoken request instead of translating it, which led to changes in how they tested and constrained the experience. These are prototype findings from a vendor case study, not a general availability announcement or an independently measured call-quality result.",
+      "aliases": [
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      ],
+      "id": "b9e09e746230010f",
+      "brief": false
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "Hugging Face",
+      "topic": "Research",
+      "kind": "Release",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "Hugging Face released tokenizers 1.0 with much faster text encoding and WebAssembly bindings for browsers and edge runtimes. The maintainers report up to about 50 times higher single-thread throughput than the 0.23 line in their tests. That is an upper-end result for tokenisation itself, not an estimate of how much faster a whole model will respond.\n\nThe project compared version 1 against 0.23.3 across 3,611 distinct tokenizers. It reports 99.99% identical encodes on its document and conversation evaluations, with differences concentrated in some BERT-style tokenizers after Unicode and punctuation handling changes. Version 1 ships Python wheels and Node bindings alongside the new browser package. It does not yet expose a tokenizer training API. If exact token IDs matter to a pipeline, check parity with its own tokenizer and languages before upgrading.",
+      "id": "21f8014500f758da",
       "brief": false
     },
     {
@@ -1569,21 +1596,6 @@
       "score": 7,
       "summary": "OpenAI published a technical update. Open the original for the details.",
       "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "21f8014500f758da",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "published": "2026-12-16T00:00:00+00:00",
-      "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Release",
-      "score": 6,
-      "summary": "Hugging Face published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -1649,7 +1661,6 @@
       "brief": false
     },
     {
-      "id": "c876e3b0ceac1fe4",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
       "published": "2026-12-15T22:07:20+00:00",
@@ -1657,10 +1668,13 @@
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "Gemini Decision 2 returns scores for fixed questions about an input rather than generating a written answer. A single request can evaluate yes/no questions, multiple-choice options or rubric scores across text, images, audio, video or PDFs. At launch, Google lists it at $0.10 per million input tokens with no output charge; shared input is billed once per request rather than once for each question. It is available via AI Studio and in public preview for Gemini for business.\n\nGoogle reports a score of 79 on the Artificial Analysis Decision Index, up 13 points, and end-to-end API latency of 120–170 milliseconds. It cites support for long inputs of up to 256K tokens. The fit is a workflow with a defined decision, such as routing support calls or triaging documents. Benchmark scores and provider latency figures are not a substitute for testing errors and confidence thresholds on your own examples.",
+      "aliases": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+      ],
+      "id": "c876e3b0ceac1fe4",
       "discussion": "https://news.ycombinator.com/item?id=50911482",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -2667,7 +2681,7 @@
       "action": "Replay hard examples you already have and compare completion rate, elapsed time and total cost. Limit what long-running runs can change.",
       "related": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "id": "c530ccf1893932c2",
-      "brief": true
+      "brief": false
     },
     {
       "id": "662f458f4b052a7a",
