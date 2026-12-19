@@ -581,5 +581,93 @@
     "aliases": [
       "https://shopify.dev/changelog/read-and-set-channel-mapping-rules-with-the-graphql-admin-api"
     ]
+  },
+  {
+    "title": "Shopify updates Polaris 2.1 RC filters and React 18 support",
+    "url": "https://shopify.dev/changelog/posts/polaris-2-1-release-candidate-update",
+    "published": "2026-12-18T22:00:00+00:00",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Shopify refreshed the Polaris 2.1 release candidate with numeric and single-currency money filters, support for showing only selected rows in more table setups, and a retry state when list filter values fail to load. Existing apps using the RC build receive the changes on refresh; the release notes also cover the `@shopify/polaris-types@next` package. This is still a release candidate, not a stable-release announcement.\n\nProgrammatic date picker changes now emit non-bubbling events so an enclosing App Bridge save bar does not treat server-populated values as merchant edits; user selections still bubble. Shopify also fixed React 18 hydration warnings for event handler props and says invalid events work on React 18 and 19. Recheck dates, discard/reset and table selections on an embedded app already running the RC."
+  },
+  {
+    "title": "Datasette links public data search directly to table import",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "published": "2026-12-18T21:31:00+00:00",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Two Datasette plugins shown in the December 18 Advent demo connect discovery to import. The open-data search plugin looks for datasets on government portals using Socrata, then fills in the URL for the import plugin. The latter can also take a CSV, TSV or JSON URL directly. Its job is to get rows into a Datasette table without asking the user to download and re-upload a file manually.\n\nThis is useful for an analyst who wants to join a published dataset with their own operational data and start querying it quickly. The demo isn't a claim of support for arbitrary government portals or automatic source refresh. Check the source's update cadence and licence before treating an import as a recurring operational feed.",
+    "aliases": [
+      "https://simonwillison.net/2026/Dec/18/search-open-data-portals"
+    ]
+  },
+  {
+    "title": "Dive Makeup releases an open-source desktop tutor with voice and screen annotations",
+    "url": "https://github.com/web-casa/divemakeup",
+    "published": "2026-12-18T05:30:04+00:00",
+    "source": "Hacker News",
+    "topic": "AI models",
+    "kind": "Discussion",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Dive Makeup is an open-source Go desktop app that aims to give spoken guidance and point to things on screen. The project positions it as a Skydive alternative for macOS 14 and later, Windows and Linux, with support for using your own model provider or an Ollama model. The public repo describes tutor mode as read-only by default; automated changes are separate and require opt-in.\n\nThe useful distinction is that an assistant can point to a setting while you remain in control of the keyboard, rather than acting on your behalf. Platform support and the roughly 30 MB footprint are project claims. This isn't an independent privacy or reliability assessment; check which provider receives screen context before using it with client work."
+  },
+  {
+    "title": "How a small wealth firm turned AI prototypes into routine office tools",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Abundance Wealth Counselors started with back-office jobs such as splitting tax PDFs into separately named files and moving information from administrator emails into custodian forms. Another workflow took records of sent Mailchimp campaigns and recipients, packaged them with Excel templates and saved the result to Box. The operations lead ultimately turned that routine into a Python script, so ordinary runs no longer needed an AI API call.\n\nThe team also uses ChatGPT to prepare interview material and Codex to build internal tools. The published account is an OpenAI customer story and does not establish independently measured savings or a repeatable return. The useful idea for a small firm is to use AI to develop and refine a workflow, but switch predictable steps to ordinary code once the rules are understood.",
+    "aliases": [
+      "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    ]
+  },
+  {
+    "title": "Qodo reports faster reviews with GPT‑5.6 and more acted-on findings with GPT‑6",
+    "url": "https://openai.com/business/customer-stories/qodo/",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "In an OpenAI customer case study, code-review vendor Qodo says GPT‑5.6 delivered reviews 1.5 times as fast and used roughly half the tokens per review compared with GPT‑5.5 on its own benchmark. Its evaluation uses realistic pull requests with validated issues and checks whether the model correctly identifies both the issue and its location. It tracks cost and latency separately.\n\nQodo reports a roughly 20% relative increase in the share of findings users acted on when it moved from GPT‑5.6 Sol to GPT‑6 Sol, a different comparison from the speed test. It also says GPT‑6 Luna had better precision and lower costs in its tests, while Sol had the best recall. These are company-reported outcomes, not independent measurements or guarantees for another codebase.",
+    "aliases": [
+      "https://openai.com/business/customer-stories/qodo"
+    ]
+  },
+  {
+    "title": "OpenAI and Etched report a kernel reaching 97% of a hardware performance estimate",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "OpenAI says its models used Etched's architecture documentation to write a numerically accurate kernel for Kimi-K3's gated attention and tune it to 97% of the estimated hardware ceiling in 28 hours. That ceiling is calculated for the workload from hardware limits; it isn't 97% of all possible inference performance, nor a comparison with a GPU service.\n\nOn a different test starting from an already tuned Kimi-K3-2.8T implementation, the collaboration reported a 14.2% increase in prompt-processing throughput per chip in 30 hours. Improvements during token generation for DeepSeek-V3.1 varied significantly with concurrency. The results come from the two companies and show selected workloads on Etched hardware. They don't tell you how much a typical serving deployment would save.",
+    "aliases": [
+      "https://openai.com/index/faster-inference-with-etched"
+    ]
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "published": "2026-12-18T00:00:00+00:00",
+    "source": "Anthropic Releases",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "source-only"
   }
 ]
