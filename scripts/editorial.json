@@ -669,5 +669,141 @@
     "kind": "Deep read",
     "score": 8,
     "origin": "source-only"
+  },
+  {
+    "title": "Separate policy for Copilot in GitHub Mobile",
+    "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "published": "2026-12-18T13:32:36.000Z",
+    "source": "GitHub Changelog",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "GitHub Copilot Business and Enterprise administrators can now disable Copilot in GitHub Mobile without disabling it on GitHub.com. The generally available switch sits under the enterprise policy for Copilot in the cloud. It follows the parent setting by default, so the announcement does not mean mobile access was silently removed for existing teams.\n\nThis matters if your organisation permits browser-based Copilot but treats access from mobile devices differently. Previously the same policy controlled both surfaces, forcing admins to make one decision for both. The new setting makes mobile a separate decision within the broader cloud policy, not an independent way to enable Copilot when cloud access is off.",
+    "action": "Review the mobile sub-policy in your enterprise AI controls.",
+    "aliases": [
+      "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga"
+    ]
+  },
+  {
+    "title": "Corrected VS Code agent counts in Copilot usage metrics",
+    "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+    "published": "2026-12-18T00:58:37.000Z",
+    "source": "GitHub Changelog",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "GitHub fixed double counting of VS Code Copilot agent edits in usage reports starting with data for December 11, 2026. After VS Code moved agent mode to the Copilot SDK in September, an edit could appear once as an agent edit and again as chat-panel agent activity. Some edits were also counted as prompts. The corrected reports count edits under agent_edit only, lowering overall line and interaction totals without any change in actual usage or billing.\n\nThe fix applies to enterprise, organisation and user reports, in both daily and 28-day views. GitHub did not correct the earlier dates, so a rolling view can temporarily mix inflated and corrected numbers. If a dashboard shows a sudden drop, check the date and client before treating it as an adoption change.",
+    "action": "Annotate December 11 as a reporting break in internal Copilot dashboards.",
+    "aliases": [
+      "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics"
+    ]
+  },
+  {
+    "title": "GitHub Copilot app versions now available in the usage metrics API",
+    "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+    "published": "2026-12-18T00:46:43.000Z",
+    "source": "GitHub Changelog",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "GitHub's Copilot usage metrics API now reports the last app version it observed that day for a user, alongside a UTC sampling timestamp. The new last_known_app_version entry is grouped by Copilot app. You can use it to check whether a rollout is reaching users or see whether a reported problem tracks an older app version.\n\nThe field is available in enterprise and organisation per-user daily reports and in the daily records inside 28-day per-user reports. It does not appear in aggregate reports, and GitHub is not backfilling it. A missing value means no version was observed for that user that day, not necessarily that they are on an old version. The usage metrics policy and the relevant reporting permission must be enabled.",
+    "aliases": [
+      "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga"
+    ]
+  },
+  {
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means/",
+    "published": "2026-12-18T00:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "OpenAI introduced a Marketing plugin for ChatGPT that brings existing brand material and connected tools into campaign work. Its examples begin with things a team already has, such as interview notes in Slack, a brand guide in Notion, or approved photographs in Dropbox. ChatGPT can compare inputs and help turn them into a brief, a set of email drafts, or concepts for ads, video and landing pages.\n\nThe integrations cover different stages rather than replacing the whole marketing stack: Canva and Adobe can help make assets, HubSpot and ActiveCampaign can receive draft copy, and tools such as Supermetrics can support post-launch analysis. Actual access depends on permissions and configuration. The launch post shows example workflows and testimonials, not evidence that the resulting campaigns deliver better conversion or can be published without review.",
+    "aliases": [
+      "https://openai.com/index/market-beyond-your-means"
+    ]
+  },
+  {
+    "title": "Claude Code v2.1.352",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "published": "2026-12-17T18:35:15.000Z",
+    "source": "Claude Code",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Claude Code 2.1.352 fixes a case where interrupting Claude with a new message could lead it to repeat a connector action, such as sending an email. It also fixes resumed sessions writing memories despite auto-memory being disabled, and Windows session history losing messages when another application briefly locks the transcript file.\n\nFor day-to-day use, /mcp now tells you when project servers are awaiting approval or have been rejected, while /model reflects models offered by a Claude apps gateway. The command-line and VS Code review tools also change how Opus 5.5 and Fable below maximum effort report findings: they prioritise missed bugs and can hide minor findings by default. Treat that as a change in review output, not evidence that a quieter review found fewer underlying issues."
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted/",
+    "published": "2026-12-17T00:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "PerfectTed replaced part of its manual events-sampling workflow with an intake form and an agent that recommends which events to support, what products to send and in what quantities. Staff make the final decision. A second integration connects approved requests with warehouse and logistics tools, so staff no longer need to copy those decisions between systems. PerfectTed reports roughly 600 hours freed across the events workflow.\n\nThe brand also uses ChatGPT to develop campaign mock-ups before briefing photographers and to convert hand sketches into supplier drawings. OpenAI's customer case study reports that some campaign work moved from months to weeks. These are customer-reported results, not an independent productivity study. The most transferable detail is that the team connected a recommendation to the next operational step, rather than leaving staff to re-enter it.",
+    "aliases": [
+      "https://openai.com/business/customer-stories/perfectted"
+    ]
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "published": "2026-12-17T00:00:00.000Z",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Hugging Face researchers published an interactive directory of 72 organisations that evaluate AI models outside the companies that develop them. It lists their specialties, location, disclosed relationships with model makers and available evaluation resources. The authors drew on public system cards, evaluator reports and announcements; arrangements that were never disclosed are not captured.\n\nOf those organisations, 31 had publicly documented access to a model before release, worked directly inside a developer's evaluation process, or both. The gap was especially stark by specialty: 15 of 19 organisations focused on safeguards, red-teaming, control or monitoring had one of those forms of access, versus one of 16 focused on consumer or child safety, societal harms, fairness or regional context. The directory is useful for finding evaluators and understanding why published evaluations may leave some questions unanswered."
+  },
+  {
+    "title": "New STORE_CREDIT_PAYMENT_FAILED error code for subscription billing attempts",
+    "url": "https://shopify.dev/changelog/posts/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts",
+    "published": "2026-12-16T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Starting with Shopify GraphQL Admin API 2027-01, a subscription billing attempt can report STORE_CREDIT_PAYMENT_FAILED. That means Shopify neither applied store credit nor charged the saved payment method. On eligible subscriptions, Shopify tries store credit first and only uses the saved method for the balance after that succeeds. One possible cause is the balance changing mid-attempt.\n\nThe code appears in GraphQL billing-attempt errors and as store_credit_payment_failed in the failure webhook for subscriptions on 2027-01 or later. Earlier versions report generic errors. Update exhaustive error handlers before upgrading. A new billing attempt uses the current balance and can succeed, but it can fail again, so don't assume that retrying settled the renewal.",
+    "aliases": [
+      "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts"
+    ]
+  },
+  {
+    "title": "Function-backed Admin API objects now share consistent function references",
+    "url": "https://shopify.dev/changelog/posts/function-backed-admin-api-objects-now-share-consistent-function-references",
+    "published": "2026-12-16T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Shopify's GraphQL Admin API 2027-01 standardises how several Function-backed objects reference a Shopify Function. Cart transformations, delivery customisations and payment customisations should read shopifyFunction.id instead of functionId. The old fields are deprecated rather than removed, and earlier API versions are unchanged.\n\nFulfilment constraint rules also gain the new reference field. The delete mutation adds deletedId, while the existing success field stays. Rule updates can now write metafields without resending delivery methods, and leave unspecified metafields alone. Invalid metafields return INVALID_METAFIELDS without applying the change. Review clients that depend on the older INPUT_INVALID code before switching API versions, as well as any generated types or queries that still reference functionId.",
+    "aliases": [
+      "https://shopify.dev/changelog/function-backed-admin-api-objects-now-share-consistent-function-references"
+    ]
+  },
+  {
+    "title": "REST Admin API draft order create, update and complete now redact protected customer data",
+    "url": "https://shopify.dev/changelog/posts/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data",
+    "published": "2026-12-16T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Shopify now applies protected customer data approvals to REST draft-order create, update and complete responses across all Admin API versions. Without the right approval, the response omits protected values such as the draft order's email and addresses, or the linked customer's name, phone, email and default address. The write can still succeed, and apps may still submit those fields on create or update; they should not assume the response echoes them back.\n\nThis aligns the write responses with other draft-order and customer endpoints. Apps already approved for the affected fields see no change. Audit any downstream invoice, fulfilment or confirmation-email code that treats those values as required, and check the relevant protected-data approvals. Store-admin-created custom apps also depend on the store's protected customer data level.",
+    "aliases": [
+      "https://shopify.dev/changelog/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data"
+    ]
   }
 ]
