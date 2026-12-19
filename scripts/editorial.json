@@ -933,5 +933,139 @@
     "aliases": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
     ]
+  },
+  {
+    "title": "List GitHub Code Quality findings with the GitHub MCP server",
+    "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+    "published": "2026-12-17T21:38:38.000Z",
+    "source": "GitHub Changelog",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "The GitHub MCP server can now list existing GitHub Code Quality findings in a repository. It can list open or dismissed findings, sort them by age and page through them. This removes the need to look up a finding number in the browser before asking an assistant to inspect it. The existing single-finding tool can still retrieve the detailed record once a finding is selected.\n\nThe new tool reads findings that GitHub Code Quality has already recorded; listing them doesn't run a scan or fix code. It requires the code_quality toolset, a repository with GitHub Code Quality enabled and permission to view the findings. GitHub lists availability for Team and Enterprise Cloud, not Enterprise Server.",
+    "aliases": [
+      "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server"
+    ]
+  },
+  {
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble/",
+    "published": "2026-12-15T18:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "This OpenAI essay argues that better AI advice doesn't necessarily make it efficient to advise people on every decision. Even a good recommendation carries a cost when someone must pause, explain context, read the advice and translate it into action. The essay calls the zone where people are better left to use their own judgement the judgement bubble.\n\nThat zone can shrink when an assistant can hand over a finished artifact, such as a memo, without interrupting work. It can remain large in a live conversation, where timing and reading the room matter. It can also grow if advice gives someone enough understanding to make a decision they previously delegated to an expert. This is a framework, not an empirical prediction. For product design, it suggests testing whether an interruption earns its place rather than measuring helpfulness by how often an assistant speaks.",
+    "aliases": [
+      "https://openai.com/index/the-judgement-bubble"
+    ]
+  },
+  {
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "published": "2026-12-15T18:00:00.000Z",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Google Flow's redesigned agent can plan, generate and edit a multi-shot video up to 60 seconds in one thread. A creator can start with a brief and reference assets, develop a shot list, add narration and music, and revise a clip or other element without rebuilding the whole sequence. The final cut can be resized for landscape, portrait or square delivery.\n\nEarly access is on desktop web for eligible Google AI Ultra subscribers aged 18 or older, with broader rollout planned for early 2027. Eligible users can return to classic Flow in settings. During preview, planning and code execution cost no extra, but generating images and videos still uses standard Flow credits. A 60-second export is a feature limit, not a promise about how many iterations or credits it takes to get a usable cut.",
+    "aliases": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"
+    ]
+  },
+  {
+    "title": "New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method",
+    "url": "https://shopify.dev/changelog/posts/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
+    "published": "2026-12-15T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify GraphQL Admin API 2027-01 adds a mutation to correct the billing address of a PayPal billing agreement or an imported remote card without importing the payment method again. It takes a customer payment-method ID and the updated address, returns the updated payment method and requires the write_customer_payment_methods scope. Other payment-method types return a user error.\n\nThe important boundary is where the change lands. The address changes in Shopify, not at the gateway. The mutation does not reverify the payment method or charge the customer. That makes it useful for correcting Shopify's stored address after a migration, not for updating what the payment provider holds. The change is additive; existing integrations do not have to adopt it.",
+    "aliases": [
+      "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method"
+    ]
+  },
+  {
+    "title": "Change an order's shipping address during an order edit and get recalculated taxes",
+    "url": "https://shopify.dev/changelog/posts/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes",
+    "published": "2026-12-15T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify's 2027-01 GraphQL Admin API lets an app stage a shipping-address change and see the recalculated taxes before committing an order edit. The operation returns a CalculatedOrder; the saved order only changes when the edit is committed. The app needs the write_order_edits scope. Only supplied address fields change, and a new staged address replaces the previous staged change.\n\nIt's limited to wholly unfulfilled orders and can't be mixed with other staged changes, such as item or discount edits, in the same session. The sales channel may also restrict address changes or changes to country or region. Updating the address of a fulfilled order still uses orderUpdate, which does not recalculate tax in that case. Check those limits before offering this as a general-purpose address correction.",
+    "aliases": [
+      "https://shopify.dev/changelog/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes"
+    ]
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "published": "2026-12-15T15:47:52.000Z",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Multiverse Computing demonstrated a low-cost SO-101 arm using Ash-Droid to put a pen in a mug and hand a snack bar to a person. The team trained those tasks in simulation without recording a demonstration on the real arm. In the demo, two camera feeds and a text instruction were processed on an 8 GB Jetson Orin Nano Super alongside the arm, without a cloud GPU controlling it.\n\nThe team reports 230 milliseconds per model decision on the Jetson from an earlier benchmark. On a separate RTX 5080 comparison, the compact model used 3.3 GB rather than 7.6 GB and had 78 ms median decision time versus 131 ms for its comparison model. These are two tasks on one desk, not repeatability figures. The team is still measuring physical success rates, and the checkpoints fine-tuned for this arm were not released."
+  },
+  {
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "published": "2026-12-15T14:53:47.000Z",
+    "source": "Hacker News",
+    "topic": "AI models",
+    "kind": "Discussion",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "The Go project clarified what it expects of contributors who use language models. It doesn't ban AI assistance, but a human must own the submission, understand the changes well enough to explain them and be able to discuss any issue they comment on. AI tools aren't listed as co-authors. Bug reports should explain who or what is actually affected, rather than presenting speculative impact as urgent.\n\nChange descriptions need a concise opening summary, preferably written by the contributor. A rough draft can still be shared for help if it's clearly marked as unreviewed or work in progress. Maintainers can close work that doesn't meet the policy and restrict repeat offenders. The practical test before requesting review is whether you can explain why the change is worth a maintainer's time."
+  },
+  {
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "published": "2026-12-15T14:00:00.000Z",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Google's second AI & Economy ATLAS report examines about 60 million de-identified AI interactions across 151 countries. One finding is that similar tasks account for much of work use: about 12% of more than 2,000 activities make up nearly three quarters of work-related AI conversations. They include writing, visual work and data analysis. Workers using AI span occupations representing more than 90% of employment; that isn't the percentage of workers who use it.\n\nThe report also finds that the country-level adoption gap between the top and bottom fifths is much smaller among active internet users than across all adults. That makes access an important part of the story. About nine in ten sampled conversations were not work-related. These are patterns in the data Google analysed, not a measure of productivity or a census of all AI use.",
+    "aliases": [
+      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"
+    ]
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+    "published": "2026-12-15T08:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Indian marketplace Meesho uses a review system called mReview, built with GPT-6.1 Sol and the Codex SDK, to inspect pull requests and related code. Separate passes flag potential logic, security or performance problems, check that those findings have supporting evidence, and remove duplicates. A low-risk pull request can be approved automatically only once its comments are resolved. Higher-risk or uncertain changes go to a human reviewer.\n\nOne example involved a test that assigned identical prices to different products, so it couldn't detect a mix-up between them. The reviewer flagged the weak test before merge. Meesho tracks which bugs the system finds independently and which comments developers resolve. The article is a vendor case study: it gives a concrete example of the controls, not a controlled estimate of how many bugs the system prevents.",
+    "aliases": [
+      "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    ]
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "published": "2026-12-15T06:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "OpenAI reports that, in November 2026, the top tenth of eligible firms generated 8.1 times as many output tokens per active user as firms near the median, compared with a 4.9 times gap in May. The typical group was using more AI as well. OpenAI also says its agent-oriented products accounted for 76% of measured enterprise output tokens in November, versus 38% six months earlier.\n\nThese numbers come from OpenAI's own enterprise usage data. Product type is a proxy for agent use, and generating more tokens does not establish that an organisation is more productive. The report includes workflow examples such as BNY's contract review process and offers an enterprise sign-in benchmark. For an internal pilot, measure a completed job, error rate or review time rather than trying to close the token gap itself.",
+    "aliases": [
+      "https://openai.com/index/enterprise-ai-in-2027"
+    ]
   }
 ]
