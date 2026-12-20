@@ -1544,5 +1544,130 @@
     "kind": "Discussion",
     "score": 10,
     "origin": "source-only"
+  },
+  {
+    "title": "datasette 1.0a49",
+    "published": "2026-12-16T05:30:37.000Z",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Datasette 1.0a49 adds a way to extract columns into a separate table. Select the fields to split out and the original table can refer to the new one through a foreign key. That gives users a browser-based route to normalising data rather than doing the whole operation by hand in SQL. The alpha also introduces an API explorer.\n\nPermission debugging is more selective: Datasette retains the 200 latest checks, but now distinguishes checks that authorised an action, such as updating a row, from checks used only to decide whether to display a button. That matters because a single page can perform many of the latter. Developers investigating access decisions can focus on the checks that affected a real request."
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "published": "2026-12-16T00:00:00.000Z",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Brex is piloting OpenAI’s Daybreak tools for application-security review. The idea is to help engineers triage findings as code ships, not to hand over the decision to fix or ship anything. Brex’s head of trust describes a proposed test using a known issue in a single repository, with an engineer examining the findings and verifying any fix.\n\nOpenAI’s customer story reports that Brex’s engineers could identify relevant alerts more quickly and saw fewer false alarms. It provides no measured time saving, historical baseline or miss rate, so it’s early qualitative evidence rather than proof of a production gain. Brex said enterprise data retention controls and not using its data for model training were important to the decision to try it."
+  },
+  {
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "published": "2026-12-15T23:54:07.000Z",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Simon Willison demonstrated a Fly Sprites backend for Datasette Agent. The plugin lets the agent do data preparation that is awkward in SQL alone, such as importing an unfamiliar format or cleaning data with a short program, in a separate execution environment rather than in the Datasette web process.\n\nThis is the first backend for the new Datasette Agent sandbox abstraction, not a requirement for running Datasette or the only planned option. The demo coincides with Fly’s Sprites 2.0 launch and shows the architecture working; it does not establish the cost or suitability for a team’s own data. Anyone considering it for internal datasets should review what leaves Datasette and how the sandbox is isolated before making it part of a workflow."
+  },
+  {
+    "title": "Is insurance the answer?",
+    "published": "2026-12-14T18:00:00.000Z",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "An OpenAI essay proposes requiring insurance for certain internal deployments of powerful AI agents. Its suggested trigger is loss of control by the deployer, not necessarily proof that the incident caused enormous damage. Underwriters could ask for an assessment of foreseeable problems and independent scrutiny of the steps taken to reduce them. If a law required coverage, an insurer declining to cover a deployment could slow or stop it.\n\nThe essay also considers a shared insurance pool that could encourage labs to exchange safety information. This is a governance proposal, not an available product or requirement. The authors acknowledge that insurance is poorly suited to some catastrophic losses and would not address all AI risks. The open question is whether an insurer could price the risk reliably enough for coverage to have the intended effect."
+  },
+  {
+    "title": "Multiple payment accounts for third-party payment providers",
+    "published": "2026-12-10T17:00:00.000Z",
+    "url": "https://shopify.dev/changelog/posts/multiple-payment-accounts-for-third-party-payment-providers",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify now lets participating third-party payment apps use separate accounts for different business entities inside one merchant store. The same provider can serve those entities while Shopify directs each payment to the corresponding account. It’s an opt-in capability for payments providers, not a configuration change that ordinary storefront apps need to make.\n\nOnboarding is the piece that changes: the provider keeps the gateway reference supplied when the merchant starts setup and passes it into `paymentsAppConfigure`. The result includes the redirect back to the right payment settings in Shopify admin. Providers adopting it should test onboarding more than one entity in a single store and check that each setup returns to its own account settings.",
+    "aliases": [
+      "https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers"
+    ]
+  },
+  {
+    "title": "`LineItem` now includes `returnPromises`",
+    "published": "2026-12-10T15:00:00.000Z",
+    "url": "https://shopify.dev/changelog/posts/lineitem-now-includes-returnpromises",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify’s 2027-01 GraphQL Admin API adds `returnPromises` to order line items. It exposes the terms recorded when a specific item was added to the order, rather than requiring an integration to assume the merchant’s current policy was also the policy the customer was offered. The terms can include the return-window length and start, an extension when the deadline falls on a non-business day, and a percentage restocking fee.\n\nThe list is empty if Shopify recorded no terms, so an empty result should not be interpreted as a guarantee that a return is allowed or prohibited. This is an additive read field for authorised order integrations. It’s useful for returns portals and customer support tooling that need to show the original terms next to the item.",
+    "aliases": [
+      "https://shopify.dev/changelog/lineitem-now-includes-returnpromises"
+    ]
+  },
+  {
+    "title": "Declarative collection reorders with operation in API version 2027-01",
+    "published": "2026-12-10T13:00:00.000Z",
+    "url": "https://shopify.dev/changelog/posts/declarative-collection-reorders-with-operation",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Shopify adds a declarative `operation` input to `collectionReorderProducts` in Admin API 2027-01. An app can move a block of products to a given place or put individual products at final indexes. Shopify interprets the request against the collection order at execution time, so the app does not have to fetch and reconstruct a sequence of moves first. The new input handles up to 1,000 products, compared with 250 for `moves`.\n\nThis remains an asynchronous job for manually sorted collections. Requests that would change nothing produce no write, and products not in the collection are skipped. Existing integrations can keep using `moves`; the new form is most useful for automated merchandising rules such as repeatedly pushing out-of-stock products to the bottom.",
+    "aliases": [
+      "https://shopify.dev/changelog/declarative-collection-reorders-with-operation"
+    ]
+  },
+  {
+    "title": "Mastercard Transaction Link Identifier in the Payments Apps API",
+    "published": "2026-12-10T11:00:00.000Z",
+    "url": "https://shopify.dev/changelog/posts/mastercard-transaction-link-identifier-in-the-payments-apps-api",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Shopify’s 2027-01 Payments Apps API can accept Mastercard’s Transaction Link Identifier on payment or card-verification resolution. The identifier allows Shopify to link later merchant-initiated payments, such as renewals, to the original payment or verification. Providers can send it as `transactionLinkId` on `paymentSessionResolve` or in the card input to `verificationSessionResolve`.\n\nThis is optional and does not replace the existing `networkTransactionId` argument. Shopify ignores an incorrectly formatted value rather than failing the payment or verification. The change matters for payment providers processing Mastercard and supporting later merchant-initiated charges; it does not call for a theme change or a general Shopify app migration.",
+    "aliases": [
+      "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api"
+    ]
+  },
+  {
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "published": "2026-12-10T10:00:00.000Z",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+    "source": "Cloudflare",
+    "topic": "Infrastructure",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Cloudflare says its public 1.1.1.1 DNS resolver will stop answering clients with Belgian IP addresses from January 9, 2027. That is the revised date; the original announcement gave January 2. Cloudflare attributes the withdrawal to a Brussels commercial court order requiring major public DNS providers to block access to allegedly infringing sites, with daily penalties for noncompliance. Cloudflare says it has appealed.\n\nThe immediate operational issue is DNS resolution for devices, routers or organisations configured to use 1.1.1.1 from Belgium. This is not an announcement that Cloudflare-hosted websites are leaving Belgium. Affected network administrators should check their actual resolver configuration and test a permitted replacement before the cutoff. Cloudflare’s announcement represents its account of the order and its effects."
+  },
+  {
+    "title": "Read variant-scoped collection membership with memberships in API version 2027-01",
+    "published": "2026-12-09T15:00:00.000Z",
+    "url": "https://shopify.dev/changelog/posts/read-variant-scoped-collection-membership-with-memberships",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Shopify’s 2027-01 Admin API adds membership connections that distinguish a product in a collection from a product represented there only by some variants. `Collection.memberships` and `Product.collectionMemberships` expose which case applies and can be read in bulk operations. The API also adds direct yes/no checks for an individual variant from either side of the relationship.\n\nThe older product-level fields still work as before. The new fields are useful if an app syncs collections to another catalogue, filters a merchandising report or builds a feed where it matters which variants actually qualify. If whole-product membership applies, Shopify returns that instead of reporting the product as present through only some variants.",
+    "aliases": [
+      "https://shopify.dev/changelog/read-variant-scoped-collection-membership-with-memberships"
+    ]
   }
 ]
