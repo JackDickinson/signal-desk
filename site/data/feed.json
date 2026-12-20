@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T14:41:03+00:00",
+  "checkedAt": "2026-12-20T18:36:33+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,7 +83,7 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 31
+      "count": 32
     }
   ],
   "stories": [
@@ -99,6 +99,36 @@
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=50976255",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "881f2e4eec902c03",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "published": "2026-12-20T11:13:15+00:00",
+      "source": "Hacker News",
+      "topic": "Dev tools",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50975635",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "49611ffbc6911667",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "published": "2026-12-20T07:48:49+00:00",
+      "source": "Hacker News",
+      "topic": "Dev tools",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50974454",
       "origin": "automatic",
       "brief": false
     },
@@ -1243,18 +1273,17 @@
       "brief": false
     },
     {
-      "id": "32376f983eb9989b",
       "title": "I don't want your Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
       "published": "2026-12-16T23:28:40+00:00",
+      "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "A Hacker News discussion about unreviewed AI output struck a nerve: contributors described receiving long AI-generated messages from people who hadn't checked them or couldn't say what they wanted the recipient to decide. The objection is less about whether someone used AI to draft and more about who is expected to do the work of checking the result.\n\nThe workplace accounts in the replies are anecdotes, not evidence of how common the behaviour is. Still, the thread suggests a practical team rule: use AI to explore or edit privately, then send the decision, the supporting evidence, and a specific request in your own words. If a generated report is useful as background, attach it rather than making it the entire message.",
+      "id": "32376f983eb9989b",
       "discussion": "https://news.ycombinator.com/item?id=50927814",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -1968,18 +1997,16 @@
       "brief": false
     },
     {
-      "id": "a83e276b86e03943",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "published": "2026-12-15T15:13:08+00:00",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "source": "Hugging Face",
       "topic": "Research",
       "kind": "Deep read",
       "score": 5,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "IBM Research's RAD-TFM method targets specific blind spots in models that predict from rows and columns. Instead of generating more of the same synthetic tables, the authors look for tasks on which the base model performs poorly and adapt the training distribution around them. One case uses patterns of missing values that themselves carry predictive information.\n\nThe team reports gains of up to 10.8 percentage points in normalised AUC and a move from 12% to 92% win rate for one model on the subset of tasks it had found difficult. Those figures describe different experiments and aren't a general uplift to expect on arbitrary production data. The useful takeaway is to test a model on the ways your own tables differ from its benchmarks, then measure whether a targeted change also helps on held-out real data.",
+      "id": "a83e276b86e03943",
       "brief": false
     },
     {
@@ -2387,18 +2414,16 @@
       "brief": false
     },
     {
-      "id": "062ab09e0119b326",
       "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
       "published": "2026-12-14T12:00:00+00:00",
+      "url": "https://openai.com/index/preserving-human-understanding",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI's head of alignment argues that preserving human understanding should be a goal separate from producing good outcomes. An organisation can get better short-term results by delegating to models while losing the staff expertise needed to judge, challenge, or redirect them later. The essay distinguishes checking a result from understanding the reasoning that makes it reliable; in lower-risk settings, checking can be enough.\n\nThe proposed direction is research into tools that deepen human understanding, keeping people accountable for decisions, and keeping recursive model improvement under human direction. The essay leaves open who needs to understand which parts of a complex system and how expertise survives when routine work is delegated. This is an institutional position and research agenda, not evidence that the oversight problem has been solved.",
+      "id": "062ab09e0119b326",
       "brief": false
     },
     {
@@ -2643,18 +2668,19 @@
       "brief": false
     },
     {
-      "id": "ecc4d9ebe32fac8f",
       "title": "Public apps without an IP allowlist will be uninstalled",
-      "url": "https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled",
       "published": "2026-12-11T18:45:00+00:00",
+      "url": "https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled",
       "source": "Shopify Dev",
       "topic": "Shopify",
-      "kind": "Deep read",
+      "kind": "Action required",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Public apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify says it will revoke API access, uninstall affected public apps from merchant stores, and permanently remove their App Store listings on January 15, 2027 if they still lack an enforced IP allowlist. New installs have already been blocked since November 20. The December 14 cutoff was for avoiding merchant notifications, not the final remediation deadline.\n\nIf enforcement is enabled by January 14 at 11:59 p.m. ET, Shopify says the app stays installed and its notice is removed from merchant admins. That does not restore merchants who already removed it themselves. Check the Dev Dashboard's “IP allowlist required” alert, then account for every production egress path. Shopify documents static IP ranges and an alternative using hosting provider ASNs and deployment countries for dynamic egress.",
+      "aliases": [
+        "https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled"
+      ],
+      "id": "ecc4d9ebe32fac8f",
       "brief": false
     },
     {
@@ -3066,18 +3092,16 @@
       "brief": false
     },
     {
-      "id": "83f53d7fcbd43b0d",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "published": "2026-12-10T09:18:08+00:00",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "source": "Hugging Face",
       "topic": "Research",
-      "kind": "Deep read",
+      "kind": "Release",
       "score": 4,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Tether AI Research released two TranscribePsy2 speech recognition models: a 0.6B version covering 25 European languages and a roughly 254M-parameter version covering eight. Both are offered as GGUF builds for phones and computers, with PyTorch/NeMo and TensorRT routes for GPU use. The larger model also offers an optional clean transcription mode.\n\nThe team reports lower error than NVIDIA's corresponding Parakeet model across the test sets it used from the Open ASR Leaderboard. It reports roughly a quarter fewer errors for the small model relative to its own predecessor. These are the developers' benchmark results, not promises for every microphone, accent, or recording. If choosing a local transcription model, run a small comparison on representative audio using the exact model size and quantisation you would deploy.",
+      "id": "83f53d7fcbd43b0d",
       "brief": false
     },
     {
@@ -3093,6 +3117,22 @@
       "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some…",
       "discussion": "",
       "origin": "automatic",
+      "brief": false
+    },
+    {
+      "title": "New custom apps must enable access to protected customer data",
+      "published": "2026-12-10T00:00:00+00:00",
+      "url": "https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Action required",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "Shopify custom apps created on or after December 10, 2026 no longer automatically receive access to protected customer data. This affects partner-built custom distribution and apps created for an organisation's own stores, across API versions. Older custom apps retain their existing access; public apps still follow the review process.\n\nLevel 1 enables access to protected resources such as customer and order data. Level 2 adds selected identifying fields such as name, email, phone, and address, and requires Level 1 first. Request only the fields the app needs under Settings → Access requests in the Dev Dashboard. Shopify says custom-app approval is immediate. If a newly created replacement app returns access denied on customer data, check this setting even if the scopes and code match the old app.",
+      "aliases": [
+        "https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data"
+      ],
+      "id": "949ba764e141002c",
       "brief": false
     },
     {
@@ -3151,21 +3191,6 @@
       "score": 5,
       "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
       "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "949ba764e141002c",
-      "title": "New custom apps must enable access to protected customer data",
-      "url": "https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data",
-      "published": "2026-12-10T00:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting today, all apps need access to protected customer data before they can read customer data with Shopify's APIs. You…",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -3273,18 +3298,16 @@
       "brief": false
     },
     {
-      "id": "1ebf4f7345ee5c38",
       "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz",
       "published": "2026-12-09T14:00:00+00:00",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz",
       "source": "Cloudflare",
       "topic": "Infrastructure",
-      "kind": "Deep read",
+      "kind": "Release",
       "score": 6,
-      "summary": "Cloudflare published a technical update. Open the original for the details.",
-      "excerpt": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Cloudflare added Real User Monitoring to Zaraz so site owners can use the same consent flow for performance measurement and their other tags. In regions configured to require consent, the monitoring runs only after agreement. It can also integrate with a third-party consent platform. Cloudflare says the default Free plan RUM setup excludes the UK, EEA and Switzerland, even though its beacon doesn't set cookies.\n\nThe useful change is being able to see real-device loading speed, responsiveness and layout shift from consenting visitors in markets that would otherwise be absent. Cloudflare says RUM itself is free, with one million monthly Zaraz events included per account. Treat the data as measurements from the visitors actually included, not an unfiltered view of every session.",
+      "id": "1ebf4f7345ee5c38",
       "brief": false
     },
     {
@@ -3361,6 +3384,35 @@
       "brief": false
     },
     {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "published": "2026-12-08T17:00:00+00:00",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "source": "Google AI",
+      "topic": "AI models",
+      "kind": "Release",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "Google is promoting Ask Advisor, a Gemini-powered conversational interface in Google Analytics, as a way to review 2026 performance and plan 2027. The feature is in beta for English-language properties. It can answer questions against the property's data and accept follow-ups, rather than making the analyst rebuild each view by hand.\n\nGoogle's examples move from monthly revenue or audience conversion to where shoppers dropped out during Cyber Week, and then to questions about data streams or account setup. Those are examples of how to use the tool, not evidence that its explanations establish causation. For a merchant review, use the conversation to identify a segment and date range to inspect, then check the result against the underlying GA reports before changing the budget.",
+      "id": "65949432abcb606c",
+      "brief": false
+    },
+    {
+      "title": "Dev Dashboard logs show errors from POS UI extensions",
+      "published": "2026-12-08T17:00:00+00:00",
+      "url": "https://shopify.dev/changelog/posts/dev-dashboard-logs-show-errors-from-pos-ui-extensions",
+      "source": "Shopify Dev",
+      "topic": "Shopify",
+      "kind": "Release",
+      "score": 6,
+      "origin": "editorial",
+      "summary": "Shopify now sends errors reported by deployed POS UI extensions on merchant devices to the app's Logs in the Dev Dashboard. Developers don't need to opt in. Use the UI extension type filter and narrow by shop or extension target to separate an error on one merchant's home tile, for example, from a broader incident.\n\nEntries are kept for 30 days, and an individual search can span at most seven days. Shopify says not every error is captured yet and coverage improves in POS 12.0. POS 11.20 and later don't report errors for extensions previewed through `shopify app dev`, so an empty production log is neither proof that a preview worked nor proof that all deployed devices are healthy.",
+      "aliases": [
+        "https://shopify.dev/changelog/dev-dashboard-logs-show-errors-from-pos-ui-extensions"
+      ],
+      "id": "77c76277ee99f7de",
+      "brief": false
+    },
+    {
       "id": "dd8cfd0a4d0efedb",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
@@ -3376,48 +3428,19 @@
       "brief": false
     },
     {
-      "id": "65949432abcb606c",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-      "published": "2026-12-08T17:00:00+00:00",
-      "source": "Google AI",
-      "topic": "AI models",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Google AI published a technical update. Open the original for the details.",
-      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "77c76277ee99f7de",
-      "title": "Dev Dashboard logs show errors from POS UI extensions",
-      "url": "https://shopify.dev/changelog/posts/dev-dashboard-logs-show-errors-from-pos-ui-extensions",
-      "published": "2026-12-08T17:00:00+00:00",
-      "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
-      "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Errors from your POS UI extensions that occur on merchants' devices appear in your app's Logs in the Dev Dashboard…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "138ed620640de934",
       "title": "Service account tokens can no longer read an app's client secret",
-      "url": "https://shopify.dev/changelog/posts/service-account-tokens-no-longer-receive-app-client-secrets",
       "published": "2026-12-08T14:00:00+00:00",
+      "url": "https://shopify.dev/changelog/posts/service-account-tokens-no-longer-receive-app-client-secrets",
       "source": "Shopify Dev",
       "topic": "Shopify",
-      "kind": "Deep read",
+      "kind": "Action required",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Starting December 8, 2026, Shopify stops returning an app's client secret and credentials refresh token to service account tokens with…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify stopped returning app client secrets and credential refresh tokens to restricted service accounts on December 8. That includes former App Automation Tokens. Pipelines using those tokens can still deploy and release the app or list its versions, but commands that act as the app, including bulk operations and GraphiQL, may stop working. Signed-in developers are unaffected.\n\nAudit CI for jobs that use these tokens for more than deployment. Shopify CLI 4.9.6 and 5.0.2 or later give a clearer error on affected commands; upgrading makes diagnosis easier, but doesn't restore access. Shopify documents an explicit client-secret option for webhook triggering. Keep deployment credentials distinct from app runtime credentials instead of giving every pipeline the broader secret.",
+      "aliases": [
+        "https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets"
+      ],
+      "id": "138ed620640de934",
       "brief": false
     },
     {
