@@ -1901,5 +1901,115 @@
     "score": 9,
     "origin": "editorial",
     "summary": "A Hacker News discussion about unreviewed AI output struck a nerve: contributors described receiving long AI-generated messages from people who hadn't checked them or couldn't say what they wanted the recipient to decide. The objection is less about whether someone used AI to draft and more about who is expected to do the work of checking the result.\n\nThe workplace accounts in the replies are anecdotes, not evidence of how common the behaviour is. Still, the thread suggests a practical team rule: use AI to explore or edit privately, then send the decision, the supporting evidence, and a specific request in your own words. If a generated report is useful as background, attach it rather than making it the entire message."
+  },
+  {
+    "title": "datasette-enrichments-re2 0.2a0",
+    "published": "2026-12-17T01:02:01+00:00",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "The Datasette regular-expression enrichment plugin now previews edits before applying them to SQLite rows. The release also adds guidance for Datasette Agent and a WebAssembly path using re2-pyodide. That makes it possible to try the plugin in Datasette Lite in a browser, rather than first provisioning a server.\n\nThe plugin uses Google's RE2 engine to search and replace text or extract matches into an output column. The preview is particularly useful for a bulk clean-up, where a pattern that matches the examples you tested might also match rows you did not intend to change. The agent support helps configure the operation; it does not turn the preview into a test of every affected row."
+  },
+  {
+    "title": "datasette-enrichments 0.7a0",
+    "published": "2026-12-16T22:37:40+00:00",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Datasette Enrichments now lets Datasette Agent suggest and configure row-by-row transformations. The underlying system runs plugins against a selection of rows, for work such as geocoding or extracting text with a regular expression. The change connects the assistant to that workflow instead of requiring users to set up the entire operation manually.\n\nThe developer's Advent demo distinguishes the agent's proposal from running the job: the user still decides whether to execute it. This is useful when the underlying transformation is repeatable but the input selection or configuration is tedious. It is not a new general-purpose data cleaning model; what can be done still depends on which enrichment plugins are installed."
+  },
+  {
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "published": "2026-12-13T23:45:15+00:00",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Simon Willison's Datasette Advent demo shows how to turn scripted browser interactions into a video with shot-scraper. The CLI accepts a YAML sequence describing which actions the browser should take while recording. The format is designed so a coding agent can learn it from the command's help output and generate the recording script.\n\nThe practical use is a repeatable walkthrough of a UI change: the script can demonstrate the same flow again after the interface changes instead of relying on someone to re-record it manually. This entry explains an existing command, not a new browser-testing release. Treat a successful video as evidence that the recorded path ran, not that the wider interface was tested."
+  },
+  {
+    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "published": "2026-12-11T23:52:35+00:00",
+    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "The Datasette GraphQL plugin now integrates with Datasette Agent, which can help assemble queries for the GraphQL endpoint the plugin exposes over SQLite data. Willison's Advent demo shows the workflow on a dataset with denormalized bird records, where the assistant had to work around how the information was stored.\n\nThe useful distinction is between making a query easier to write and asserting that the data model or the result is correct. GraphQL is an additional way into the same dataset, not a migration or a substitute for improving its schema. If you use the assistant to build a query for a project, inspect the selected fields and test it on rows with known answers first."
+  },
+  {
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "published": "2026-12-10T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Google is expanding its browser-based Playground game maker to more than 30 new countries, including Canada, India, Switzerland and South Africa, with support for more than 40 languages. The service initially launched in the US in October. The change is about regional and language reach, not a new game engine or a claim that every country is covered.\n\nPlayground lets users describe a game, play creations made by others, and share their own through a link or publish to the community. It works in a mobile or desktop browser. This makes it useful for quickly testing a small game concept with friends, but the announcement does not establish an export route or production hosting rights outside the service."
+  },
+  {
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "published": "2026-12-10T17:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Google Search Live now adds on-screen text, visuals and links to its voice conversations using Gemini 4 Live. The results update while you talk, so you can glance at steps or compare options without ending the conversation and running a separate search. Google announced a global rollout, subject to where Search Live is supported.\n\nThe examples include finding a local repair shop and following a craft task. The entry point is the Live icon in the Google app on Android or iOS; the demo flows also use video so the system can see what the user is referring to. Links make it easier to check an answer, but a list appearing on screen is not confirmation that a business is open or has availability."
+  },
+  {
+    "title": "Phonon TTS now speaks 15 languages",
+    "published": "2026-12-10T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Release",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Gradium added ten languages to Phonon, its on-device text-to-speech family, bringing the total to 15. New languages include Arabic, Hindi, Japanese, Korean and several European languages. Gradium publishes language-specific model links and audio examples, so developers can inspect the voice they would actually ship rather than relying on an overall multilingual score.\n\nIn the team's blind comparisons on expressive sentences, native listeners preferred Phonon in 78–97% of votes in nine new languages and 61% in Norwegian against OmniVoice. That is a naturalness preference under the selected test, separate from the leaderboard's intelligibility measure, which transcribes the synthetic audio and counts errors. Evaluate both on your own copy, names and target hardware before choosing a voice."
+  },
+  {
+    "title": "Accelerating Color’s beta development with open models",
+    "published": "2026-12-10T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/color-speech",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "The team building Color swapped its voice assistant's end-of-turn detector for Pipecat Smart Turn, which uses how the speech sounds in addition to the transcript pipeline. It is meant to distinguish a speaker who has finished from someone pausing before finishing the thought. LiveKit handles the room and interruptions, while the team can swap components within the speech pipeline.\n\nIn a paired replay of the same recordings, median time from the last speech sample to yielding the turn fell from 585 to 529 milliseconds. Among utterances that continued, the share where Color took the turn too early fell from 33% to 25%. Those are team measurements on its test, not a universal latency claim. The useful lesson is to measure interruption errors alongside response speed."
+  },
+  {
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "published": "2026-12-09T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Hugging Face's recall-eval tests whether memory tools can retrieve the actual evidence for a previous decision, investigation or result. It ships 676 questions across six sets in English, Chinese and Portuguese, with message-level answers, transcripts in Parquet, a standard-library scorer and a keyword-search baseline. Four sets use coding-agent transcripts, while two chat sets act as controls without tool calls.\n\nThe scorer measures whether a correct message appears among the first eight hits and also reports how much text was returned. That second measure matters: returning an entire transcript can find the right line while wasting most of the model's context. The baseline analysis also shows that reranking cannot recover an answer absent from its initial shortlist."
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "published": "2026-12-07T18:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Google and Kaggle announced a free five-day AI Evaluation Intensive for January 25–29, 2027. It targets developers who have an agent already and want to replace informal spot checks with repeatable tests. The organisers say the material is platform-neutral rather than specific to one model or framework.\n\nEach day combines reading, a podcast, a practical coding lab built around a Kaggle benchmark and a live session. Registration is open through Kaggle. It's a better fit if you bring a concrete task and a failure you want to detect than if you're looking for a general introduction to building agents. The course provides a way to develop an evaluation; it does not certify that the system being tested is ready for production."
   }
 ]
