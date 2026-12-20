@@ -1669,5 +1669,115 @@
     "aliases": [
       "https://shopify.dev/changelog/read-variant-scoped-collection-membership-with-memberships"
     ]
+  },
+  {
+    "title": "NORAD adds three guided ChatGPT activities to its Christmas site",
+    "published": "2026-12-14T20:00:00+00:00",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "NORAD's Holiday Workshop links to three guided family activities in ChatGPT for Christmas 2026. Families can design an elf and turn the design into a colouring page, sketch a toy concept and its packaging, or create a holiday bedtime story together.\n\nThe activities are a creative addition to the NORAD website, not a change to how its Santa tracker works. The suggested use is for a parent or family to make something together, rather than for a child to use a general chat session independently. The publisher links directly to each of the three activities and to the main holiday site."
+  },
+  {
+    "title": "Shopify Polaris 2.1 release candidate: tables, browser support and migration checks",
+    "published": "2026-12-11T23:30:00+00:00",
+    "url": "https://shopify.dev/changelog/polaris-2-1-r-c-1",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Shopify opened its Polaris 2.1 release candidate for testing on December 11. The update adds pickers and fields, and extends tables with selection, sorting, filters and nested rows. This is a substantive preview: apps loading the floating `polaris-2.js` script get 2.1 automatically when it stabilizes, while apps loading `polaris.js` stay on 1.x.\n\nTest embedded admin screens on Chrome 125+ and Safari 18+ including iOS; React integrations need React 18 or newer. Check restrictive content security policies for the new Shopify asset host, make sure tables contain a header row, and set a zero minimum explicitly where negative amounts must remain disallowed. Also check buttons that used to submit a form and follow a link: Polaris now treats links and submit buttons separately."
+  },
+  {
+    "title": "sqlite-utils 4.3 can record schema changes from the CLI",
+    "published": "2026-12-10T23:17:18+00:00",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "sqlite-utils 4.3 adds a way to turn CLI schema operations into a reusable migration rather than applying them immediately. Use `--record` or its short form `-R` with operations such as creating a table or adding a column. The tool writes the change to `migrations.py`; a separate `sqlite-utils migrate` invocation applies recorded changes to the database.\n\nThat separation helps when a SQLite database moves beyond a local experiment. You can assemble changes as you work, review the migration before applying it and keep the schema updates alongside the project. The release announcement demonstrates the workflow for table and column creation, rather than claiming that every mutation can be recorded."
+  },
+  {
+    "title": "Mazda and OpenAI explore faster simulations for automotive design",
+    "published": "2026-12-09T16:00:00+00:00",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Mazda and OpenAI tested Astra on vehicle engineering problems, including how to shape a component behind the bumper to absorb energy without exceeding a peak-force limit. For aerodynamics, the collaborators evaluated predictions using DrivAerML, a collection of high-fidelity simulations for 500 variations of a reference car.\n\nOpenAI reports mean drag-prediction error of 5.7% without training examples, 1.14% with an approximate simulator trained on 67 cars and 0.95% with 400. Using that approximation, Astra evaluated more than 1,200 design trials in four hours and found a design with a predicted 8% drag reduction. That is a simulation-based prediction, not an on-road result. The article points out that a search agent can find shapes that benefit from errors in the approximation rather than genuinely improving airflow."
+  },
+  {
+    "title": "OpenAI measures a wide gap between typical and average AI query energy",
+    "published": "2026-12-09T09:00:00+00:00",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "OpenAI's December 9 study reports median electricity consumption of 0.33 watt-hours per measured ChatGPT or Codex request, compared with a mean of 2.9 watt-hours and a 90th percentile of 2.7 watt-hours. The disparity is important: a small share of very demanding requests pulled the mean above the 90th percentile. The measurement counts the steps needed to answer the request, including tool use, as well as the equipment and cooling allocated to serving it.\n\nThe company estimates a median of 0.002 millilitres of water consumed directly at the data centre. The median for water used to generate electricity was 0.91 millilitres at the US sites measured for that metric. Those medians cannot simply be added: each describes its own distribution. The figures describe OpenAI's measured mix of workloads and facilities, not the footprint of every AI service or a fixed cost for each prompt."
+  },
+  {
+    "title": "Salesforce adds sales, marketing and quoting workflows to ChatGPT",
+    "published": "2026-12-02T01:05:00+00:00",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "OpenAI and Salesforce announced an expanded Salesforce plugin beta on December 2. Sales users can review pipeline and prepare opportunity updates, marketers can prepare campaigns for review, and revenue operations teams can draft or amend quotes using Revenue Cloud data and route them through Salesforce approvals. Dots can use Salesforce information for ongoing work, such as keeping an account briefing fresh when an issue changes before a customer meeting.\n\nBusiness and Enterprise administrators manage access to the plugin and decide whether write actions are available. Salesforce account permissions and business rules still apply, and proposed record changes require on-screen approval. The separate Tableau plugin is already available, while access to dots and the Salesforce beta depends on the workspace and plan."
+  },
+  {
+    "title": "Cloudflare adds a discoverable site search endpoint for AI agents",
+    "published": "2026-11-25T14:00:00+00:00",
+    "url": "https://blog.cloudflare.com/search-for-agents",
+    "source": "Cloudflare",
+    "topic": "Infrastructure",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Cloudflare's Search for Agents allows a site owner to create a managed AI Search index and expose it on the site's own domain from a dashboard toggle or API. Once enabled, Cloudflare crawls and indexes the zone and advertises the `/.well-known/search` endpoint in page metadata. Sites that already use Markdown for Agents also expose details in Markdown front matter.\n\nThe endpoint returns relevant source passages in Markdown, not a second model's generated answer. It accepts standard GET queries as well as the IETF's newer read-only QUERY method. Free and paid customers can enable it subject to AI Search limits and pricing for ingestion, storage and queries. Existing bot, crawl and firewall settings still matter. For a public documentation site, the useful test is whether agents find authoritative answers without indexing content you didn't intend to make discoverable."
+  },
+  {
+    "title": "Anthropic donates Agent Skills to the Agentic AI Foundation",
+    "published": "2026-10-22T00:00:00+00:00",
+    "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+    "source": "Anthropic Releases",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Anthropic announced on October 22 that Agent Skills is moving to the Agentic AI Foundation. The standard grew out of Claude Code but was published for use across runtimes in December 2025. A skill packages instructions for a specific task in a `SKILL.md` file, with scripts or reference materials alongside it where useful.\n\nAnthropic says more than 70 agent platforms had integrated the standard by the donation announcement, including ChatGPT, Cursor, GitHub Copilot and VS Code. Shared governance matters because teams that put procedures into an open format can carry them between supporting tools. It doesn't guarantee identical behaviour: teams should still test whether each runtime loads the intended instructions and respects its own access and approval controls."
+  },
+  {
+    "title": "Datasette gains sign-in via Bluesky and other AT Protocol accounts",
+    "published": "2026-12-12T23:35:39+00:00",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Datasette's new `datasette-auth-atproto` plugin allows visitors to sign in with a Bluesky account or another compatible AT Protocol identity. The visitor starts with their existing handle rather than creating a password for the Datasette site. The author illustrates this using his domain-name handle.\n\nThe main difference for the operator is setup: according to the release note, installing the plugin does not require separately registering an integration in a centralized provider's application dashboard. That's useful for small Datasette deployments that need an identity layer without a custom login stack. Treat sign-in and authorization separately: before using it on a private dataset, decide which signed-in identities should actually be allowed to see it."
+  },
+  {
+    "title": "Google AI Ultra trials Gemini access inside third-party coding agents",
+    "published": "2026-12-09T22:30:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Google's pilot lets eligible personal AI Ultra subscribers use Gemini inside approved third-party tools such as Amp, Vercel's fx, OpenCode and Pi through January 9, 2027. The plan provides a separate monthly allowance so third-party use doesn't consume the limits of Antigravity, the Gemini app or Google AI Studio. The integration offers Gemini 4 Neon, Carbon and Hydrogen, plus Gemini 3.5 Flash-Lite.\n\nSelect the Google AI Ultra option in the agent's provider settings to authorize model inference without granting access to Gmail, Drive, Cloud Billing or API keys. The pilot excludes shared family members, Pro and Plus users, and Workspace and business accounts. Google directs commercial code and work use to a paid Gemini API key. Don't set up a workflow that depends on the pilot lasting beyond the announced date."
   }
 ]
