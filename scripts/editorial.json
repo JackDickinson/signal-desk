@@ -1198,5 +1198,142 @@
     "aliases": [
       "https://shopify.dev/changelog/customer-last-order-now-respects-the-callers-order-access-scopes"
     ]
+  },
+  {
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "published": "2026-12-16T15:19:06.000Z",
+    "source": "Hacker News",
+    "topic": "AI models",
+    "kind": "Discussion",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Opensky is an MIT-licensed desktop assistant that takes voice or text instructions and can work with the apps on your screen. The project distributes builds for Apple Silicon Macs, x64 Windows and x64 Linux. It supports hosted model connections and, on Mac and Windows, offers an offline mode after a download of about 1.9 GB. Linux has a different voice setup rather than the same built-in experience.\n\nThe privacy distinction is the mode you pick. The maintainers say the offline option keeps what you say and show on the computer, while live conversation sends voice to your chosen provider. Model costs also depend on the connection. The README describes capabilities and setup, not an independent comparison of its accuracy or privacy protections against Skydive."
+  },
+  {
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "published": "2026-12-14T23:52:55.000Z",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Datasette's creator demonstrated a new Extract Columns interface for turning repeated values in a SQLite table into a separate lookup table. For example, where many rows repeat the same category name and description, one table can hold the unique categories and the original table can point to them using a foreign key. The change puts an existing sqlite-utils operation behind a Datasette interface.\n\nThis is a schema refactor rather than a change to how the data is displayed. It can make repeated attributes easier to maintain, but saved queries may now need a join to reach the extracted values. At the time of the December 14 demo, the change had landed in development but had not shipped in an alpha release.",
+    "aliases": [
+      "https://simonwillison.net/2026/Dec/14/refactoring-tables"
+    ]
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex/",
+    "published": "2026-12-14T00:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Japanese technology company MIXI used Codex to play-test games on physical Android and iOS devices. The team reports that places where the agent got stuck sometimes exposed friction a scripted test would miss. It is exploring parallel runs across devices. That observation doesn't establish that agent play-testing replaces human players or regression checks.\n\nIn a separate pilot, a non-programmer used Codex and the Romi SDK to connect a conversational robot to a temperature and humidity sensor. MIXI says the software prototype took a day, while getting parts and preparing for testing took about a week. The experiments took place alongside security and legal release reviews. These are examples from a customer case study, not independent measurements of average engineering savings.",
+    "aliases": [
+      "https://openai.com/business/customer-stories/mixi-codex"
+    ]
+  },
+  {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/",
+    "published": "2026-12-14T00:00:00.000Z",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "CodeRabbit designer Isabella Wang uses Codex to turn designs into working previews and take selected changes through a pull request to production. One example is the loading animation shown in GitHub code reviews: an ASCII rabbit that moves, eats a carrot and heads back. The GitHub surface constrained the final implementation, so it shipped as a GIF in Markdown rather than a richer component.\n\nWang estimates about two hours for exploring directions and making the animation, with about 20 minutes on the final ASCII version. The team still tested the rendering at different speeds and sizes and ran its usual code review. The case is less about replacing design or engineering than removing a handoff for small changes the designer can test and own.",
+    "aliases": [
+      "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+    ]
+  },
+  {
+    "title": "Stable ABI for Free-Threaded Builds",
+    "url": "https://blog.python.org/2026/12/abi3t/",
+    "published": "2026-12-14T00:00:00.000Z",
+    "source": "Python Insider",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Python 3.15 introduces abi3t, a stable binary interface for native CPython extensions that can target both conventional and free-threaded builds. The older abi3 interface stays in place for conventional builds. The new interface avoids exposing the memory layout of PyObject, which is one reason an extension built against the old stable interface cannot just be relabelled for free-threaded Python.\n\nAn eligible extension compiled against the new interface can publish a wheel tagged for both variants. That could reduce builds across future Python releases, but it still takes source work to adopt, especially for extensions that define their own types. Maintainers can keep the ordinary public ABI and build separate wheels instead. The post explains the trade-off; PEP 803 specifies the interface.",
+    "aliases": [
+      "https://blog.python.org/2026/12/abi3t"
+    ]
+  },
+  {
+    "title": "Order source identifiers are limited to 255 characters",
+    "url": "https://shopify.dev/changelog/posts/order-source-identifiers-are-limited-to-255-characters",
+    "published": "2026-12-12T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify Admin API 2027-01 changes what happens when an order source identifier exceeds 255 characters. Instead of creating an order and silently truncating its identifier, Shopify rejects the request and creates no order. For GraphQL orderCreate this is an INVALID user error on order.sourceIdentifier; the REST order endpoint responds with HTTP 422 and a field validation error.\n\nOlder versions keep the previous behaviour and affected calls show as deprecated in the app's API health report. Check order import and reconciliation jobs before switching API versions. Validate the length before submitting orders, and if a third-party reference can exceed the limit, store a consistently mapped shorter key rather than relying on truncation.",
+    "aliases": [
+      "https://shopify.dev/changelog/order-source-identifiers-are-limited-to-255-characters"
+    ]
+  },
+  {
+    "title": "Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01",
+    "url": "https://shopify.dev/changelog/posts/read-created-and-updated-sources-with-collectionupdatepayload-changes",
+    "published": "2026-12-11T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Shopify's 2027-01 GraphQL Admin API adds a changes field to collectionUpdate responses. It identifies sources created or explicitly updated by that mutation and returns newly created inclusion and exclusion conditions for each one. The lists follow input order, so a client can match the entries to the submitted create or update requests without another lookup for those IDs.\n\nIt is not a full before-and-after diff. Linking an existing shareable source doesn't count as creation, editing an existing condition doesn't count as a newly created condition, and permission restrictions can omit conditions. Updates that remove an empty source don't include that source in the update list. The old input argument or a failed mutation yields null, and collectionCreate doesn't have the field.",
+    "aliases": [
+      "https://shopify.dev/changelog/read-created-and-updated-sources-with-collectionupdatepayload-changes"
+    ]
+  },
+  {
+    "title": "Add linkedCollections field to CollectionSource in API version 2027-01",
+    "url": "https://shopify.dev/changelog/posts/add-linkedcollections-field-to-collectionsource",
+    "published": "2026-12-11T17:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Release",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "Shopify Admin API 2027-01 adds a paginated linkedCollections connection to CollectionSource. It answers the reverse lookup: given a source, which collections use it? It works for both condition sources and sub-collection sources and returns collections oldest first, using the collection ID to break ties.\n\nThe direction matters for a source that itself refers to sub-collections. The connection identifies the collections that own or use that source, not the sub-collections mentioned inside it. Use it to show which collections use a shareable source before changing it. This is an additive query field, so existing integrations can adopt it without changing their current queries.",
+    "aliases": [
+      "https://shopify.dev/changelog/add-linkedcollections-field-to-collectionsource"
+    ]
+  },
+  {
+    "title": "New `blog_reference` and `list.blog_reference` metafield definition types",
+    "url": "https://shopify.dev/changelog/posts/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference",
+    "published": "2026-12-11T15:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify's GraphQL Admin API adds metafield definition types for references to one blog or a list of blogs. Values point to Shopify blog IDs from the same shop. In GraphQL they resolve as Blog objects through reference fields, and Liquid exposes a blog object or a list. This is a reference to the blog itself rather than to one article.\n\nA merchant could link a product to its care-guides blog and render recent articles on the product page, or connect a collection to one or more editorial blogs. It doesn't support an external WordPress or other third-party blog; for those you still need a URL metafield. Existing text links don't become blog references automatically.",
+    "aliases": [
+      "https://shopify.dev/changelog/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference"
+    ]
+  },
+  {
+    "title": "Search metaobjects in Shopify Functions",
+    "url": "https://shopify.dev/changelog/posts/search-metaobjects-in-shopify-functions",
+    "published": "2026-12-11T14:00:00.000Z",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "From API version 2027-01, Shopify Functions can query multiple entries of one app-owned metaobject type through Shop.metaobjects. The field returns up to 20 entries in ascending handle order. The old metaobject field remains useful for looking up one known ID or handle. The new field lets a function fetch a small group of configuration entries without adding a separate lookup for each.\n\nThe optional search only supports handles or IDs, with AND and OR combinations. Searching arbitrary fields is not supported and causes a function input-query error. A type the app doesn't own returns an empty list. The Metaobject result also has an id field. Existing functions do not need to migrate unless they want those additions.",
+    "aliases": [
+      "https://shopify.dev/changelog/search-metaobjects-in-shopify-functions"
+    ]
   }
 ]
