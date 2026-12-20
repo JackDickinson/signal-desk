@@ -1466,5 +1466,83 @@
     "aliases": [
       "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
     ]
+  },
+  {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "published": "2026-12-19T23:56:01.000Z",
+    "url": "https://datasette.io/videos/day-19-how-datasette-io-works",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Datasette’s website is itself a Datasette instance, with its Advent calendar driven by a table in the site’s SQLite content database. GitHub Actions builds that database from source files such as YAML and Markdown. Custom templates run SQL to render the public pages, while the same content remains browsable through the standard Datasette interface.\n\nThe walkthrough shows how to use a build step to turn version-controlled editorial content into something the site can query, without turning the editing workflow into live database updates. Willison also shows where AI fits: Claude Code helps assemble illustrated transcripts for the videos, rather than generating the pages on demand for readers. The code is public, so you can see which parts run at build time and which run on each request.",
+    "aliases": [
+      "https://simonwillison.net/2026/Dec/19/datasette-io"
+    ]
+  },
+  {
+    "title": "datasette-import-from-url 0.1a1",
+    "published": "2026-12-18T19:58:31.000Z",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Datasette’s new import-from-URL plugin lets a user preview a remote CSV, TSV or JSON file and import it into a new or existing SQLite table. The preview can be used to map columns, set types and choose a primary key. For an existing table, the importer can update matching rows instead of simply appending duplicates.\n\nOn hosted Datasette the download streams rather than loading the entire file into memory, and the plugin stages rows before applying them to the destination. It also works in Datasette Lite, but the remote host must allow the browser’s cross-origin request. This is an alpha plugin, not a scheduled data pipeline. The separate open-data search plugin can find Socrata datasets and prefill the import form; you still review and start the import."
+  },
+  {
+    "title": "datasette-open-data-search 0.1a0",
+    "published": "2026-12-18T19:54:46.000Z",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Datasette’s open-data search alpha lets users search Socrata portals and choose a dataset without going to the portal first to find a download link. Selecting a result opens a prefilled form in the separate import-from-URL plugin. It doesn’t ingest everything the search returns or create an automatic refresh; review and import are still separate steps.\n\nThe useful bit is the handoff between finding public data and actually querying it. The December 18 demo also runs in Datasette Lite, so you can try the workflow in a browser without setting up a server. The search is specific to Socrata-backed catalogues, not a general index of government data sites."
+  },
+  {
+    "title": "ijson-pyodide 3.6.0.post1",
+    "published": "2026-12-18T17:30:39.000Z",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Simon Willison published a Pyodide wheel for ijson, the Python streaming JSON parser, with its YAJL C backend compiled to WebAssembly. It bridges a packaging gap: upstream ijson didn’t yet offer a Pyodide wheel on PyPI when he released it. The use case is Python code running inside the browser, including Datasette Lite plugins that would otherwise rely on a native wheel unavailable in that environment.\n\nThe suggested dependency setup uses regular ijson on conventional Python platforms and the separate ijson-pyodide package on Emscripten. It’s a stopgap, not a new parser or a reason to switch a server-side project. Revisit the dependency once upstream ships its own compatible build."
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "published": "2026-12-19T16:14:51.000Z",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "Hacker News",
+    "topic": "AI models",
+    "kind": "Discussion",
+    "score": 9,
+    "origin": "editorial",
+    "summary": "A project called MITNC-1.0 published an MIT-style licence that explicitly excludes Anthropic and certain affiliated or Anthropic-operated uses. It is a response to Anthropic’s announced restrictions on using its next Claude Opus for LLM pretraining research. The project proposes restrictions across materials such as code, documentation and datasets, not just a crawler preference.\n\nThe authors describe it as source-available rather than open source under the Open Source Definition, precisely because it excludes a named organisation. That distinction matters when a project expects standard open-source dependency policies to apply. Publication of the licence does not establish that it has been adopted broadly, that its terms are enforceable in any given case, or that adding it would technically prevent copying or training."
+  },
+  {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "published": "2026-12-19T13:39:22.000Z",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "source": "Hacker News",
+    "topic": "AI models",
+    "kind": "Discussion",
+    "score": 9,
+    "origin": "source-only"
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "published": "2026-12-19T22:47:07.000Z",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "Hacker News",
+    "topic": "AI models",
+    "kind": "Discussion",
+    "score": 10,
+    "origin": "source-only"
   }
 ]
