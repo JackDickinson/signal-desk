@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T05:25:31+00:00",
+  "checkedAt": "2026-12-20T06:36:25+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -1588,7 +1588,6 @@
       "brief": true
     },
     {
-      "id": "b81c1160125b8f8f",
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
       "published": "2026-12-16T11:02:32+00:00",
@@ -1596,10 +1595,13 @@
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "RadAIBench compared eight AI models on 356 radiology scans, then asked a narrower question: how well does success at detecting selected findings translate to writing a whole report? On 70 chest and abdominal CT scans, GPT-6.3 Astra had a checklist AUC of 0.860, but the automated judge marked only 18.6% of its full reports free of a major error. The full-report assessment looked for missed actionable findings, invented abnormalities and incorrect locations.\n\nThe comparison used limited contact sheets for general-purpose models and full volumes for a specialist model. It used an AI judge comparing drafts with the original reports, not a prospective clinical trial. The useful lesson is about evaluation design: a strong score at identifying a defined set of findings doesn't tell you how often a complete report is safe to rely on.",
+      "aliases": [
+        "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
+      ],
+      "id": "b81c1160125b8f8f",
       "discussion": "https://news.ycombinator.com/item?id=50917761",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -1982,7 +1984,6 @@
       "brief": false
     },
     {
-      "id": "8ab900543df3dcc0",
       "title": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
       "published": "2026-12-15T15:00:00+00:00",
@@ -1990,10 +1991,12 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "Google AI published a technical update. Open the original for the details.",
-      "excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Google, DeepMind and MIT FutureTech combined a survey of more than 1,600 active scientists with over one million de-identified Gemini science interactions and 185,000 Antigravity workflows. AI users in the survey reported saving about eight hours a week on average, and roughly two-thirds said they could pursue questions they previously saw as impractical or impossible. Those are reported experiences, not times recorded in a controlled experiment.\n\nThe most useful finding is what happens to the saved time. Thirty-six percent reported that the main bottleneck had moved to work such as experiments, validation or writing. Half said verification consumed more than a quarter of the time they saved. The study suggests evaluating AI by whether more work actually gets validated, rather than by how rapidly it can produce analyses or ideas.",
+      "aliases": [
+        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
+      ],
+      "id": "8ab900543df3dcc0",
       "brief": false
     },
     {
@@ -2113,6 +2116,22 @@
       "brief": false
     },
     {
+      "title": "Python 3.16.0 alpha 3 is now available",
+      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Python Insider",
+      "topic": "Dev tools",
+      "kind": "Release",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "CPython released the third planned alpha of Python 3.16 with the new null-coalescing operator. The expression value ?? fallback uses the fallback only when value is None, not when it is zero, empty or otherwise false. That gives developers language-level syntax for a common distinction. The release notes also highlight broader regular-expression character sets and Unicode properties, plus multidimensional memoryview slicing without copying the underlying data.\n\nThe 3.16 series moves UUID version 4 and 7 generation into C, with the team reporting 15–30 times faster generation in microbenchmarks. That's not a whole-application speedup. The alpha is for compatibility testing, not production. The planned first beta is May 4, 2027, and the final version is scheduled for October 5, so features can still change.",
+      "aliases": [
+        "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available"
+      ],
+      "id": "7c654fed9eada782",
+      "brief": false
+    },
+    {
       "id": "8613b98d30c20058",
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -2123,21 +2142,6 @@
       "score": 8,
       "summary": "Anthropic Releases published a technical update. Open the original for the details.",
       "excerpt": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "7c654fed9eada782",
-      "title": "Python 3.16.0 alpha 3 is now available",
-      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available",
-      "published": "2026-12-15T00:00:00+00:00",
-      "source": "Python Insider",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 7,
-      "summary": "Python Insider published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -2174,7 +2178,6 @@
       "brief": false
     },
     {
-      "id": "a40257016a325c78",
       "title": "sqlite-utils 4.4",
       "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
       "published": "2026-12-14T22:41:58+00:00",
@@ -2182,10 +2185,12 @@
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Simon Willison published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "sqlite-utils 4.4 adds a before_swap callback to the library's table.transform and table.extract operations. The callback runs after data has been copied into a replacement table but before that table takes over from the original. Code migrating a table can therefore inspect or modify the prepared replacement while it is still separate.\n\nThat is useful if a scripted migration needs to check transformed rows or apply a final adjustment, rather than cleaning up after the replacement is in use. The release note describes a Python library hook, not a new SQLite command. Existing calls can continue to use the operations without supplying a callback.",
+      "aliases": [
+        "https://simonwillison.net/2026/Dec/14/sqlite-utils"
+      ],
+      "id": "a40257016a325c78",
       "brief": false
     },
     {
@@ -2265,7 +2270,6 @@
       "brief": false
     },
     {
-      "id": "5ef51183e5f1d46c",
       "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
       "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
       "published": "2026-12-14T17:16:25+00:00",
@@ -2273,10 +2277,9 @@
       "topic": "Infrastructure",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Cloudflare published a technical update. Open the original for the details.",
-      "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Cloudflare updated its standard enterprise and self-serve subscription agreements and its Privacy Policy, with changes effective January 15, 2027 for customers on standard terms. It clarifies how it classifies technical data it uses to protect and improve its network. It also directs customers to the Data Processing Addendum for commitments about handling customer content and logs on their behalf, rather than duplicating those commitments in the Privacy Policy.\n\nThe agreement changes address metered products such as Workers, R2 and Workers AI, with enterprise clarifications on online ordering and overage pricing. The self-serve agreement also clarifies beta and third-party terms, including that Cloudflare's DPA does not cover third-party products. The blog is a summary; check the actual agreement and DPA if you're relying on them to approve a new service.",
+      "id": "5ef51183e5f1d46c",
       "brief": false
     },
     {
@@ -2467,7 +2470,6 @@
       "brief": false
     },
     {
-      "id": "cf43bdf1328935a6",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "published": "2026-12-14T00:00:00+00:00",
@@ -2475,10 +2477,12 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 9,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Ollive uses OpenAI's Decisions API to evaluate whether an agent followed specific rules in a recorded interaction. It can work from logs collected in tools such as Langfuse and Braintrust. In the case study's demo, the issue was sequence: a phone agent shared a member identifier before checking the caller's identity. Checking identity later did not make the earlier disclosure okay.\n\nA developer used Codex to locate the flagged turn, add a check and run three simulated calls against the rule again. Ollive also reports higher accuracy than one customer's evaluations in a separate pilot. The case shows how to turn a policy into an observable test and connect findings to a QA loop. Three simulated calls and a vendor case study do not establish regulatory compliance or prove an insurance policy covers the risk.",
+      "aliases": [
+        "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+      ],
+      "id": "cf43bdf1328935a6",
       "brief": false
     },
     {
@@ -2695,7 +2699,6 @@
       "brief": false
     },
     {
-      "id": "06ea38b3d1ba7570",
       "title": "Write-off order balances with the GraphQL Admin API and Customer Account API",
       "url": "https://shopify.dev/changelog/posts/write-offs-in-the-graphql-admin-and-customer-api",
       "published": "2026-12-11T17:00:00+00:00",
@@ -2703,10 +2706,12 @@
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Write off order balances with the GraphQL Admin API As of API version 2027-01, the GraphQL Admin API adds the…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify Admin API 2027-01 can create or reverse a write-off for some or all of an order's unpaid balance. This waives an amount the merchant has decided not to collect; it does not record a payment. The Customer Account API gains a field showing the total written-off amount, so it can be presented correctly to customers.\n\nReconciliation integrations may already encounter admin-created write-offs. Shopify recommends recording the WriteOffSale entries in an order's sales agreements; earlier API versions reported them as UnknownSale. Reading uses read_orders, but creating or reversing a write-off requires write_order_write_offs. If you build accounting or ERP integrations, the important distinction is between the amount no longer owed and the amount actually paid.",
+      "aliases": [
+        "https://shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api"
+      ],
+      "id": "06ea38b3d1ba7570",
       "brief": false
     },
     {
@@ -2757,7 +2762,6 @@
       "brief": false
     },
     {
-      "id": "a31a550b7fe080ec",
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "url": "https://blog.cloudflare.com/open-sourcing-infire",
       "published": "2026-12-11T14:00:00+00:00",
@@ -2765,10 +2769,9 @@
       "topic": "Infrastructure",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Cloudflare published a technical update. Open the original for the details.",
-      "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Cloudflare open-sourced Infire, a Rust inference engine described by its Workers AI team. One focus is handling a lot of simultaneous work: prefill processes incoming prompts, while decode generates tokens. Running them separately lets a serving team scale each for the traffic it actually handles rather than tuning a single pool for two different jobs.\n\nOn an internal Kimi K2.7 Code benchmark using machines with eight H200 GPUs, Cloudflare reports up to about 44% faster prefill and 14% faster decode than SGLang 0.5.18 at higher concurrency. It separately reports an improvement in production tail latency after moving traffic to disaggregated serving. The numbers describe particular machines, settings and traffic, not a general speedup from switching engines.",
+      "id": "a31a550b7fe080ec",
       "brief": false
     },
     {
@@ -2803,6 +2806,19 @@
       "brief": false
     },
     {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face",
+      "topic": "Research",
+      "kind": "Deep read",
+      "score": 4,
+      "origin": "editorial",
+      "summary": "Hugging Face introduced hf-s3ream to copy large datasets from Amazon S3 into its Storage Buckets. It launches parallel jobs in the cloud instead of routing all the bytes through a single machine you operate. A terminal or web interface can show a plan and estimated cost, and closing either one doesn't stop a running copy. The destination uses Xet's chunk-based storage, which can avoid uploading blocks that are already present.\n\nHugging Face reports moving over 1,000 TiB across 11.7 million files in under six hours, for less than $1 per TiB in Jobs costs. That is their test and not an all-in transfer quote. Storage and source charges can differ. The authors recommend keeping simpler tools for copies where an existing sync already works.",
+      "id": "5232e4b68b587092",
+      "brief": false
+    },
+    {
       "id": "e81222d1930030d5",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -2821,21 +2837,6 @@
       "id": "3b891474f1ec041d",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Deep read",
-      "score": 4,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "5232e4b68b587092",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
       "published": "2026-12-11T00:00:00+00:00",
       "source": "Hugging Face",
       "topic": "Research",
@@ -2893,7 +2894,6 @@
       "brief": false
     },
     {
-      "id": "1da7d8d014844a5c",
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
       "published": "2026-12-10T17:00:00+00:00",
@@ -2901,10 +2901,12 @@
       "topic": "AI models",
       "kind": "Deep read",
       "score": 6,
-      "summary": "Google AI published a technical update. Open the original for the details.",
-      "excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Google's SynthID Detector now reports C2PA Content Credentials alongside supported SynthID watermarks for uploaded images, video and audio. Credentials can provide information about a file's creation or edit history, while a detected watermark can indicate that a participating generator marked its output. Putting them in one report makes it easier to distinguish the information each signal actually supplies.\n\nGoogle Cloud also made its Verify AI API generally available for images, combining credentials with broader AI-image detection. The image API is a separate announcement from the wider set of formats accepted by the web detector. A missing credential or watermark doesn't prove a file came from a camera or is otherwise authentic. Use the result as one provenance check, not a verdict.",
+      "aliases": [
+        "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+      ],
+      "id": "1da7d8d014844a5c",
       "brief": false
     },
     {
