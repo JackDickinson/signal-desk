@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T05:28:58+00:00",
+  "checkedAt": "2026-12-21T06:36:28+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,10 +83,25 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 34
+      "count": 35
     }
   ],
   "stories": [
+    {
+      "id": "cc6ba3c13bfe226c",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "published": "2026-12-21T01:30:52+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50984048",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "c4a09bbe00e8fdee",
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
@@ -2376,18 +2391,17 @@
       "brief": false
     },
     {
-      "id": "300e45c3aa4c8ab1",
-      "title": "Gemini Agent",
+      "title": "Gemini Agent combines background tasks and a daily brief",
+      "topic": "AI models",
+      "kind": "Release",
+      "summary": "Google is rolling out a Gemini Agent mode that keeps ordinary chat, background tasks and ongoing plans in one conversation. Google describes a morning brief drawing on Gmail and Calendar, plus notifications for things like a meeting conflict. Example tasks include moving details from email into a calendar, preparing reply drafts, and comparing prices. The product page says users can follow or interrupt work and retain the final say on sends, bookings and purchases.\n\nThe free rollout described is for adults using personal Google accounts in the US, Canada, Australia and South Korea, across mobile, web and desktop. The UK is not on that list. This is a product description, not an independent test of how well the agent handles long-running tasks or distinguishes urgent updates from noise.",
       "url": "https://gemini.google/overview/agent",
       "published": "2026-12-14T17:12:31+00:00",
       "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "id": "300e45c3aa4c8ab1",
       "discussion": "https://news.ycombinator.com/item?id=50893169",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -3062,18 +3076,16 @@
       "brief": false
     },
     {
-      "id": "41662e5aecd5b067",
-      "title": "Investing in San Francisco",
+      "title": "OpenAI pledges up to $100m in loans for San Francisco housing",
+      "topic": "Industry",
+      "kind": "Release",
+      "summary": "OpenAI has committed up to $100 million in loans to support the SF Housing Catalyst Fund, which is led by the Housing Accelerator Fund with city support. The effort targets projects that already have approvals but have yet to break ground, including affordable, mixed-income and market-rate homes. The idea is to make financing cheaper where borrowing and construction costs have left projects stalled.\n\nThe first planned investment from the broader fund is $30 million for Mercy Housing California to build affordable senior housing on Treasure Island. The pledge is a lending commitment, not a grant or evidence that $100 million has already been disbursed. The announcement describes a pipeline of projects but does not establish how many additional homes this commitment will ultimately deliver.",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "published": "2026-12-10T15:00:00+00:00",
       "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "41662e5aecd5b067",
       "brief": false
     },
     {
@@ -3108,18 +3120,16 @@
       "brief": false
     },
     {
-      "id": "262bf506e3e1dae9",
-      "title": "Additional privacy information for Australian users",
+      "title": "OpenAI details automated uses of personal information in Australia",
+      "topic": "Industry",
+      "kind": "Deep read",
+      "summary": "OpenAI published a supplemental privacy notice explaining how its systems may use Australian users’ personal information. The notice describes uses including helping decide whether an account should face enforcement, flagging activity for review, determining feature access and usage limits, and personalising the service. It also identifies categories of information that may be involved, such as device and usage data, prompts, uploaded files, conversation history and saved memories.\n\nThe distinction is that the document describes possible processing, not a claim that every listed data category is used in every decision. The notice is expressly directed to Australian users. It’s useful as a concrete example of the kinds of automated decisions a consumer AI product makes beyond generating replies, but it is not a statement of UK privacy rights.",
       "url": "https://openai.com/policies/au-privacy-information",
       "published": "2026-12-10T12:00:00+00:00",
       "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "262bf506e3e1dae9",
       "brief": false
     },
     {
@@ -3505,18 +3515,16 @@
       "brief": false
     },
     {
-      "id": "9d9823e93f22dcd6",
-      "title": "Millennium expands access to OpenAI models and expertise",
+      "title": "Millennium expands access to ChatGPT, Codex and OpenAI engineers",
+      "topic": "Industry",
+      "kind": "Release",
+      "summary": "Millennium has signed a multiyear agreement with OpenAI to expand staff access to ChatGPT, Codex and the company’s applied AI expertise. The firms had already worked together on uses including research and analysis, involving Millennium’s investment, technology and operations teams. Applied engineers will continue working with business and technical leaders to identify where the tools can be used.\n\nThe interesting distinction is that the deal includes help integrating tools into actual workflows rather than just a software licence. The announcement does not name the deal value, give a workforce adoption figure, or publish a measured productivity result. Nor does it say the models are making investment decisions. Treat it as evidence of a deeper enterprise rollout, not of investment performance.",
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "published": "2026-12-08T05:00:00+00:00",
       "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
       "score": 8,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "9d9823e93f22dcd6",
       "brief": false
     },
     {
@@ -3578,33 +3586,35 @@
       "brief": false
     },
     {
-      "id": "b7b396eafda941c6",
-      "title": "Transfer custom apps to merchant organizations",
+      "title": "Shopify lets Partners hand custom apps over to merchants",
+      "topic": "Shopify",
+      "kind": "Release",
+      "summary": "Shopify now lets a Partner organization transfer an eligible custom app to the merchant organization where it is installed. The transfer preserves credentials, scopes, webhook subscriptions and app data, so supported stores in the receiving organization do not need to reinstall it. The receiving organization’s owner has seven days to accept the request. Public apps and apps not installed through custom distribution links are excluded.\n\nAfter acceptance, the Partner loses access to the app in Shopify’s developer tools, and installations outside the receiving organization are removed. The transfer dialogue warns if a store’s plan could cause it to lose access to protected customer-data scopes. For a client handover, check those warnings and inventory any test installations first. Also document who will own the external hosting and support; transferring the Shopify app does not by itself settle those responsibilities.",
       "url": "https://shopify.dev/changelog/posts/transfer-custom-apps-to-merchant-organizations",
       "published": "2026-12-05T20:00:00+00:00",
       "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
       "score": 6,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "You can now transfer a custom app from your Partner organization to the merchant organization where it's installed. Transfers happen…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "aliases": [
+        "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations"
+      ],
+      "id": "b7b396eafda941c6",
       "brief": false
     },
     {
-      "id": "e739aa40babafda1",
-      "title": "Shopify Functions can compute input query variables at runtime with prepare targets",
+      "title": "Shopify Functions can choose query variables from runtime data",
+      "topic": "Shopify",
+      "kind": "Release",
+      "summary": "Shopify Functions API 2027-01 introduces optional prepare targets. They run before the main function and compute variables that Shopify then passes into the main input query. Previously, variable values came from a metafield associated with the function owner and were the same on each run. The new stage lets a function choose which data to load based on the current invocation, such as a country-specific configuration entry.\n\nThe feature is available on 2027-01 and later, except on the legacy Order Discount, Product Discount and Shipping Discount APIs. Existing functions do not need changes. The practical benefit is narrower input queries when the required record is only known at runtime, rather than loading a broader configuration set just to select one part in the function itself.",
       "url": "https://shopify.dev/changelog/posts/prepare-targets-for-shopify-functions",
       "published": "2026-12-05T17:00:00+00:00",
       "source": "Shopify Dev",
-      "topic": "Shopify",
-      "kind": "Deep read",
       "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "Shopify Functions API version 2027-01 adds prepare targets. A prepare target runs just before a function’s run target and computes…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "aliases": [
+        "https://shopify.dev/changelog/prepare-targets-for-shopify-functions"
+      ],
+      "id": "e739aa40babafda1",
       "brief": false
     },
     {
@@ -3638,33 +3648,29 @@
       "brief": false
     },
     {
-      "id": "7dd96501f27b5a89",
-      "title": "Expanding AI access for California’s public servants",
+      "title": "California agreement opens ChatGPT Enterprise to public agencies",
+      "topic": "Industry",
+      "kind": "Release",
+      "summary": "A statewide agreement makes OpenAI’s tools available to eligible California state and local agencies. OpenAI says the arrangement has no monthly per-user platform fee, a 50% usage discount, and no minimum seat count or spending commitment. The intended applications include reviewing documents and reducing administrative work. The announcement describes potential improvements for residents, not outcomes already measured under the California agreement.\n\nOpenAI cites examples elsewhere, including translation drafts that people review in Minnesota. Those examples help explain how an agency might start, but they are not evidence of California-wide benefits. For a small department, the pricing terms reduce the commitment needed for a pilot. The ability to buy under the agreement does not establish which teams have deployed it or for which kinds of sensitive information approval has been granted.",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "published": "2026-12-04T16:00:00+00:00",
       "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
       "score": 8,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "7dd96501f27b5a89",
       "brief": false
     },
     {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "title": "How Sierra used Codex to rebuild internal access controls",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "summary": "Sierra built an internal assistant called Pinecone using Codex’s app server for capabilities such as tools and conversation management. OpenAI’s case study says more than 90% of Sierra was using the platform three months after launch. Adoption made permissions more consequential: the team needed role definitions, access requests, administration tools and consistent enforcement across the product.\n\nSierra engineer Allen Chen says he used Codex to plan and parallelise the rewrite and check changes in a development environment. He reports shipping an overhaul covering 80 permissions in two days, versus his estimate of at least a quarter for the work without Codex. That comparison is a retrospective estimate in a vendor case study, not a controlled experiment. The useful engineering lesson is that a bigger rollout creates a permissions problem that the initial internal prototype may never have had to solve.",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "published": "2026-12-04T00:00:00+00:00",
       "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
       "score": 8,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "d5586bff1aad9fb6",
       "brief": false
     },
     {
@@ -3757,18 +3763,16 @@
       "brief": false
     },
     {
-      "id": "3e66faa090f5761e",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "title": "Pillsbury wants AI to retrieve and compare prior legal work",
+      "topic": "Industry",
+      "kind": "Deep read",
+      "summary": "Pillsbury’s chief AI officer describes a use of AI that goes beyond drafting: find how the firm handled a particular clause in comparable past deals, then show the relevant examples alongside their sources. The firm uses ChatGPT Enterprise, but the article presents the clause-comparison scenario as an ambition, not a measured production deployment or proof that the system can select legally appropriate wording.\n\nThe distinction matters because common wording is not automatically right for a new deal. A useful tool would help lawyers locate precedents and inspect their context while leaving the final judgment with them. Source links help verify individual statements, but do not tell a lawyer whether important counterexamples were omitted. This is a vendor case study focused on workflow and adoption, not a comparative evaluation.",
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "published": "2026-12-03T08:00:00+00:00",
       "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "3e66faa090f5761e",
       "brief": false
     },
     {
@@ -3802,18 +3806,16 @@
       "brief": false
     },
     {
-      "id": "8d911eb36001a8ea",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "title": "Multilingual EVA-Bench finds English scores overstate voice-agent performance",
+      "topic": "Research",
+      "kind": "Deep read",
+      "summary": "ServiceNow AI extended EVA-Bench to run the same 213 enterprise voice scenarios in nine languages across airline customer service, medical HR and IT support. It evaluated six systems, localising caller-facing details while keeping tasks and business policies comparable. The extension tests problems an English-only run can miss, such as retaining a spelled identifier or handling ordinary switching between Hindi and English.\n\nAcross systems and non-English languages, first-attempt accuracy was 17 points below English on average, and conversational experience was 11 points lower. Japanese and Korean had the largest average accuracy drops; the systems that led in English did not necessarily lead in Japanese. Those results apply to the tested scenario set, not every real call. If you’re choosing a voice agent, evaluate it in each language customers use and check that names and identifiers make it into the backend unchanged.",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "published": "2026-12-02T15:06:47+00:00",
       "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Deep read",
       "score": 4,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "id": "8d911eb36001a8ea",
       "brief": false
     },
     {
