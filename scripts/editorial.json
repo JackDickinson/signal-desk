@@ -2463,5 +2463,116 @@
     "score": 5,
     "origin": "editorial",
     "summary": "XTM Transifex is providing its Growth plan to Python’s documentation translation teams at no charge for 12 months following a paid trial. Several teams already use it to coordinate work in a browser. The renewal lets volunteers continue using past translations and terminology checks, so common Python terms are less likely to be translated inconsistently across pages.\n\nThis supports the existing translation process rather than launching a new set of translated manuals. Python’s developer guide and translation directory remain the starting points for finding a language team or helping with reviews. The announcement does not say how many teams will use the sponsored plan or what happens after the 12 months."
+  },
+  {
+    "title": "App security updates: Patch your ID token validation",
+    "published": "2026-12-11T21:45:00+00:00",
+    "url": "https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation",
+    "source": "Shopify Dev",
+    "topic": "Shopify",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Shopify released patched versions of seven app libraries on December 11 for an ID token validation issue. Shopify recommends updating and redeploying promptly if you use one of the affected libraries or maintain your own Shopify Admin ID-token validation. Check the vendor guidance to establish which code paths your app actually uses rather than assuming every app is affected.\n\nThe notice also flags separate platform deadlines. From January 1, 2027, public apps that miss the specified security requirements can be delisted and blocked from new installs. Shopify lists declaring network access and moving to expiring access tokens, with separate enforcement around IP allowlisting. Custom apps must enable protected customer data access in the Dev Dashboard and re-enable it after 60 days of non-use. Use the Dashboard's Alert filter to check specific apps.",
+    "action": "Check the Dev Dashboard, then update and redeploy affected libraries."
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "published": "2026-12-10T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "A team working with the EU AI Office published standardised reporting for tests of harmful manipulation in general-purpose AI. The report covers 19 benchmarks across 10 scenarios. At publication, 16 were represented in the public Evaluation Cards collection. The cards describe decisions such as what was tested, which model judged outputs and whether a prompt was run once or repeatedly.\n\nThe authors primarily tested GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash through their APIs. Generation settings were matched to free-tier defaults, but most tests did not include consumer tools such as search or memory. The reported behaviour is thus evidence from a defined setup, not a direct estimate of risks in the live apps. The card format helps reviewers tell whether two scores are actually comparable."
+  },
+  {
+    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "published": "2026-11-20T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/inkling2mini",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Thinking Machines Lab released Inkling 2 Mini, a locally oriented mixture-of-experts model that accepts text and images and produces text. It has roughly 26 billion physical parameters, activates about three billion per token and supports a one-million-token context. Some layers are reused across three passes, increasing the amount of computation without storing three separate copies of those weights.\n\nA separate research checkpoint allows one or two passes for speed, but Hugging Face says it did not evaluate that option in depth. Its write-up puts the main checkpoint ahead on 32 of 48 selected tests against several peers, while individual results vary. For a local deployment, benchmark the intended quantisation and prompt lengths on your own hardware: active parameters do not tell you the whole memory requirement."
+  },
+  {
+    "title": "Why your fine-tuning job takes longer than the FLOPs say",
+    "published": "2026-11-18T18:53:43+00:00",
+    "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Dharma AI tested whether training configuration predicts fine-tuning time better than an estimate based on floating-point compute. Its regression model uses information available before dispatch, including evaluation frequency, checkpoint settings and per-GPU load. The target was time from GPU allocation to job completion, excluding time spent waiting in the queue.\n\nIn five-fold cross-validation, the authors report a mean absolute error of 1.71 hours for the model versus 12.41 hours for their compute baseline. They attribute the difference partly to work outside the training loop, including loading and checkpoint transfers. The result describes the authors’ jobs, not a universal accuracy promise. If you operate a training queue, record your own timings and compare against a simple baseline before using estimates to commit capacity."
+  },
+  {
+    "title": "Anthropic prices initial public offering",
+    "published": "2026-11-18T00:00:00+00:00",
+    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "source": "Anthropic Releases",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "On November 18, Anthropic priced its initial public offering at $83 per share. The base offer consisted of 980 million Class A shares, approximately 956.4 million sold by the company and 23.6 million by existing holders. At the announced price that is about $81.3 billion in gross offering value, not all money raised by Anthropic: existing shareholders keep the proceeds of their own sales, and the gross figure excludes associated expenses.\n\nThe pricing release expected trading on Nasdaq under ANT beginning November 19 and closing November 20, subject to conditions. It also gave underwriters a 30-day option for up to 147 million additional shares. The figures here describe the base transaction at pricing, not the eventual total including any exercise of that option."
+  },
+  {
+    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+    "published": "2026-11-18T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/moe-expert-streaming",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "A Hugging Face engineering write-up describes running the 180B-class Qwen3.8-Flash-Next model on a 32 GB M5 Mac by keeping much of its data on SSD. The experiment quantises expert weights and caches a subset, and keeps the separate embedding table on disk too. It is a prototype implemented through a Transformers pull request and model-specific support, rather than ordinary out-of-the-box inference.\n\nThe initial large-model setup used about 18 GiB after loading and peaked at 25.4 GiB on a 6K prompt. An early comparison on the same hardware showed 10 tokens per second for short generation against 14.8 for Strata, with a wider gap processing a 4K prompt. Fitting into memory is therefore not the same as being fast: prompt processing, generation and available disk space are separate constraints."
+  },
+  {
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "published": "2026-11-11T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/token-pooling",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "A Sentence Transformers experiment shows that training a search model with compressed document representations can recover some relevance lost when shrinking the index. Multi-vector search represents each document with many contextual token vectors. The article groups similar document vectors and represents each group by a single vector, with query embeddings left unchanged.\n\nAt roughly one quarter of the original document-vector count, a normally trained model retained 94.6% of its uncompressed NanoBEIR nDCG@10 score. Training with pooling in mind raised that to 97.8% at the same vector budget. Those are relative scores on one setup, not absolute search accuracy or a claim that the full index becomes four times smaller. Test shorter and longer documents separately if failures have different costs in your own application."
+  },
+  {
+    "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+    "published": "2026-10-27T00:00:00+00:00",
+    "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+    "source": "Anthropic Releases",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Anthropic announced a 40% discount under an expanded agreement with the US General Services Administration. The company says it covers Claude Enterprise, Claude for Government and API use, and extends to eligible federal, state, local, tribal and territorial bodies. Direct purchasing was covered at announcement; Anthropic described buying through cloud providers as coming later.\n\nThe agreement also includes an implementation programme intended to help agencies put Claude into use. Anthropic reported roughly 500 US government organisations already using Claude and said weekly active use of Claude for Government had grown about eightfold since February. Those figures are vendor-reported adoption indicators, not evidence of specific savings. The announcement describes US public-sector procurement, not a pricing change for businesses or UK organisations."
+  },
+  {
+    "title": "Python 3.15.0 (final) is here!",
+    "published": "2026-10-09T00:00:00+00:00",
+    "url": "https://blog.python.org/2026/10/python-3150-final-is-here",
+    "source": "Python Insider",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "CPython 3.15.0 reached its final release on October 9. Changes include explicit lazy imports for applications that want to defer startup work, UTF-8 as the default encoding, built-in frozendict and sentinel types, and a statistical sampling profiler. The release also advances the experimental JIT and adds a stable binary interface for free-threaded extension builds.\n\nFor an upgrade, check file-reading and interoperability tests that depend on an implicit encoding, especially if tools ingest older Windows files. The official macOS installer includes free-threading support by default, but that is distinct from automatically running every program in free-threaded mode. Python also warned of a macOS 27.0 Tk issue that could hang IDLE and other tkinter apps when opening some dialogs."
+  },
+  {
+    "title": "React 19.3",
+    "published": "2026-09-09T00:00:00+00:00",
+    "url": "https://react.dev/blog/2026/09/09/react-19-3",
+    "source": "React",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "React 19.3 stabilises View Transitions and Fragment Refs, two APIs that had been experimental. ViewTransition lets React coordinate DOM animations around compatible changes such as transitions or Suspense reveals. Urgent updates do not automatically animate. Fragment Refs let developers work with groups of rendered elements without introducing an extra wrapper just to attach a ref.\n\nThe release also covers React DOM changes, including Trusted Types support, and lets React Server Components render a context provider directly. ViewTransition is DOM-only at launch, so do not assume a React Native screen will behave the same way. For a web app, a good first test is one route or list transition, with reduced-motion and fast repeated interactions checked before using it more widely."
   }
 ]
