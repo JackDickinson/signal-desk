@@ -1767,7 +1767,10 @@
     "kind": "Release",
     "score": 7,
     "origin": "editorial",
-    "summary": "Datasette's new `datasette-auth-atproto` plugin allows visitors to sign in with a Bluesky account or another compatible AT Protocol identity. The visitor starts with their existing handle rather than creating a password for the Datasette site. The author illustrates this using his domain-name handle.\n\nThe main difference for the operator is setup: according to the release note, installing the plugin does not require separately registering an integration in a centralized provider's application dashboard. That's useful for small Datasette deployments that need an identity layer without a custom login stack. Treat sign-in and authorization separately: before using it on a private dataset, decide which signed-in identities should actually be allowed to see it."
+    "summary": "Datasette's new `datasette-auth-atproto` plugin allows visitors to sign in with a Bluesky account or another compatible AT Protocol identity. The visitor starts with their existing handle rather than creating a password for the Datasette site. The author illustrates this using his domain-name handle.\n\nThe main difference for the operator is setup: according to the release note, installing the plugin does not require separately registering an integration in a centralized provider's application dashboard. That's useful for small Datasette deployments that need an identity layer without a custom login stack. Treat sign-in and authorization separately: before using it on a private dataset, decide which signed-in identities should actually be allowed to see it.",
+    "aliases": [
+      "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky"
+    ]
   },
   {
     "title": "Google AI Ultra trials Gemini access inside third-party coding agents",
@@ -2011,5 +2014,118 @@
     "score": 7,
     "origin": "editorial",
     "summary": "Google and Kaggle announced a free five-day AI Evaluation Intensive for January 25–29, 2027. It targets developers who have an agent already and want to replace informal spot checks with repeatable tests. The organisers say the material is platform-neutral rather than specific to one model or framework.\n\nEach day combines reading, a podcast, a practical coding lab built around a Kaggle benchmark and a live session. Registration is open through Kaggle. It's a better fit if you bring a concrete task and a failure you want to detect than if you're looking for a general introduction to building agents. The course provides a way to develop an evaluation; it does not certify that the system being tested is ready for production."
+  },
+  {
+    "title": "Simon Willison on staying technically sharp while using AI",
+    "published": "2026-12-15T15:58:40+00:00",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Discussion",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Willison's advice to a developer worried about losing skills is to deliberately learn the layer below the one they normally work in. He points to Brad Fitzpatrick's account of how understanding spinning-disk layout suggested performance improvements for LiveJournal that were not obvious from the application layer. The example is less about disks than about finding out which assumptions an abstraction hides.\n\nHe argues AI can make this kind of study easier if you ask it to build interactive explanations rather than simply finish tasks for you. This is practitioner advice, not measured evidence about long-term skill retention. A practical interpretation: take a slow query or a failed request, make a prediction about what the underlying system is doing, and check it against a trace or query plan before asking a model for the answer."
+  },
+  {
+    "title": "Sarah Drasner makes the case for revisiting WebAssembly",
+    "published": "2026-12-12T00:00:00Z",
+    "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+    "source": "Sarah Drasner",
+    "topic": "Infrastructure",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Sarah Drasner argues WebAssembly deserves another look for portable logic, plugins and lightweight isolated compute, not just for speeding up browser apps. She describes work at Google where compiling shared logic to Wasm reduced template materialization time on low-end devices. Her argument is that AI can lower the effort involved in writing bindings and tooling, while applications using generated code increase the need for narrowly scoped execution environments.\n\nDrasner points to Wasm 3.0 and WASI 0.3 as progress on the underlying standards, but does not present Wasm as a universal container replacement. Full operating-system and legacy POSIX workloads are a different fit, and production debugging still matters. Isolation also depends on the runtime and the capabilities the host grants. For a team considering a plugin system, the useful test is to measure startup and operational complexity on its own workload, not extrapolate a vendor cold-start figure.",
+    "aliases": [
+      "https://simonwillison.net/2026/Dec/14/sarah-drasner"
+    ]
+  },
+  {
+    "title": "How GPT-6.3 Astra assembled animation using code and other tools",
+    "published": "2026-12-13T22:16:51+00:00",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+    "source": "Simon Willison",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Simon Willison traced a video made in a GPT-6.3 Astra session back to generated still images and a custom animation pipeline. The model assembled six images and used code to animate elements, with separate tools for narration, music and captions. The experiment was not an example of a native video model emitting a finished sequence; the author published the build files so readers can inspect how the result was produced.\n\nA separate Blender experiment showed a limitation of judging 3D output by one camera angle. The generated kākāpō looked convincing in the opening frame but was visibly incomplete when the author inspected the scene and awkward when animated. These are individual demonstrations, not reliability benchmarks. If the deliverable is a reusable scene rather than a render, inspect the source asset and test it from more than the intended camera position."
+  },
+  {
+    "title": "A controlled swarm experiment tests when sharing evidence helps",
+    "published": "2026-12-11T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "A Hugging Face tutorial compares one agent, independent voting and a team that can share evidence using the same small Qwen model. It holds generation budgets constant and evaluates on 60 held-out HiddenBench questions. In one setup, four agents start with different clues. A control charges the same message-writing cost but hides the shared board, helping separate the value of reading the messages from changes in token use.\n\nWhen clues were split and the larger budget was used, the visible board beat the independent vote by 10 of 60 questions: it recovered 15 misses and introduced five new errors. The authors also discuss experiments where all agents already had the same evidence and communication was less useful. The result is specific to the benchmark and protocol; it is a reason to compare against independent attempts and a single well-informed agent, not a blanket case for swarms."
+  },
+  {
+    "title": "sqlite-utils 4.3 adds CLI support for creating migrations",
+    "published": "2026-12-10T23:29:13+00:00",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+    "source": "Simon Willison",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "sqlite-utils 4.3 extends the migration support introduced in version 4 with commands for creating migrations from the CLI. Simon Willison’s Advent Day 10 demo shows a table being created and modified while the changes are recorded in a Python migrations file. The file can then be applied to other copies of the same SQLite database rather than repeating schema edits by hand.\n\nThat is most relevant if you maintain several copies of a small database, for example for local development and a published dataset. The migration file gives you something reviewable and repeatable. It does not make every schema change harmless: test it on a representative copy and keep a backup before altering a database you rely on."
+  },
+  {
+    "title": "Google and Farm Bureau start a US farm technology partnership",
+    "published": "2026-12-10T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+    "source": "Google AI",
+    "topic": "Industry",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Google announced a multi-year partnership with the American Farm Bureau Federation on December 10. It will sponsor the federation’s 2027 agricultural startup competition, offer finalists technical mentorship and up to $200,000 each in Google Cloud credits, and make its AI Professional Certificate available at no cost to Farm Bureau staff and member families. The partners also plan to collect feedback through the federation’s local network.\n\nThe credits are for finalists, not a general cash grant or discount available to every farmer. Google highlights applications such as using weather and mapping data to support decisions on the farm, but those examples and prior projects are not results from this new deal. The concrete change is access to training and a route to support for competition finalists; adoption and results remain to be seen."
+  },
+  {
+    "title": "Google Research and South Africa start a policy-assistant living lab",
+    "published": "2026-12-09T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+    "source": "Google AI",
+    "topic": "Research",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Google Research, South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab are co-designing an early-stage research assistant called Policy Compass. A two-year project based in Pretoria will work with officials on actual policy cases, exploring whether draft proposals can be tested against public data and their possible economic effects examined before decisions are made.\n\nOne research question is whether geospatial signals can capture activity that conventional government data misses, particularly in the informal economy. Google says the project will use public data, link findings to their sources and leave decisions to people. Those are stated design constraints, not evidence that the assistant’s assessments are accurate. The announcement describes a research partnership, not a generally available tool or a demonstration that it improves policy decisions."
+  },
+  {
+    "title": "Cloudflare to sponsor Freedom House's internet freedom research",
+    "published": "2026-12-09T14:00:00+00:00",
+    "url": "https://blog.cloudflare.com/freedom-on-the-net",
+    "source": "Cloudflare",
+    "topic": "Industry",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Cloudflare will become the lead sponsor of Freedom House’s Freedom on the Net assessment from 2027 under a multi-year agreement. Cloudflare says it is the project’s first private-sector lead sponsor. The annual research covers how freely people can connect, publish and participate online, rather than simply tracking whether sites are technically reachable.\n\nCloudflare frames its network data on disruptions and anomalies as complementary to Freedom House’s local reporting and analysis of laws and their enforcement. The company says the research will remain independent. Coverage fell from 72 countries to 38 in 2026 after funding cuts, and the announcement does not specify a commitment to restore the previous footprint. When comparing year-over-year results, check which countries were actually covered."
+  },
+  {
+    "title": "Cloudflare will share public-page discovery signals by default",
+    "published": "2026-12-08T19:06:08+00:00",
+    "url": "https://blog.cloudflare.com/ai-discovery",
+    "source": "Cloudflare",
+    "topic": "Infrastructure",
+    "kind": "Action required",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Cloudflare is starting to share signals about public pages with participating search and AI services. These can include a page’s URL and type, whether it loads or has changed, and aggregate traffic indicators. Cloudflare says it does not share page contents or individual visitor details through the program, and that existing firewall and bot rules still apply.\n\nNew sites were included starting December 8; existing sites across plans are due to join from January 15, 2027. Operators can switch off Share site and page insights in Agent Readiness → Overview. That stops the signal sharing, not crawling that is already allowed. Cloudflare says its pilot helped services find previously undiscovered pages but has not yet demonstrated how much repeat crawling this will save. Decide separately whether you want to share discovery metadata and which crawlers may fetch the content."
+  },
+  {
+    "title": "Nano Banana 3 rolls into Google Search image creation and editing",
+    "published": "2026-12-08T17:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+    "source": "Google AI",
+    "topic": "AI models",
+    "kind": "Release",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "Google began rolling Nano Banana 3 into Search on December 8, including image creation and editing on uploaded photos. Its entry points include asking Search to generate an image, using the upload menu in Search or AI Mode, and selecting Create in Google Lens. The rollout applies to signed-in users aged 18 or over in supported AI Mode locations and languages.\n\nGoogle says the model follows detailed edit instructions more closely, keeps characters more consistent and can produce transparent backgrounds. It shows side-by-side examples of room redesigns and edits to clothing on a source photo, but those are vendor-selected illustrations rather than independent comparisons. For ecommerce mock-ups, compare the result against the source image before use: a more convincing render still is not proof that product shapes, finishes or markings stayed faithful."
   }
 ]
