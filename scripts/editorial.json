@@ -2127,5 +2127,121 @@
     "score": 7,
     "origin": "editorial",
     "summary": "Google began rolling Nano Banana 3 into Search on December 8, including image creation and editing on uploaded photos. Its entry points include asking Search to generate an image, using the upload menu in Search or AI Mode, and selecting Create in Google Lens. The rollout applies to signed-in users aged 18 or over in supported AI Mode locations and languages.\n\nGoogle says the model follows detailed edit instructions more closely, keeps characters more consistent and can produce transparent backgrounds. It shows side-by-side examples of room redesigns and edits to clothing on a source photo, but those are vendor-selected illustrations rather than independent comparisons. For ecommerce mock-ups, compare the result against the source image before use: a more convincing render still is not proof that product shapes, finishes or markings stayed faithful."
+  },
+  {
+    "title": "Gemini Agent combines background tasks and a daily brief",
+    "topic": "AI models",
+    "kind": "Release",
+    "summary": "Google is rolling out a Gemini Agent mode that keeps ordinary chat, background tasks and ongoing plans in one conversation. Google describes a morning brief drawing on Gmail and Calendar, plus notifications for things like a meeting conflict. Example tasks include moving details from email into a calendar, preparing reply drafts, and comparing prices. The product page says users can follow or interrupt work and retain the final say on sends, bookings and purchases.\n\nThe free rollout described is for adults using personal Google accounts in the US, Canada, Australia and South Korea, across mobile, web and desktop. The UK is not on that list. This is a product description, not an independent test of how well the agent handles long-running tasks or distinguishes urgent updates from noise.",
+    "url": "https://gemini.google/overview/agent",
+    "published": "2026-12-14T17:12:31+00:00",
+    "source": "Hacker News",
+    "score": 9,
+    "origin": "editorial"
+  },
+  {
+    "title": "OpenAI pledges up to $100m in loans for San Francisco housing",
+    "topic": "Industry",
+    "kind": "Release",
+    "summary": "OpenAI has committed up to $100 million in loans to support the SF Housing Catalyst Fund, which is led by the Housing Accelerator Fund with city support. The effort targets projects that already have approvals but have yet to break ground, including affordable, mixed-income and market-rate homes. The idea is to make financing cheaper where borrowing and construction costs have left projects stalled.\n\nThe first planned investment from the broader fund is $30 million for Mercy Housing California to build affordable senior housing on Treasure Island. The pledge is a lending commitment, not a grant or evidence that $100 million has already been disbursed. The announcement describes a pipeline of projects but does not establish how many additional homes this commitment will ultimately deliver.",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "published": "2026-12-10T15:00:00+00:00",
+    "source": "OpenAI",
+    "score": 7,
+    "origin": "editorial"
+  },
+  {
+    "title": "OpenAI details automated uses of personal information in Australia",
+    "topic": "Industry",
+    "kind": "Deep read",
+    "summary": "OpenAI published a supplemental privacy notice explaining how its systems may use Australian users’ personal information. The notice describes uses including helping decide whether an account should face enforcement, flagging activity for review, determining feature access and usage limits, and personalising the service. It also identifies categories of information that may be involved, such as device and usage data, prompts, uploaded files, conversation history and saved memories.\n\nThe distinction is that the document describes possible processing, not a claim that every listed data category is used in every decision. The notice is expressly directed to Australian users. It’s useful as a concrete example of the kinds of automated decisions a consumer AI product makes beyond generating replies, but it is not a statement of UK privacy rights.",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "published": "2026-12-10T12:00:00+00:00",
+    "source": "OpenAI",
+    "score": 7,
+    "origin": "editorial"
+  },
+  {
+    "title": "Millennium expands access to ChatGPT, Codex and OpenAI engineers",
+    "topic": "Industry",
+    "kind": "Release",
+    "summary": "Millennium has signed a multiyear agreement with OpenAI to expand staff access to ChatGPT, Codex and the company’s applied AI expertise. The firms had already worked together on uses including research and analysis, involving Millennium’s investment, technology and operations teams. Applied engineers will continue working with business and technical leaders to identify where the tools can be used.\n\nThe interesting distinction is that the deal includes help integrating tools into actual workflows rather than just a software licence. The announcement does not name the deal value, give a workforce adoption figure, or publish a measured productivity result. Nor does it say the models are making investment decisions. Treat it as evidence of a deeper enterprise rollout, not of investment performance.",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "published": "2026-12-08T05:00:00+00:00",
+    "source": "OpenAI",
+    "score": 8,
+    "origin": "editorial"
+  },
+  {
+    "title": "Shopify lets Partners hand custom apps over to merchants",
+    "topic": "Shopify",
+    "kind": "Release",
+    "summary": "Shopify now lets a Partner organization transfer an eligible custom app to the merchant organization where it is installed. The transfer preserves credentials, scopes, webhook subscriptions and app data, so supported stores in the receiving organization do not need to reinstall it. The receiving organization’s owner has seven days to accept the request. Public apps and apps not installed through custom distribution links are excluded.\n\nAfter acceptance, the Partner loses access to the app in Shopify’s developer tools, and installations outside the receiving organization are removed. The transfer dialogue warns if a store’s plan could cause it to lose access to protected customer-data scopes. For a client handover, check those warnings and inventory any test installations first. Also document who will own the external hosting and support; transferring the Shopify app does not by itself settle those responsibilities.",
+    "url": "https://shopify.dev/changelog/posts/transfer-custom-apps-to-merchant-organizations",
+    "published": "2026-12-05T20:00:00+00:00",
+    "source": "Shopify Dev",
+    "score": 6,
+    "origin": "editorial",
+    "aliases": [
+      "https://shopify.dev/changelog/transfer-custom-apps-to-merchant-organizations"
+    ]
+  },
+  {
+    "title": "Shopify Functions can choose query variables from runtime data",
+    "topic": "Shopify",
+    "kind": "Release",
+    "summary": "Shopify Functions API 2027-01 introduces optional prepare targets. They run before the main function and compute variables that Shopify then passes into the main input query. Previously, variable values came from a metafield associated with the function owner and were the same on each run. The new stage lets a function choose which data to load based on the current invocation, such as a country-specific configuration entry.\n\nThe feature is available on 2027-01 and later, except on the legacy Order Discount, Product Discount and Shipping Discount APIs. Existing functions do not need changes. The practical benefit is narrower input queries when the required record is only known at runtime, rather than loading a broader configuration set just to select one part in the function itself.",
+    "url": "https://shopify.dev/changelog/posts/prepare-targets-for-shopify-functions",
+    "published": "2026-12-05T17:00:00+00:00",
+    "source": "Shopify Dev",
+    "score": 7,
+    "origin": "editorial",
+    "aliases": [
+      "https://shopify.dev/changelog/prepare-targets-for-shopify-functions"
+    ]
+  },
+  {
+    "title": "California agreement opens ChatGPT Enterprise to public agencies",
+    "topic": "Industry",
+    "kind": "Release",
+    "summary": "A statewide agreement makes OpenAI’s tools available to eligible California state and local agencies. OpenAI says the arrangement has no monthly per-user platform fee, a 50% usage discount, and no minimum seat count or spending commitment. The intended applications include reviewing documents and reducing administrative work. The announcement describes potential improvements for residents, not outcomes already measured under the California agreement.\n\nOpenAI cites examples elsewhere, including translation drafts that people review in Minnesota. Those examples help explain how an agency might start, but they are not evidence of California-wide benefits. For a small department, the pricing terms reduce the commitment needed for a pilot. The ability to buy under the agreement does not establish which teams have deployed it or for which kinds of sensitive information approval has been granted.",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "published": "2026-12-04T16:00:00+00:00",
+    "source": "OpenAI",
+    "score": 8,
+    "origin": "editorial"
+  },
+  {
+    "title": "How Sierra used Codex to rebuild internal access controls",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "summary": "Sierra built an internal assistant called Pinecone using Codex’s app server for capabilities such as tools and conversation management. OpenAI’s case study says more than 90% of Sierra was using the platform three months after launch. Adoption made permissions more consequential: the team needed role definitions, access requests, administration tools and consistent enforcement across the product.\n\nSierra engineer Allen Chen says he used Codex to plan and parallelise the rewrite and check changes in a development environment. He reports shipping an overhaul covering 80 permissions in two days, versus his estimate of at least a quarter for the work without Codex. That comparison is a retrospective estimate in a vendor case study, not a controlled experiment. The useful engineering lesson is that a bigger rollout creates a permissions problem that the initial internal prototype may never have had to solve.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "published": "2026-12-04T00:00:00+00:00",
+    "source": "OpenAI",
+    "score": 8,
+    "origin": "editorial"
+  },
+  {
+    "title": "Pillsbury wants AI to retrieve and compare prior legal work",
+    "topic": "Industry",
+    "kind": "Deep read",
+    "summary": "Pillsbury’s chief AI officer describes a use of AI that goes beyond drafting: find how the firm handled a particular clause in comparable past deals, then show the relevant examples alongside their sources. The firm uses ChatGPT Enterprise, but the article presents the clause-comparison scenario as an ambition, not a measured production deployment or proof that the system can select legally appropriate wording.\n\nThe distinction matters because common wording is not automatically right for a new deal. A useful tool would help lawyers locate precedents and inspect their context while leaving the final judgment with them. Source links help verify individual statements, but do not tell a lawyer whether important counterexamples were omitted. This is a vendor case study focused on workflow and adoption, not a comparative evaluation.",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "published": "2026-12-03T08:00:00+00:00",
+    "source": "OpenAI",
+    "score": 7,
+    "origin": "editorial"
+  },
+  {
+    "title": "Multilingual EVA-Bench finds English scores overstate voice-agent performance",
+    "topic": "Research",
+    "kind": "Deep read",
+    "summary": "ServiceNow AI extended EVA-Bench to run the same 213 enterprise voice scenarios in nine languages across airline customer service, medical HR and IT support. It evaluated six systems, localising caller-facing details while keeping tasks and business policies comparable. The extension tests problems an English-only run can miss, such as retaining a spelled identifier or handling ordinary switching between Hindi and English.\n\nAcross systems and non-English languages, first-attempt accuracy was 17 points below English on average, and conversational experience was 11 points lower. Japanese and Korean had the largest average accuracy drops; the systems that led in English did not necessarily lead in Japanese. Those results apply to the tested scenario set, not every real call. If you’re choosing a voice agent, evaluate it in each language customers use and check that names and identifiers make it into the backend unchanged.",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "published": "2026-12-02T15:06:47+00:00",
+    "source": "Hugging Face",
+    "score": 4,
+    "origin": "editorial"
   }
 ]
