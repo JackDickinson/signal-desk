@@ -2574,5 +2574,115 @@
     "score": 7,
     "origin": "editorial",
     "summary": "React 19.3 stabilises View Transitions and Fragment Refs, two APIs that had been experimental. ViewTransition lets React coordinate DOM animations around compatible changes such as transitions or Suspense reveals. Urgent updates do not automatically animate. Fragment Refs let developers work with groups of rendered elements without introducing an extra wrapper just to attach a ref.\n\nThe release also covers React DOM changes, including Trusted Types support, and lets React Server Components render a context provider directly. ViewTransition is DOM-only at launch, so do not assume a React Native screen will behave the same way. For a web app, a good first test is one route or list transition, with reduced-motion and fast repeated interactions checked before using it more widely."
+  },
+  {
+    "title": "Evaluating agents entirely on the Hub",
+    "published": "2026-11-28T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Hugging Face demonstrated running an agent benchmark entirely on the Hub rather than keeping a developer workstation running. The Physical Engineering’s Last Exam setup uses a gated dataset for tasks, hosted inference for models and separate sandboxed compute for each trial. Traces and run archives stay private under the benchmark’s terms, while code, methods and scores can be shared.\n\nThe demonstration ran 29 tasks three times per setup. Reported costs ranged from about $7 to $220 per full run, with model inference accounting for most of the cost in the GLM-5.3-Flash example. The same model scored differently in Terminus-2 and Codex, but the harnesses also differed in image support and turn limits. Compare the complete setup, not just the model label, when interpreting those scores."
+  },
+  {
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "published": "2026-11-27T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/video-trainium3",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "A Hugging Face experiment got Lightricks’ LTX-2.5 video-and-audio model running on AWS Trainium3. The first working pipeline needed four NeuronCores and took about five minutes and 20 seconds for a ten-second clip at 960 × 544. The optimised setup used 32 cores and produced a ten-second clip at 2048 × 1024 in 22–23 seconds after loading the models.\n\nThe team split the model weights and video sequence across cores and removed delays on the host that had left the accelerators waiting. This is a demonstration on half of a specific large instance, not a same-resource speed comparison or a price benchmark. The author didn’t have a directly comparable CUDA result, which limits claims about which platform is faster."
+  },
+  {
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "published": "2026-11-25T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Hugging Face tested how quickly Inkling 2 Mini could generate on a single RTX PRO 6000. Its existing SGLang baseline produced around 134–139 tokens per second for one user. Switching to vLLM nightly brought that to 157; adding a DSpark draft model brought it to 190.6 across four runs. The draft model proposes tokens in batches for the main model to verify.\n\nThe results show why generation throughput shouldn’t be the only serving metric. The deployed endpoint reached roughly 195 tokens per second in the report, but the measured time to first token was 198 milliseconds over the network. The authors also estimate their local setup was already close to its memory-bandwidth limit. Treat the figures as measurements for this configuration and workload, not a promise at other context lengths or concurrency levels."
+  },
+  {
+    "title": "Probing DNS at Cloudflare",
+    "published": "2026-11-23T14:00:00+00:00",
+    "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare",
+    "source": "Cloudflare",
+    "topic": "Infrastructure",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Cloudflare describes using an internal test framework called Flamingo to check how fast DNS changes become visible. The test repeatedly changes a timestamp stored in a DNS record and checks whether the new value appears at authoritative nameservers and at the public resolver, from Cloudflare’s data centres. The example applies different freshness limits to direct authoritative checks and to the cached resolver path.\n\nThe practical distinction is between a service that answers and a service that answers with current data. An ordinary uptime check could miss a propagation problem if DNS requests still succeed. The Flamingo module reuses the company’s existing scheduling and reporting rather than operating as another standalone service. The thresholds are Cloudflare’s example, not a universal DNS propagation guarantee."
+  },
+  {
+    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+    "published": "2026-11-18T19:54:56+00:00",
+    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "RadixArk released DaisyRose-27B, a reinforcement-learning derivative of Qwen3.8-27B, with Apache 2.0 checkpoints in BF16, FP8 and NVFP4. The team says training used about 1,200 curated tasks over 18 days on 144 H200 GPUs. Some training sessions reached one million tokens through harness summarisation; that is not the size of the model’s native context window, which remains 256K.\n\nThe authors report that Terminal-Bench 4.1 pass-at-one rose from 5.6% to 12.0%, while several other tests showed smaller gains. The reported table uses the better result where both BF16 and FP8 were evaluated. The takeaway is that targeted post-training improved these measured workflows, but a higher benchmark score is not a guarantee of reliability on a different task or harness."
+  },
+  {
+    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+    "published": "2026-11-12T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/3d-lora-finetuning",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "A Hugging Face walkthrough adapts TRELLIS.2 for generating shoe-like 3D shapes using 188 examples from Google Scanned Objects. Instead of retraining the entire model, it adds about 9.3 million trainable LoRA parameters to two components that control structure and shape. It leaves the texture component alone because the dataset’s colour maps contain baked lighting, which is not the material data the texture stage expects.\n\nThe workflow preprocesses each mesh and renders 16 conditioning views, then reuses that prepared dataset across training runs. It provides separate containers for preprocessing and training. The authors report preprocessing took about one hour on an A100-class job. The example is useful for understanding which part of a 3D pipeline to adapt; it doesn’t establish training cost or quality for a different object category."
+  },
+  {
+    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+    "published": "2026-11-11T05:01:16+00:00",
+    "url": "https://huggingface.co/blog/qvac/botpsy",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Tether’s AI research team released BotPsy-0.8B as a small model for on-device assistant tasks, including selecting tools and following multi-step instructions. The project provides weights and GGUF files, including a quantised option, so the model can be run locally with compatible software. Its focus is tool use rather than the general knowledge expected from a larger model.\n\nThe developers report that it improved over its Qwen3.5-0.8B base on their tool-use benchmarks and led five of six tests against Qwen3.5-2B-Think in the reported comparison. They also saw weaker performance with accumulating instructions and in lower-resource languages, and caution against high-stakes use. Running it locally does not by itself make connected tools private: that still depends on what the application sends and where."
+  },
+  {
+    "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+    "published": "2026-10-14T00:00:00+00:00",
+    "url": "https://www.anthropic.com/news/singapore-office-opening",
+    "source": "Anthropic Releases",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Anthropic opened its fifth Asia-Pacific office in Singapore and signed a memorandum of understanding with Singapore’s Ministry of Digital Development and Information. The government agreement identifies areas for cooperation on model evaluation and safety, research on AI adoption and its impacts, and public- and private-sector use.\n\nAnthropic named GovTech Singapore, Grab and DBS as examples of existing local use. These examples explain why the company is putting staff in the market, but the announcement does not provide independent measures of those deployments. The memorandum is a framework for cooperation, not a new model release, a specific procurement award or a guarantee that particular services will become available on a given date."
+  },
+  {
+    "title": "PEP 827: Type Manipulation (Python Language Summit 2026)",
+    "published": "2026-09-30T12:00:09+00:00",
+    "url": "https://blog.python.org/2026/09/language-summit-2026-pep-827-type-manipulation",
+    "source": "Python Insider",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Python’s Language Summit covered PEP 827, a proposal for writing types that transform other types. Its web-app example starts from one database model and derives distinct types for reading a record, creating it and updating it, instead of repeating field declarations. Those projections can exclude an internal field from public responses, require fields for creation and allow partial updates.\n\nThe proposal discusses primitives such as conditional types, type comprehensions and inspecting a type’s members. The summit talk also addressed how annotations are stored and why that matters for tools that inspect them. The distinction for developers is that this is a design proposal, not functionality you can rely on in a current production Python runtime. It does not replace request validation or the need to decide which fields can be exposed."
+  },
+  {
+    "title": "Free-Threaded Python Post-Era (Python Language Summit 2026)",
+    "published": "2026-09-30T12:00:08+00:00",
+    "url": "https://blog.python.org/2026/09/language-summit-2026-free-threading-post-era",
+    "source": "Python Insider",
+    "topic": "Dev tools",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "The Python Language Summit discussed what higher-level concurrency might look like as free-threaded Python develops. The presenters’ behaviour-oriented approach wraps shared objects and schedules work according to which objects each task needs, rather than making the programmer coordinate every lock directly. The write-up demonstrates it with operations involving two account balances.\n\nA proof of concept, bocpy, is available and uses subinterpreters. The speakers distinguish that experiment from their longer-term design: it implements isolation on stable Python, not the ownership guarantees they say would require changes to the runtime. The useful question is how to make concurrent work easier to reason about without sacrificing performance. This is research and library experimentation, not a new standard concurrency API."
   }
 ]
