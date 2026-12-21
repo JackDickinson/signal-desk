@@ -2243,5 +2243,115 @@
     "source": "Hugging Face",
     "score": 4,
     "origin": "editorial"
+  },
+  {
+    "title": "Claude Code v2.1.349",
+    "published": "2026-12-16T18:15:07+00:00",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "source": "Claude Code",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Claude Code 2.1.349 adds an opt-in beta for receiving events from MCP servers on Pro, Max and Ultra. Interactive terminal users on those plans also get a built-in Claude Platform plugin that searches Anthropic’s API documentation, and tool calls can now prompt users to sign in when a connected service requires authentication. An environment setting lets teams choose the model Claude uses for web search and result summaries.\n\nAnthropic also fixed cases where a restarted session could repeat a command or edit, lose earlier messages when forked, or overwrite a small file that had changed in the editor. For teams with self-hosted runners, there’s a compatibility change: a repository agent that shares a built-in agent’s name is now ignored in sessions without workspace trust. Rename overlapping agents if the workflow depends on them."
+  },
+  {
+    "title": "Claude Code v2.1.348",
+    "published": "2026-12-15T20:07:02+00:00",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+    "source": "Claude Code",
+    "topic": "Dev tools",
+    "kind": "Release",
+    "score": 8,
+    "origin": "editorial",
+    "summary": "Claude Code 2.1.348 makes attachments visible to UserPromptSubmit hooks: workflows can now inspect information about images and documents sent with a prompt. It adds an opt-in recovery setting for non-interactive sessions that restores a damaged configuration from the newest good backup, and a terminal warning for certain cases where a managed hook fails to run or returns invalid output.\n\nSeveral fixes target disruptions in longer sessions. Tasks that users had stopped should no longer restart simply because they reopened a session. Remote sessions show how far their branch is behind its base and whether a pull request has newer commits. Anthropic also changed the distinction between saved memory and project rules: use CLAUDE.md for instructions that should be followed strictly, not MEMORY.md."
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "published": "2026-12-02T20:00:00+00:00",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI",
+    "topic": "AI models",
+    "kind": "Deep read",
+    "score": 7,
+    "origin": "editorial",
+    "summary": "OpenAI’s December economic research report found that weekly requests to large reasoning models per active ChatGPT Business or Enterprise user rose 3.5 times between April 20 and November 22, 2026. Overall requests per active user rose 1.4 times. Engineering and IT users turned to the larger models more often than departments such as administration and sales.\n\nThe researchers also compared gains on professional tasks in GDPval with growth in reasoning-model use across 19 departments. The two moved together, but the reported correlation was only 0.34. This is evidence about changing behaviour inside OpenAI’s business plans, not market-wide adoption, productivity or revenue. It also doesn’t show that benchmark gains caused users to choose larger models."
+  },
+  {
+    "title": "Varlock is joining Cloudflare",
+    "published": "2026-12-02T14:00:00+00:00",
+    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+    "source": "Cloudflare",
+    "topic": "Infrastructure",
+    "kind": "Deep read",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "Cloudflare is bringing the team behind Varlock into its developer platform. Varlock will remain an MIT-licensed, vendor-neutral toolkit. Instead of asking developers to maintain an example file and separate validation logic, it uses a checked-in .env.schema to declare which configuration values are required, how to validate them and where sensitive values should come from. Actual values can stay in a vault or in an encrypted local file rather than being committed to Git.\n\nThe change in roadmap is that work previously intended for a hosted Varlock product will instead go into Cloudflare Secrets Store and configuration across its platform. Cloudflare says wider language support and work on making the schema syntax an open standard are still planned. The acquisition does not announce a release date for those features."
+  },
+  {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "published": "2026-12-02T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Hugging Face added Besimple’s Voice Code Bench to the English short-form section of its Open ASR Leaderboard. The benchmark covers 300 human-recorded workplace clips and 1,482 annotated values such as identifiers, file paths and email addresses. The new entity metric asks whether those values survived transcription exactly, alongside the usual measure of how many words were wrong overall.\n\nThe distinction materially changed the comparison. Whisper large-v3 and NVIDIA Parakeet TDT 0.6B v3 both came in near 10% word error rate, but matched 87.31% and 78.81% of critical entities respectively. That makes the extra metric useful if a voice product needs to look up a customer or run a command using the transcript. This set tests short English clips; it doesn’t establish the same ranking for long, noisy or multilingual calls."
+  },
+  {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "published": "2026-11-30T22:15:02+00:00",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 4,
+    "origin": "editorial",
+    "summary": "Hugging Face’s autumn report puts the Hub at more than three million public models, around a million datasets and one and a half million Spaces. It identifies robotics and evaluation as fast-growing dataset areas. Individual users account for most dataset uploads, but the smaller set uploaded by organisations accounts for about half of lifetime dataset downloads. Publishing activity and actual usage are therefore telling different stories.\n\nOn one shared software-engineering test setup cited by the report, GLM-5.3 and Kimi K3 each resolved 69% of tasks versus 70% for Fable 5. The reported cost for GLM was $3.99 per task versus $13.41 for Fable. That supports trying an open-weight model on a specific coding workflow, not assuming it will perform the same across tasks or that Hugging Face’s platform figures represent the whole market."
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "published": "2026-11-30T15:10:01+00:00",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "IBM released two open Granite Docling V2 vision-language models that convert page images into structured documents, retaining reading order and elements such as tables, formulas and code. The 2B model prioritises accuracy on dense layouts and small print. The 500M model looks more closely at difficult pages while handling simpler ones more quickly; IBM reports 18.49 pages per second on one H100 for that version.\n\nThis offers a choice between throughput for large document collections and higher fidelity for the files where a missed table cell or heading matters. The speed figure is from IBM’s setup, not a guarantee on cheaper hardware or on a different mix of pages. Test both against representative files and inspect the structure handed to search or extraction, not just whether the plain text looks right."
+  },
+  {
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "published": "2026-11-26T11:37:17+00:00",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Release",
+    "score": 6,
+    "origin": "editorial",
+    "summary": "The llama.cpp project published a Hugging Face dashboard tracking local inference performance on two AMD GPU configurations: Radeon 8060S and Radeon AI Pro R9700S. It compares builds, models and quantisation settings. Separate measurements show how quickly it processes a 512-token prompt and how quickly it generates 128 tokens; the baseline runs start without an existing context. There is also a separate view for how generation speed changes as context fills.\n\nThe weekly runs use published workflows and binaries, test Flash Attention both on and off and repeat each configuration ten times. That makes them useful for checking whether a particular build improved a particular workload. A result on either GPU is not a general AMD benchmark or a measurement of end-to-end latency for an app with a long conversation."
+  },
+  {
+    "title": "How to build and maintain an agentic evaluation",
+    "published": "2026-11-23T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Hugging Face published a practical guide to designing agent evaluations that others can inspect. The core distinction is between the model, the harness that supplies its tools, the environment where it works and the verifier that grades the result. All can change the score. The guide cites an audit of Terminal-Bench that kept the model fixed and found a spread of up to 29.9 percentage points when the harness changed.\n\nThe authors describe finding a grader that would have passed an answer because it contained the expected ratio, without checking that the underlying calculation was performed. They added checks for the intermediate result so that an alternative valid method could still succeed. The practical takeaway is to test the grader with known wrong outputs and share enough about the setup to explain a ranking, even if some test data must stay private."
+  },
+  {
+    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+    "published": "2026-11-16T00:00:00+00:00",
+    "url": "https://huggingface.co/blog/openrouter",
+    "source": "Hugging Face",
+    "topic": "Research",
+    "kind": "Deep read",
+    "score": 5,
+    "origin": "editorial",
+    "summary": "Hugging Face is replacing its language-model inference router with OpenRouter’s. For models served through the integration, developers can keep calling the Hugging Face API with their existing token, while OpenRouter chooses a provider using current price, speed and reliability data and can retry through another provider. This affects models that are hosted for inference, not every model repository on the Hub.\n\nThe partnership announcement reports that open-weight models rose from 26.8% of tokens served on OpenRouter in October 2025 to 71.7% at the end of September 2026. That is a measure of traffic on one routing platform, not a share of all AI usage. If you compare performance or run reproducibility tests, check where requests actually went: two calls with the same model label may not use the same provider."
   }
 ]
