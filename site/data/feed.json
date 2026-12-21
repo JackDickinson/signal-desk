@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T10:36:28+00:00",
+  "checkedAt": "2026-12-21T14:36:29+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -59,7 +59,7 @@
       "name": "Cloudflare",
       "home": "https://blog.cloudflare.com/",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Next.js",
@@ -87,6 +87,66 @@
     }
   ],
   "stories": [
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Release",
+      "score": 10,
+      "summary": "OpenAI published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "965b4a0a426fcd68",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "published": "2026-12-21T09:32:34+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50988103",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T06:00:00+00:00",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 8,
+      "summary": "OpenAI published a technical update. Open the original for the details.",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T05:44:00+00:00",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 7,
+      "summary": "OpenAI published a technical update. Open the original for the details.",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "cc6ba3c13bfe226c",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -1420,18 +1480,17 @@
       "brief": false
     },
     {
-      "id": "c81a3d17ff63a6c8",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
+      "title": "The Wisdom Table: an imagined roundtable for your questions",
       "published": "2026-12-16T23:02:25+00:00",
+      "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "The Wisdom Table is a free browser experiment that turns a question into an imagined roundtable. Visitors can pick a theme, start with a suggested council or add their own participants, including someone who is not a famous historical figure. The premise is comparing perspectives, rather than asking one all-purpose chatbot for a single definitive answer.\n\nThe input is the interesting product choice: deciding who should be at the table is part of framing the question. Treat the answers as generated interpretations, not as quotations or evidence of what a real person believed. The public landing page does not establish how the individual voices are sourced or checked.",
+      "id": "c81a3d17ff63a6c8",
       "discussion": "https://news.ycombinator.com/item?id=50927560",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -2330,18 +2389,16 @@
       "brief": false
     },
     {
-      "id": "8d0fc907d526eb35",
       "title": "Claude Code v2.1.347",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "published": "2026-12-14T19:55:28+00:00",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "source": "Claude Code",
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Claude Code published version 2.1.347. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Claude Code 2.1.347 introduces a paid-plan beta called /eval-builder. It runs code review against past pull requests so teams can test whether changes to REVIEW.md improve results on work they actually ship. It also adds terminal-to-desktop session handoff for API-key or Console sign-ins, with confirmation before the session is copied.\n\nFor managed deployments, Anthropic added sign-in through a configured identity provider and beta support for MCP server skills on cloud platforms. The latter requires an administrator setting and is not available in non-interactive print mode. The release also improves telemetry retries and warns enterprise users when a Console sign-in is close to expiry. For review evals, start with PRs where the team already knows both the important misses and the low-value comments.",
+      "id": "8d0fc907d526eb35",
       "brief": false
     },
     {
@@ -2748,18 +2805,16 @@
       "brief": false
     },
     {
-      "id": "2e704767775667bc",
       "title": "Claude Code v2.1.346",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "published": "2026-12-11T19:54:56+00:00",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "source": "Claude Code",
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Claude Code published version 2.1.346. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Claude Code 2.1.346 improves observability by marking failed turns as errors in OpenTelemetry and adding error types, request settings and tool names to spans. Recording custom or appended system prompts is a separate, off-by-default option for terminal and SDK sessions. Teams collecting those traces should check what they retain before turning it on.\n\nAnthropic also fixed cases where stopping a cloud or self-hosted session could replay an old message, where deleting one background session could remove a worktree still used by another session, and where commands with timeouts over ten minutes could be cut short. If alerting depends on span status, compare error rates before and after upgrading: an increase could reflect better reporting rather than more failures.",
+      "id": "2e704767775667bc",
       "brief": false
     },
     {
@@ -3286,18 +3341,16 @@
       "brief": false
     },
     {
-      "id": "4c4af2f7b88d62ce",
       "title": "Claude Code v2.1.341",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "published": "2026-12-09T20:25:55+00:00",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "source": "Claude Code",
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Claude Code published version 2.1.341. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Claude Code 2.1.341 adds a gateway setting for obtaining request headers from a command, intended for setups that need short-lived tokens. It also restores manual mode for sessions whose settings select the default mode, and fixes synchronization of account plugins and skills when telemetry is disabled.\n\nThe rest of the release largely targets reliability. Scheduled tasks could sometimes run in more than one session or fail to run when a background session restarted. Background sessions could also replay their first prompt or a tool call after restart. Anthropic reports fixes for those issues, image-heavy conversations failing during compaction, and some incomplete session resumes. If a scheduled job changes data or sends messages, these fixes are a reason to upgrade, not a substitute for its own duplicate protection.",
+      "id": "4c4af2f7b88d62ce",
       "brief": false
     },
     {
@@ -3539,6 +3592,19 @@
       "brief": false
     },
     {
+      "title": "Python 3.15.3 and 3.14.11 are out",
+      "published": "2026-12-08T00:00:00+00:00",
+      "url": "https://blog.python.org/2026/12/python-3153-31411",
+      "source": "Python Insider",
+      "topic": "Dev tools",
+      "kind": "Release",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "Python released 3.15.3 and 3.14.11 on 8 December as maintenance updates to two separate branches. The core team counted about 423 fixes, build improvements and documentation changes in the 3.15 patch, and about 362 in the 3.14 patch. Neither version requires a migration to the other branch.\n\nPython Insider also recaps features of the underlying series. For example, the 3.15 Windows binaries use the tail-calling interpreter, and the macOS binaries install free-threading support by default. These are series-level differences, not features introduced specifically by 3.15.3. If maintaining an existing project, test the patch in the branch already in use; test the move from 3.14 to 3.15 separately, especially if the application relies on compiled dependencies.",
+      "id": "a0f988a303dc8bd4",
+      "brief": false
+    },
+    {
       "id": "21baa3a3dd6fd4ff",
       "title": "Post-quantum SSH on the Hub",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -3549,21 +3615,6 @@
       "score": 4,
       "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
       "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "a0f988a303dc8bd4",
-      "title": "Python 3.15.3 and 3.14.11 are out",
-      "url": "https://blog.python.org/2026/12/python-3153-31411",
-      "published": "2026-12-08T00:00:00+00:00",
-      "source": "Python Insider",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 7,
-      "summary": "Python Insider published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Get yer bug fixes",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -3800,18 +3851,16 @@
       "brief": false
     },
     {
-      "id": "cb268dfcb2ffdabc",
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "published": "2026-12-02T20:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI’s Leave a Nest case study describes a useful split between finding an issue and making a change. The company’s CIO discussed in Slack that the mobile app could open HTML files smaller than 1 MB. His presentation said the opposite. His dot highlighted the discrepancy and proposed wording, while leaving the slides untouched.\n\nThere is also a recurring workflow: a Slack post tracks employee ChatGPT usage, staff can request a higher limit in the same thread, and the CIO reviews it before directing the change. OpenAI reports 44 active dots across the group as of November 10. The story illustrates two workflows and the review boundary in each; it does not measure how often alerts are right or how much time the organisation saves.",
+      "id": "cb268dfcb2ffdabc",
       "brief": false
     },
     {
@@ -3882,6 +3931,32 @@
       "brief": false
     },
     {
+      "title": "Bringing dots to more people in ChatGPT",
+      "published": "2026-12-02T00:00:00+00:00",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "OpenAI expanded dots to ChatGPT Plus worldwide and broadened availability across eligible plans in the EEA, UK and Switzerland. The announcement describes dots that can follow ongoing work using connected services such as Slack, Gmail and Google Calendar, flag changes between conversations and use an activity view to show work in progress.\n\nThe release also adds easier sign-in and checkout handoffs. The company distinguishes those capabilities from unrestricted access: filling a saved login requires approval, and purchases through ChatGPT Wallet are reviewed and approved by the user. The announced Wallet availability was US-only. Other capabilities depend on plan and channel, so a workflow available in ChatGPT or Slack should not be assumed to work the same way over text or voice.",
+      "id": "02aec8b53abe4b23",
+      "brief": false
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "published": "2026-12-02T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Deep read",
+      "score": 7,
+      "origin": "editorial",
+      "summary": "Momentic says its software testing tools can follow an application as it changes and propose new checks outside an existing regression suite. Its QA product, Mo, takes a description of expected workflows and plans and runs functional checks, then returns reports with context such as recordings and logs so a developer can review what happened.\n\nThe OpenAI customer story reports that Momentic tested 1.2 million commits between September and November 2026. It also cites Momentic’s own QA Bench, where Mo found 4.6 times as many labelled bugs as Claude Code’s best tested setup across four open-source apps. That result comes from a vendor-built benchmark with fixed briefs and time limits. It is a reason to run a pilot on your own flows, not a prediction of how many issues it will find or how often it will flag a harmless change.",
+      "id": "b0b0d8a03e09294c",
+      "brief": false
+    },
+    {
       "id": "29451cfad35c65c6",
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "url": "https://openai.com/business/customer-stories/godaddy",
@@ -3892,36 +3967,6 @@
       "score": 8,
       "summary": "OpenAI published a technical update. Open the original for the details.",
       "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "02aec8b53abe4b23",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
-      "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps…",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "b0b0d8a03e09294c",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Deep read",
-      "score": 7,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -4172,6 +4217,19 @@
       "brief": false
     },
     {
+      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+      "published": "2026-11-18T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/rumble-2-flash",
+      "source": "Hugging Face",
+      "topic": "Research",
+      "kind": "Deep read",
+      "score": 5,
+      "origin": "editorial",
+      "summary": "Reson8 released Rumble-2-Flash, an Apache 2.0 speech recognition model with about half a billion parameters and support for more than 40 languages. It runs in Transformers and vLLM without a custom runtime, and offers controls such as formatting numbers as words or digits and keeping or dropping filler words. The model was trained to match a larger Reson8 model on its own transcription attempts.\n\nReson8 reports 6.96% word error across nine languages on the Open ASR Leaderboard and 7.86% on a 302-hour call-centre test covering 14 English accents. Those are different test populations and should not be treated as a single accuracy figure. The very high throughput reported in the release comes from full batches; it is not an estimate of how quickly a live caller will receive a transcript.",
+      "id": "5b89a2db7f60ae90",
+      "brief": false
+    },
+    {
       "id": "e308a84a77ae00d8",
       "title": "Anthropic prices initial public offering",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
@@ -4202,21 +4260,6 @@
       "brief": false
     },
     {
-      "id": "5b89a2db7f60ae90",
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
-      "published": "2026-11-18T00:00:00+00:00",
-      "source": "Hugging Face",
-      "topic": "Research",
-      "kind": "Deep read",
-      "score": 5,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
       "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
       "published": "2026-11-16T00:00:00+00:00",
       "url": "https://huggingface.co/blog/openrouter",
@@ -4230,18 +4273,16 @@
       "brief": false
     },
     {
-      "id": "0d99ee3888cb9d4a",
       "title": "XTM Transifex sponsors Python’s documentation translations",
-      "url": "https://blog.python.org/2026/11/transifex-sponsors-python-docs",
       "published": "2026-11-16T00:00:00+00:00",
+      "url": "https://blog.python.org/2026/11/transifex-sponsors-python-docs",
       "source": "Python Insider",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 5,
-      "summary": "Python Insider published a technical update. Open the original for the details.",
-      "excerpt": "XTM Transifex is supporting Python’s documentation translation teams with a year of free access to its Growth plan.",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "XTM Transifex is providing its Growth plan to Python’s documentation translation teams at no charge for 12 months following a paid trial. Several teams already use it to coordinate work in a browser. The renewal lets volunteers continue using past translations and terminology checks, so common Python terms are less likely to be translated inconsistently across pages.\n\nThis supports the existing translation process rather than launching a new set of translated manuals. Python’s developer guide and translation directory remain the starting points for finding a language team or helping with reviews. The announcement does not say how many teams will use the sponsored plan or what happens after the 12 months.",
+      "id": "0d99ee3888cb9d4a",
       "brief": false
     },
     {
