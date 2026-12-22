@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T07:52:15+00:00",
+  "checkedAt": "2026-12-22T10:44:37+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,10 +83,55 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 34
+      "count": 36
     }
   ],
   "stories": [
+    {
+      "id": "d883ed7472ca991e",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "published": "2026-12-22T07:34:38+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51002983",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "7b8f6bed15377215",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "published": "2026-12-22T07:21:28+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51002896",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "c29f4b23a5aef264",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "published": "2026-12-22T06:05:14+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51002442",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "8fbd812baa4231ae",
       "title": "Claude Code v2.1.355",
@@ -303,6 +348,21 @@
       "summary": "Google AI published a technical update. Open the original for the details.",
       "excerpt": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
       "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "af35c1304047069e",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+      "published": "2026-12-21T15:50:02+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50992330",
       "origin": "automatic",
       "brief": false
     },
@@ -1466,18 +1526,18 @@
       "brief": false
     },
     {
-      "id": "699859a80f98f8df",
       "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
       "published": "2026-12-17T17:05:34+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "topic": "Research",
+      "kind": "Release",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "Claude Conjectures is Anthropic's public catalogue of several hundred possible discoveries in biology, released on 17 December alongside a grant programme worth up to $100 million. Its science team reports using Claude agents to analyse existing public genomic and protein data over two months, generating tens of thousands of candidate ideas before researchers selected a subset for the catalogue.\n\nThe entries document the evidence and open questions, rather than presenting the conjectures as established scientific facts. Anthropic says its own early laboratory work produced preliminary supporting evidence for four candidates and links a preprint. Independent experiments and replication are still needed. The significant workflow change is the ability to generate and evaluate many leads from existing research data, moving the bottleneck toward expert review and experimental validation.",
+      "why": "This is closer to a scientific research pipeline than a chatbot; watch how many catalogue entries become independently reproduced results.",
       "discussion": "https://news.ycombinator.com/item?id=50938868",
-      "origin": "automatic",
+      "id": "699859a80f98f8df",
       "brief": false
     },
     {
@@ -1698,33 +1758,33 @@
       "brief": true
     },
     {
-      "id": "3d390c18efc3bce3",
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
       "published": "2026-12-17T09:18:12+00:00",
+      "url": "https://news.ycombinator.com/item?id=50933107",
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "A December Hacker News post reports that Claude Opus 5.5 interrupted a request about using Huawei hardware for local AI inference, invoking a frontier-AI safeguard and switching the user to Opus 5. The author describes an individual interaction, not a reproducible study across accounts or a published policy change.\n\nThe lengthy discussion moves into the practical risks of relying on a single subscription: users describe changing limits, model availability and unexpected refusals, while others prefer flexible subscriptions or local models. These are self-selected user accounts, not measurements of refusal rates or model quality. The useful takeaway for developers is to evaluate the exact workloads their product needs, preserve an alternative path when a model cannot answer and avoid assuming that a more capable release always improves every existing task.",
+      "why": "Community signal rather than confirmed provider-wide behaviour.",
       "discussion": "https://news.ycombinator.com/item?id=50933107",
-      "origin": "automatic",
+      "id": "3d390c18efc3bce3",
       "brief": false
     },
     {
-      "id": "2012b529e3c76ae1",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "title": "Mathematician argues AI-assisted proof releases need greater transparency",
       "published": "2026-12-17T04:20:49+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "source": "Proofs and Prompts",
+      "topic": "Research",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "In this opinion piece, mathematician Álvaro Lozano-Robledo criticises the way Anthropic-associated AI mathematics results have been publicly released. He argues that formal proof files are difficult for mathematicians to interpret when the release lacks readable explanations, clear attribution or useful descriptions of the proof's underlying ideas.\n\nHis broader point is that machine-checkable validity is not the same as scientific understanding. A proof assistant might be able to verify a statement while researchers still struggle to identify what is novel, how earlier work contributed, or whether the method can be adapted. The post contains allegations about particular researchers and their motives; it is one person's account, not an independent investigation or an adjudication of those allegations. Read it as a contribution to the debate over publication standards for AI-assisted mathematics.",
+      "why": "Separates successful formal verification from communication, reproducibility and research usefulness.",
       "discussion": "https://news.ycombinator.com/item?id=50930674",
-      "origin": "automatic",
+      "id": "2012b529e3c76ae1",
       "brief": false
     },
     {
@@ -2021,18 +2081,18 @@
       "brief": false
     },
     {
-      "id": "137ac446390a37cd",
       "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
       "published": "2026-12-16T16:22:03+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Allstate",
+      "topic": "Infrastructure",
+      "kind": "Deep read",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "Allstate's chief executive issued a customer service update on 15 December stating that the insurer had faced sustained AI-driven attacks on its systems over several weeks. The company says defending against the incidents required outages affecting some customer-facing operations, and that it used backup processes for claims and customer support.\n\nAllstate also says it reversed late fees, reinstated expired insurance policies and will address additional customer losses caused by the disruption. The update does not disclose the specific entry points, establish that every attempted intrusion succeeded, or confirm whether personal information was accessed. It promises personalised assistance if sensitive information is found to have been exposed. It is a first-party operational statement, not an independent assessment of the company's security or any attacker’s identity.",
+      "why": "Demonstrates that resilience and service continuity matter alongside prevention; outage recovery is a product and operations issue.",
       "discussion": "https://news.ycombinator.com/item?id=50921788",
-      "origin": "automatic",
+      "id": "137ac446390a37cd",
       "brief": false
     },
     {
@@ -2051,18 +2111,21 @@
       "brief": false
     },
     {
-      "id": "f7f4a3d730b91283",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
       "published": "2026-12-16T15:54:59+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "source": "Federal Trade Commission",
+      "topic": "Industry",
+      "kind": "Action required",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "aliases": [
+        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16"
+      ],
+      "summary": "The US Federal Trade Commission announced a proposed $1 billion settlement with Google on 16 December over allegations that Gemini functionality was enabled by default for children under 13 without adequate parental notice or consent. The FTC alleges that parents and schools were not given meaningful control, particularly over AI-powered search.\n\nUnder the proposed order, parents and schools would be able to choose a non-conversational Web search experience without extra charges or retaliation. Google would have to provide parental Gemini controls, delete certain personal information obtained from children unless permitted to retain it, and introduce a compliance programme for conversational AI services. The regulator describes the penalty as its largest under the children's privacy rule. The complaint and proposed order were filed in federal court; the order requires judicial approval to become binding.",
+      "why": "The relevant design lesson is that meaningful consent and usable opt-out controls need to be built into the AI feature, not treated as a settings afterthought.",
       "discussion": "https://news.ycombinator.com/item?id=50921426",
-      "origin": "automatic",
+      "id": "70397dbb36c5089c",
       "brief": false
     },
     {
@@ -2189,18 +2252,18 @@
       "brief": false
     },
     {
-      "id": "54c34293906ccea5",
       "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
       "published": "2026-12-16T03:26:39+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "source": "Krebs on Security",
+      "topic": "Infrastructure",
+      "kind": "Deep read",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "Brian Krebs argues that increased use of automated AI cyberattack tools is exposing the hidden cost of neglected software and infrastructure. Reporting draws on security researchers and a 5 December FBI warning describing recent campaigns affecting public and private organisations. The article's central concern is the reduced time defenders have to identify and correct weaknesses, not that AI has invented entirely new security problems.\n\nThe FBI's defensive recommendations focus on knowing which applications are publicly accessible, narrowing permissions and protecting administrative interfaces. For teams, the priority is to shorten the interval between a security notice and remediation, especially for older integration and supplier systems. The scale estimates quoted by Krebs come from individual security providers' observations, not a comprehensive global count of incidents, and the article cannot establish the incidence rate for every organisation.",
+      "why": "Security debt becomes more expensive when attackers can scale faster; owning your dependency and infrastructure inventory is increasingly important.",
       "discussion": "https://news.ycombinator.com/item?id=50914441",
-      "origin": "automatic",
+      "id": "54c34293906ccea5",
       "brief": false
     },
     {
@@ -2321,18 +2384,18 @@
       "brief": false
     },
     {
-      "id": "2216db65db911c61",
       "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
       "published": "2026-12-15T21:57:34+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
-      "kind": "Discussion",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "source": "ThePricer",
+      "topic": "Industry",
+      "kind": "Deep read",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "ThePricer examines how AI subscription costs can become unpredictable even when advertised monthly prices stay the same. Its December article compares usage policies across several services and argues that the shift from message limits toward shared computational allowances makes heavy workflows harder to budget. It uses Skydive as an illustrative high-cost case, with estimates derived from US app-store credit bundles and model-speed assumptions rather than a guaranteed invoice.\n\nThe author also discusses research into adoption of coding assistants and the possibility that work patterns change after users gain access to a powerful model. This is an economic argument about dependence, not evidence that a company deliberately engineers it. Pricing examples should not be assumed to apply to every country, plan or moment; the published provider rate cards and individual usage settings are better guides to current cost.",
+      "why": "Track cost per completed useful task and evaluate alternatives, especially if you are promising customers delivery dates that depend on AI.",
       "discussion": "https://news.ycombinator.com/item?id=50911359",
-      "origin": "automatic",
+      "id": "2216db65db911c61",
       "brief": false
     },
     {
@@ -2750,18 +2813,16 @@
       "brief": false
     },
     {
-      "id": "68dc811e56235ea2",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
       "published": "2026-12-14T18:25:33+00:00",
-      "source": "Hacker News",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Social discussion",
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "source-only",
       "discussion": "https://news.ycombinator.com/item?id=50894420",
-      "origin": "automatic",
+      "id": "68dc811e56235ea2",
       "brief": false
     },
     {
@@ -2885,18 +2946,19 @@
       "brief": false
     },
     {
-      "id": "4ef0eadb664c32ed",
       "title": "Tell Congress: No ID Checks for Open Models",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act",
       "published": "2026-12-14T16:32:17+00:00",
-      "source": "Hacker News",
-      "topic": "AI models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act",
+      "source": "OSAI Defense",
+      "topic": "Industry",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "The Open Source AI Defense campaign objects to H.R. 11301, the TRACE Act, introduced in the US House on 9 December and referred to the Energy and Commerce Committee. The actual bill would impose registration requirements on services distributing covered models or tools that are based in the US or serve US users. Downloads would require identifying information and verified contact details; individual uploaders would have to provide government identification.\n\nCoverage is not universal: the proposal concerns models associated with designated foreign entities and qualifying derivatives. The Commerce Secretary would determine some thresholds and could designate covered models. The bill includes limits on using and retaining registration data. The campaign argues that the requirements would burden legitimate open-model developers and smaller hosting services; the sponsors frame the measure as a security response. This is proposed legislation, not enacted law.",
+      "why": "The proposal could affect open-model distribution and developer onboarding; read the actual bill before treating the campaign's argument as a legal requirement.",
+      "related": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
       "discussion": "https://news.ycombinator.com/item?id=50892409",
-      "origin": "automatic",
+      "id": "4ef0eadb664c32ed",
       "brief": false
     },
     {
@@ -4925,18 +4987,17 @@
       "brief": false
     },
     {
-      "id": "c4a1f46e5a98744a",
       "title": "Introducing the Anthropic Cyber Mission",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "published": "2026-10-08T00:00:00+00:00",
-      "source": "Anthropic Releases",
-      "topic": "AI models",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "source": "Anthropic",
+      "topic": "Infrastructure",
       "kind": "Release",
       "score": 10,
-      "summary": "Anthropic Releases published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Anthropic announced its Cyber Mission on 8 October, combining a critical-infrastructure defence partnership with a free security-scanning service for open-source maintainers. The infrastructure programme supplies Claude access, engineering support and threat research through established industrial and security vendors, whose customers include utilities and transport operators.\n\nThe open-source scanner is opt-in. It periodically examines enrolled codebases and supplies automated findings and suggested fixes. Anthropic expects over 90% of reports to identify genuine problems, but that is a vendor projection, not a demonstrated service-wide result; reports aren't individually checked by people. Projects without capacity to triage reports can continue receiving manually verified disclosures. The company acknowledges that finding weaknesses is not sufficient: patching production infrastructure can take months or longer, particularly where downtime is dangerous.",
+      "why": "A useful example of AI shifting security work toward verification, prioritisation and remediation rather than simply generating more findings.",
+      "id": "c4a1f46e5a98744a",
       "brief": false
     },
     {
