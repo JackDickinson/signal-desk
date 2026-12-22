@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T10:44:37+00:00",
+  "checkedAt": "2026-12-22T14:38:18+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,10 +83,25 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 36
+      "count": 37
     }
   ],
   "stories": [
+    {
+      "id": "2fff01a0f22d1059",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "published": "2026-12-22T09:36:14+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51004044",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "d883ed7472ca991e",
       "title": "I'm canceling my Anthropic Max subscription",
@@ -1654,18 +1669,17 @@
       "brief": false
     },
     {
-      "id": "4b512fbdde871c84",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "title": "EmbeddingGemma for Biomedicine maps clinical text and images into a shared search space",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
       "published": "2026-12-17T17:00:00+00:00",
       "source": "Google AI",
       "topic": "AI models",
       "kind": "Release",
       "score": 8,
-      "summary": "Google AI published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "EmbeddingGemma for Biomedicine",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Google released a compact biomedical retrieval model on December 17. It represents clinical text, medical images and single-cell gene expression data as vectors so applications can search across different types of records. Developers can run the relevant encoders locally, with 270 million active parameters for text or 440 million for text plus images. It supports 8,192-token inputs and a common 768-dimensional embedding, with smaller vector sizes available for storage efficiency.\n\nGoogle reports that the model beats comparison systems in 32 of 33 primary biomedical benchmarks. In a synthetic longitudinal clinical-record question-answering task, retrieval of five records gave MedGemma 2 a reported 95% accuracy, compared with 97.4% when supplied all relevant records. These results are benchmark evidence, not evidence of clinical safety in routine practice.\n\nWeights are available through Hugging Face, Kaggle and Gemini tooling under HAI-DEF terms. The local architecture could reduce the need to transmit sensitive data, but deploying responsibly still requires independent validation and access controls.",
+      "why": "This is an example of narrow retrieval infrastructure rather than a general chatbot.",
+      "id": "4b512fbdde871c84",
       "brief": false
     },
     {
@@ -1873,7 +1887,6 @@
       "brief": false
     },
     {
-      "id": "5ead5662b18e297f",
       "title": "Claude Code v2.1.351",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
       "published": "2026-12-16T23:15:14+00:00",
@@ -1881,10 +1894,8 @@
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Claude Code published version 2.1.351. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Bug fixes and reliability improvements",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "source-only",
+      "id": "5ead5662b18e297f",
       "brief": false
     },
     {
@@ -1945,7 +1956,6 @@
       "brief": false
     },
     {
-      "id": "6992a219ca332afb",
       "title": "Claude Code v2.1.350",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "published": "2026-12-16T19:45:09+00:00",
@@ -1953,10 +1963,8 @@
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Claude Code published version 2.1.350. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Bug fixes and reliability improvements",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "source-only",
+      "id": "6992a219ca332afb",
       "brief": false
     },
     {
@@ -2474,18 +2482,18 @@
       "brief": false
     },
     {
-      "id": "e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
+      "title": "OpenAI research argues that AI changes how defenders should assess exploitability",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 8,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI's December 15 security research argues that vulnerability prioritisation needs to account for AI systems' ability to adapt to different software environments. Its researchers compared conventional and model-assisted testing of a disclosed NGINX issue under a particular controlled test configuration. They report that the model-assisted approach succeeded in their trials where the conventional approach failed.\n\nThe defensive significance is that an issue previously treated as impractical to exploit may warrant a fresh assessment. The researchers worked with the vendor's security response team and describe using AI to validate vulnerabilities, assess severity and support patch development. They recommend revisiting risk ratings when credible new evidence changes exploitability.\n\nThis is a selected laboratory result, not a measurement of every real-world deployment or proof that all bugs become easier to exploit. For operators, maintaining an accurate software inventory and applying vendor security fixes remain more useful than speculating about universal attack capabilities.",
+      "why": "Existing patch queues may need reprioritisation as evidence about practical exploitability changes.",
+      "action": "Check the vendor's published advisories for affected deployments and use supported fixed releases.",
+      "id": "e86aae62215a24bc",
       "brief": false
     },
     {
@@ -2740,18 +2748,17 @@
       "brief": false
     },
     {
-      "id": "8613b98d30c20058",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "title": "Anthropic reports disrupting AI-assisted deceptive recruitment",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "published": "2026-12-15T00:00:00+00:00",
       "source": "Anthropic Releases",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 8,
-      "summary": "Anthropic Releases published a technical update. Open the original for the details.",
-      "excerpt": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Anthropic published a December 15 investigation into an operation that misrepresented work opportunities to recruit foreign nationals for Russia's war in Ukraine. Anthropic says its detection systems flagged an account in September; investigators subsequently linked at least 12 accounts to the operation. It reports that the group worked through a Moscow-registered company and targeted financially vulnerable job seekers with misleading offers of noncombat employment.\n\nThe finding highlights misuse of general-purpose AI beyond generating public-facing material: the company says its models were used for administrative and technical work supporting the operation. Anthropic, OpenAI and Meta report taking action against associated accounts on their respective platforms, and Anthropic introduced additional review procedures for deceptive recruitment activity.\n\nThe evidence comes from platform investigations and records they observed, rather than a complete independent accounting of everyone affected. The important lesson is that ordinary business automation features can be misused at scale, and safeguards need to consider context and account behaviour.",
+      "why": "AI platforms and recruitment marketplaces share an interest in detecting fraudulent employment offers without blocking legitimate hiring.",
+      "id": "8613b98d30c20058",
       "brief": false
     },
     {
@@ -2962,18 +2969,18 @@
       "brief": false
     },
     {
-      "id": "cfcf886565751b02",
-      "title": "Ask HN: How do you deal with AI anxiety?",
+      "title": "Developers debate how to handle uncertainty about AI and jobs",
       "url": "https://news.ycombinator.com/item?id=50890747",
       "published": "2026-12-14T14:50:12+00:00",
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "A December 14 Ask HN thread describes the anxiety of watching coding models improve while fearing that both technical and non-technical employment might become harder to secure. The author says the uncertainty has affected their motivation and wellbeing. Hundreds of replies illustrate how differently working engineers interpret the same technological trends.\n\nOne manager describes using AI to tackle neglected technical debt and improve reviews instead of reducing the size of their engineering team. Other contributors argue that cheaper software production could create opportunities for smaller companies, while sceptics worry about wage pressure and the speed of displacement. Several point out that the economic consequences of automation depend on distribution and institutional choices, not model capability alone.\n\nThis is a discussion of personal experiences and expectations, not representative employment data. It is valuable as a window into how developers are thinking about their careers, but it does not establish which occupations will grow or disappear.",
+      "why": "Distinguish observed changes in your workplace from predictions about the entire labour market.",
+      "id": "cfcf886565751b02",
       "discussion": "https://news.ycombinator.com/item?id=50890747",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -2990,9 +2997,9 @@
       "brief": false
     },
     {
-      "id": "26262658936a56a9",
+      "id": "98d8e77f90b770c3",
       "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "url": "https://luminatedata.com/blog/u-s-consumers-are-most-uncomfortable-with-ai-actors-and-screenplays",
       "published": "2026-12-14T01:37:28+00:00",
       "source": "Hacker News",
       "topic": "AI models",
@@ -3167,21 +3174,6 @@
       "origin": "editorial",
       "summary": "Shopify opened its Polaris 2.1 release candidate for testing on December 11. The update adds pickers and fields, and extends tables with selection, sorting, filters and nested rows. This is a substantive preview: apps loading the floating `polaris-2.js` script get 2.1 automatically when it stabilizes, while apps loading `polaris.js` stay on 1.x.\n\nTest embedded admin screens on Chrome 125+ and Safari 18+ including iOS; React integrations need React 18 or newer. Check restrictive content security policies for the new Shopify asset host, make sure tables contain a header row, and set a zero minimum explicitly where negative amounts must remain disallowed. Also check buttons that used to submit a form and follow a link: Polaris now treats links and submit buttons separately.",
       "id": "a785af523543b943",
-      "brief": false
-    },
-    {
-      "id": "7ffe01c610ece69a",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "published": "2026-12-11T22:30:41+00:00",
-      "source": "Simon Willison",
-      "topic": "Dev tools",
-      "kind": "Release",
-      "score": 8,
-      "summary": "Simon Willison published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks…",
-      "discussion": "",
-      "origin": "automatic",
       "brief": false
     },
     {
@@ -3363,6 +3355,9 @@
       "why": "Treat it as a candidate for tasks that need several tool calls or evidence contained in recordings. Measure total job cost, not just price per token.",
       "action": "Replay hard examples you already have and compare completion rate, elapsed time and total cost. Limit what long-running runs can change.",
       "related": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "aliases": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra"
+      ],
       "id": "c530ccf1893932c2",
       "brief": false
     },
@@ -3408,18 +3403,17 @@
       "brief": false
     },
     {
-      "id": "e81222d1930030d5",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title": "Mozilla reports 146 Firefox security bugs discovered with GPT-6 Cyber",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "published": "2026-12-11T00:00:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 8,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Mozilla reported finding 146 Firefox bugs during approximately three weeks of AI-assisted security work, including 17 classified as high severity. According to the December 11 OpenAI customer story, Mozilla paired its existing testing infrastructure with GPT-6 Cyber and a small orchestration layer around the Codex SDK.\n\nThe important part is validation rather than the number of suggestions generated. Findings must be backed by reproducible evidence, receive an additional assessment and then go through a browser engineer's review. Engineers decide whether proposed fixes address the underlying issue and review their colleagues' patches before merging. Feedback from engineering reviews informs subsequent runs.\n\nMozilla also reported that its wider security programme was finding and fixing around eight times as many bugs as in 2025. That broader comparison is not a controlled estimate of the model's contribution, and the case study does not establish per-finding costs. It shows how AI-assisted discovery can fit an existing accountable security process.",
+      "why": "A verified test case and human patch review are stronger quality measures than the raw number of AI findings.",
+      "id": "e81222d1930030d5",
       "brief": false
     },
     {
@@ -3982,18 +3976,17 @@
       "brief": false
     },
     {
-      "id": "6e720a665ec56d08",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "title": "Perplexity describes using Codex and Daybreak across its engineering workflow",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "published": "2026-12-08T08:00:00+00:00",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 9,
-      "summary": "OpenAI published a technical update. Open the original for the details.",
-      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "OpenAI's December 8 customer story describes how Perplexity operates both its AI work-agent product and its engineering systems. Perplexity Computer offers GPT-6 Astra and Sol either as user-selectable models or as options chosen by its own routing layer. The company says lower latency matters for customers working in fields such as finance and law.\n\nInternally its engineers use coding agents for implementation, testing, review and assessment of security issues in pull requests. Much of that work runs on remote development environments, enabling engineers to kick off tasks from Slack or a phone. Perplexity also describes using Daybreak to investigate security concerns that emerge from interactions among multiple systems rather than isolated services.\n\nThe case study illustrates a shift from a local autocomplete tool toward delegated engineering tasks. It does not report controlled measurements of time saved, operating cost or defect rates, so its productivity claims are qualitative.",
+      "why": "A remote development workflow needs reliable tests, review gates and access boundaries, not just a capable coding model.",
+      "id": "6e720a665ec56d08",
       "brief": false
     },
     {
