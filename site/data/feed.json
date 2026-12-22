@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T05:27:54+00:00",
+  "checkedAt": "2026-12-22T07:52:15+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,10 +83,55 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 33
+      "count": 34
     }
   ],
   "stories": [
+    {
+      "id": "8fbd812baa4231ae",
+      "title": "Claude Code v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "published": "2026-12-22T05:55:45+00:00",
+      "source": "Claude Code",
+      "topic": "Dev tools",
+      "kind": "Release",
+      "score": 8,
+      "summary": "Claude Code published version 2.1.355. Open the release notes for fixes, compatibility and upgrade details.",
+      "excerpt": "What's changed Bug fixes and reliability improvements",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "e7c82686d6d94cf0",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "published": "2026-12-22T02:25:42+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51000903",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "768fca9ff48d45f5",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "published": "2026-12-22T02:18:16+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51000839",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "8ebce5f7b4b9b227",
       "title": "Quoting Artificial Analysis",
@@ -113,53 +158,50 @@
       "score": 8,
       "summary": "Simon Willison published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
       "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6…",
-      "discussion": "",
+      "discussion": "https://news.ycombinator.com/item?id=50999634",
       "origin": "automatic",
       "brief": false
     },
     {
-      "id": "12900a1e3ba9b8f1",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
       "published": "2026-12-21T22:00:36+00:00",
+      "url": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "GitHub Changelog published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "GitHub Copilot is rolling out Claude Opus 5.6 and Sonnet 5.6 across its IDE integrations, CLI, cloud agent, mobile and web interfaces. Opus is available to Pro+, Max, Business and Enterprise customers; Sonnet also supports the ordinary Pro plan. Both are charged at provider list rates under usage-based billing.\n\nThe important difference for companies is data retention. Opus 5.6 retains prompts and outputs for abuse monitoring unless the enterprise qualifies for zero retention. GitHub says this data is not used for model training. Organisations without zero retention must explicitly enable Opus after reviewing the policy; Sonnet uses regular model enablement rules.\n\nGitHub's early internal tests report improved performance or fewer tokens relative to the previous generation. Those results are not a guarantee for every coding repository.",
+      "aliases": [
+        "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot"
+      ],
+      "id": "12900a1e3ba9b8f1",
       "brief": false
     },
     {
-      "id": "9f2615639078ca5b",
       "title": "Analytics UI 1.1: ShopifyQL date picker, custom metric cards, and query updates",
-      "url": "https://shopify.dev/changelog/posts/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates",
       "published": "2026-12-21T22:00:00+00:00",
+      "url": "https://shopify.dev/changelog/posts/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Release",
       "score": 8,
-      "summary": "Shopify Dev published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "analytics-ui-1.js and @shopify/analytics-ui-types@1.1.0 now include a ShopifyQL date picker, a metric card for custom app data, and shopify.shopifyQL.updateQuery() to apply…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify updated its embedded analytics components to version 1.1 on December 21. Apps using analytics-ui-1.js receive the changes automatically. A new date picker supports calendar ranges, presets and comparison periods, while the new metric card can display data calculated by the app itself, without requiring ShopifyQL.\n\nThe update also adds shopify.shopifyQL.updateQuery() for changing date ranges and other query clauses. Wait until analytics reports availability before calling it. The metrics bar exposes selected ranges directly, reducing the need to translate preset names manually. Card styling, startup retries and accessibility have also improved.\n\nApps using analytics-ui.js or analytics-ui-1.0.js stay on 1.0. Developers adopting the new components should update @shopify/analytics-ui-types to the matching 1.1 release and test custom cards and comparison periods.",
+      "id": "9f2615639078ca5b",
       "brief": false
     },
     {
-      "id": "a7b0c6bc3d1ffe1c",
       "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
       "published": "2026-12-21T20:27:51+00:00",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
       "source": "Simon Willison",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 5,
-      "summary": "Simon Willison published a technical update. Open the original for the details.",
-      "excerpt": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Datasette Files adds upload and attachment management to SQLite-backed Datasette applications. The developer's Advent demonstration shows that individual files can attach to database rows, or multiple uploads can create a corresponding set of rows automatically. Files can be kept in a database BLOB, on disk or in object storage using a storage plugin such as datasette-files-s3.\n\nThis separates file storage from the structured information about each upload while keeping it available through the same interface. It is relevant to internal catalogues of product documents, receipts and other records that need attachments. The browser demo uses Datasette Lite, so you can explore the interface without first setting up your own server.",
+      "id": "a7b0c6bc3d1ffe1c",
       "brief": false
     },
     {
@@ -178,18 +220,16 @@
       "brief": false
     },
     {
-      "id": "1609549fe24c1d29",
       "title": "Claude Code v2.1.354",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "published": "2026-12-21T19:35:06+00:00",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "source": "Claude Code",
       "topic": "Dev tools",
       "kind": "Release",
       "score": 8,
-      "summary": "Claude Code published version 2.1.354. Open the release notes for fixes, compatibility and upgrade details.",
-      "excerpt": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers —…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Claude Code 2.1.354 adds Claude Opus and Sonnet 5.6 as defaults on many plans and providers, with advertised one-million-token contexts. The release lists Opus at $4 input and $20 output per million tokens, and Sonnet at $2 and $10 respectively. Existing saved 5.5 selections may move to 5.6; previous effort and compaction preferences do not automatically carry across.\n\nEnterprise rollout is admin-controlled and the available model can differ by provider and region. Opus 5.6 generally requires data retention unless the organisation has confirmed zero retention; check the approved model policy before changing a work account. The release also introduces connector file transfers with first-use confirmation and additional user-controlled sandbox filesystem prompts.\n\nCheck your selected model, quota and data policy rather than assuming the same settings behave identically after updating.",
+      "id": "1609549fe24c1d29",
       "brief": false
     },
     {
@@ -208,33 +248,32 @@
       "brief": false
     },
     {
-      "id": "67626c11204e8ab4",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "published": "2026-12-21T18:12:39+00:00",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face",
       "topic": "Research",
       "kind": "Deep read",
       "score": 4,
-      "summary": "Hugging Face published a technical read. The original contains the research details and any linked code, datasets or experiments.",
-      "excerpt": "",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Liquid AI released two draft models designed to accelerate its 4-bit LFM3-1.7B and multimodal LFM3-VL-2B models on edge devices. Speculative decoding lets a smaller model propose several possible next tokens in advance, while the target model verifies them; the authors say this preserves the target's output distribution.\n\nFor LFM3-1.7B, company benchmarks show 1,353 tokens per second on the Apple M5 Max, compared with 400 without a drafter, and 178 tokens per second on a Galaxy S26 Ultra, compared with 40. These are batch-one decoding tests using specific quantized weights, hardware and sampling settings, not end-to-end app latency.\n\nThe models and reference inference engine are available to try. The Apple implementation requires hardware with Metal 4 Neural Accelerators, so do not assume the reported speed applies to older Macs or iPhones.",
+      "id": "67626c11204e8ab4",
       "brief": false
     },
     {
-      "id": "cdd69b70368fc86e",
       "title": "App security updates: Update your Shopify app packages",
-      "url": "https://shopify.dev/changelog/posts/app-security-updates-update-your-shopify-app-packages",
       "published": "2026-12-21T18:00:00+00:00",
+      "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages",
       "source": "Shopify Dev",
       "topic": "Shopify",
       "kind": "Deep read",
       "score": 7,
-      "summary": "Shopify updated its developer guidance. Check the changelog for the API surface, affected versions and rollout details.",
-      "excerpt": "This is our last weekly security roundup before the holidays, so you can focus on finishing the year strong. This…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Shopify's December 21 developer roundup urges app developers to upgrade the official JavaScript, Ruby, PHP and Python packages to their patched versions and redeploy promptly. It also repeats the January 1, 2027 deadline at 11:59 p.m. Eastern for public app expiring offline tokens and network declarations, and relevant custom app network and access requirements.\n\nNon-compliant public apps can lose listing and new installation access. For partner custom apps installed outside the partner organisation, one non-compliant app can prevent new external installations across that organisation. Check the Apps and Partner Health screens in the Dev Dashboard.\n\nThe post also covers January 19 protected customer data changes to REST fulfilment responses, February 1 customer-write permission requirements for order creation, and automatic pausing of inactive merchant custom apps after 180 days.",
+      "aliases": [
+        "https://shopify.dev/changelog/posts/app-security-updates-update-your-shopify-app-packages"
+      ],
+      "id": "9fef80536ab7ef42",
       "brief": false
     },
     {
@@ -283,34 +322,34 @@
       "brief": false
     },
     {
-      "id": "6bb05a02ab70ee60",
       "title": "GPT-Ada is now in private preview for GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "published": "2026-12-21T14:43:59+00:00",
+      "url": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "source": "GitHub Changelog",
       "topic": "Dev tools",
       "kind": "Deep read",
       "score": 6,
-      "summary": "GitHub Changelog published a technical update. Open the original for the details.",
-      "excerpt": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada…",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "GitHub is offering GPT-Ada in a restricted Copilot preview to a selected group of Business and Enterprise customers. The company positions the model for difficult software engineering jobs that take longer than ordinary coding assistance. Participants can select it in Copilot's editor integrations, CLI, cloud agent, app, mobile and web surfaces.\n\nAccess is not included automatically in every Copilot subscription. Administrators of participating organisations manage model permissions, and GitHub says other organisations may contact their account team to express interest. Expansion depends on available capacity and safeguards; the post does not specify general-release timing or pricing.\n\nThis is a concrete availability announcement, separate from the broader OpenAI Voyager research partnership programme.",
+      "aliases": [
+        "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot"
+      ],
+      "id": "6bb05a02ab70ee60",
       "brief": false
     },
     {
-      "id": "9935b53850acd722",
       "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
       "published": "2026-12-21T14:00:00+00:00",
+      "url": "https://openai.com/index/voyager",
       "source": "OpenAI",
       "topic": "AI models",
       "kind": "Release",
       "score": 10,
-      "summary": "OpenAI published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to…",
+      "origin": "editorial",
+      "summary": "OpenAI introduced Voyager, a partnership programme giving selected companies and research organisations early access to capabilities that are still being developed. Its first model is GPT-Ada. The programme involves collaboration on particular partner projects rather than simply selling access to another publicly available model endpoint.\n\nThe launch includes examples from AMD, Shopify, Epic Games and other early partners. A Shopify engineer reports progress on difficult engineering work much faster than previous models, and OpenAI describes an internally used JavaScript engine built by one engineer over two days and still being prepared for production. These are selected early examples and testimonials, not independent comparative benchmarks.\n\nThe announcement invites organisations to express interest. It does not announce general consumer availability or a public GPT-Ada API price.",
+      "id": "9935b53850acd722",
       "discussion": "https://news.ycombinator.com/item?id=50990681",
-      "origin": "automatic",
-      "brief": false
+      "brief": true
     },
     {
       "id": "965b4a0a426fcd68",
@@ -373,19 +412,18 @@
       "brief": false
     },
     {
-      "id": "afb2377f7f434d43",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "published": "2026-12-21T01:58:31+00:00",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "source": "Hacker News",
       "topic": "AI models",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "EY's Work Reimagined survey collected responses from 21,500 full-time employees across more than 70 countries and 19 sectors in August and September 2026. Among respondents, 95% reported workplace AI use and 68% reported daily use, but only 35% said their workflows had been redesigned around it. 58% expect reviewing AI-agent work to require more effort than doing that work themselves.\n\nEmployees in the best-supported group were eight times as likely to report strong organisational performance as the least-supported group. The groups are defined by reported organisational support, however, and the figures are survey associations, not causal estimates of AI-driven productivity or revenue.\n\nFor businesses introducing AI, the research suggests measuring what changes in the overall process, including review time and errors, rather than counting usage alone.",
+      "id": "afb2377f7f434d43",
       "discussion": "https://news.ycombinator.com/item?id=50984235",
-      "origin": "automatic",
-      "brief": false
+      "brief": true
     },
     {
       "id": "cc6ba3c13bfe226c",
@@ -448,19 +486,30 @@
       "brief": false
     },
     {
-      "id": "324818f1b837d9e5",
       "title": "Updating Claude’s constitution",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "source": "Anthropic Releases",
       "topic": "AI models",
       "kind": "Deep read",
       "score": 8,
-      "summary": "Anthropic Releases published a technical update. Open the original for the details.",
-      "excerpt": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "discussion": "",
-      "origin": "automatic",
+      "origin": "editorial",
+      "summary": "Anthropic published the second version of Claude's constitution on December 21. The document describes the behaviour and character the company aims to encourage through training, rather than specifying every action Claude will take. The company says the revision is broadly consistent with its January version, while shortening the text and clarifying parts of the guidance.\n\nOne new area is professional collaboration among autonomous AI agents, including maintaining independent judgment and escalating inappropriate behaviour to humans. Anthropic says the document informs training materials and targeted behavioural examples, but acknowledges that its models do not consistently live up to those aims. The revised constitution is distributed under CC0.\n\nThe publication is a policy and training-goal update; the document alone is not evidence of measurable changes in shipped models.",
+      "id": "324818f1b837d9e5",
       "brief": false
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "topic": "AI models",
+      "kind": "Release",
+      "score": 10,
+      "origin": "editorial",
+      "summary": "Hebbia uses GPT-6.3 Astra in its document-analysis product for investment and deal teams. Its own models first parse and retrieve relevant information from contracts, reports and other files, and Astra then draws conclusions using those extracts. Hebbia reports that some financial analyses previously required roughly nine steps but now take about five.\n\nThe case study describes checking a loan covenant across an original agreement, later amendments and a compliance report, with citations to the relevant terms and figures so a professional can verify the calculation. The result illustrates why retrieval and contextual grounding matter in document-intensive products.\n\nThe figures come from a customer story published by the model provider, with no detailed sample size or independent comparison. Do not interpret fewer steps as a demonstrated 40% reduction in total cost or improved accuracy across all tasks.",
+      "id": "8d12fe1fc95325c9",
+      "brief": true
     },
     {
       "id": "7bcfd617ed679f32",
@@ -473,21 +522,6 @@
       "score": 10,
       "summary": "OpenAI published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
       "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "discussion": "",
-      "origin": "automatic",
-      "brief": false
-    },
-    {
-      "id": "8d12fe1fc95325c9",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published": "2026-12-21T00:00:00+00:00",
-      "source": "OpenAI",
-      "topic": "AI models",
-      "kind": "Release",
-      "score": 10,
-      "summary": "OpenAI published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
-      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "discussion": "",
       "origin": "automatic",
       "brief": false
@@ -613,19 +647,18 @@
       "brief": false
     },
     {
-      "id": "49611ffbc6911667",
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "published": "2026-12-20T07:48:49+00:00",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News",
       "topic": "Dev tools",
       "kind": "Discussion",
       "score": 9,
-      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
-      "excerpt": "",
+      "origin": "editorial",
+      "summary": "TypeScript 7.1 introduces Content Mappers, a compiler plugin interface for non-TypeScript files. Colin McDonnell demonstrates type-checking imports from SQL, TOML and Vue files without maintaining separate generated declaration files. A mapper runs an external process and returns a virtual TypeScript representation of the imported file, which the compiler and editor can use.\n\nThis could simplify the development experience for schema-driven integrations and frontend frameworks, where separate generation or specialised type-checking tools have traditionally been required. Mappers handle static checking and diagnostics, not JavaScript emission or runtime file loading. A corresponding bundler or runtime integration may still be needed.\n\nThe feature is part of Microsoft's TypeScript 7.1 release. Check the official compiler documentation and framework integration status before replacing an existing build pipeline.",
+      "id": "49611ffbc6911667",
       "discussion": "https://news.ycombinator.com/item?id=50974454",
-      "origin": "automatic",
-      "brief": false
+      "brief": true
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -683,7 +716,7 @@
       "summary": "A project called MITNC-1.0 published an MIT-style licence that explicitly excludes Anthropic and certain affiliated or Anthropic-operated uses. It is a response to Anthropic’s announced restrictions on using its next Claude Opus for LLM pretraining research. The project proposes restrictions across materials such as code, documentation and datasets, not just a crawler preference.\n\nThe authors describe it as source-available rather than open source under the Open Source Definition, precisely because it excludes a named organisation. That distinction matters when a project expects standard open-source dependency policies to apply. Publication of the licence does not establish that it has been adopted broadly, that its terms are enforceable in any given case, or that adding it would technically prevent copying or training.",
       "id": "da8a37e0b4973d67",
       "discussion": "https://news.ycombinator.com/item?id=50966598",
-      "brief": true
+      "brief": false
     },
     {
       "id": "5e63ddd64ea6a6dd",
@@ -1131,7 +1164,7 @@
       "summary": "Dive Makeup is an open-source Go desktop app that aims to give spoken guidance and point to things on screen. The project positions it as a Skydive alternative for macOS 14 and later, Windows and Linux, with support for using your own model provider or an Ollama model. The public repo describes tutor mode as read-only by default; automated changes are separate and require opt-in.\n\nThe useful distinction is that an assistant can point to a setting while you remain in control of the keyboard, rather than acting on your behalf. Platform support and the roughly 30 MB footprint are project claims. This isn't an independent privacy or reliability assessment; check which provider receives screen context before using it with client work.",
       "id": "2a26ba02543d4e69",
       "discussion": "https://news.ycombinator.com/item?id=50947359",
-      "brief": true
+      "brief": false
     },
     {
       "title": "NVIDIA finds Arabic prompts improved Arabic speech transcription",
@@ -1311,7 +1344,7 @@
       "action": "Open the interactive demo and vary the rim reference. Look at which geometry checks could be reproduced independently.",
       "related": "https://tools.simonwillison.net/fits-in-grand-canyon",
       "id": "872a8b929c87769b",
-      "brief": true
+      "brief": false
     },
     {
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
@@ -1462,7 +1495,7 @@
         "https://shopify.dev/changelog/translations-can-record-their-source"
       ],
       "id": "90be5862f792aa8e",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Shopify lets apps manage Events subscriptions shop by shop",
