@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T05:26:23+00:00",
+  "checkedAt": "2026-12-25T05:27:05+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -47,7 +47,7 @@
       "name": "GitHub Changelog",
       "home": "https://github.blog/changelog/",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Shopify Dev",
@@ -87,6 +87,81 @@
     }
   ],
   "stories": [
+    {
+      "id": "8fa5dc6547451b69",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "published": "2026-12-24T22:58:15+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 6,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "99c1cc26f3ee8195",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "published": "2026-12-24T20:02:13+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 10,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51042083",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "fcd30b53b6d5085b",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "published": "2026-12-24T19:35:18+00:00",
+      "source": "GitHub Changelog",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 5,
+      "summary": "GitHub Changelog published a technical update. Open the original for the details.",
+      "excerpt": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "fd1d71762ddf5bd1",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "published": "2026-12-24T12:47:51+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 10,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51036911",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "fd9eeb21f7a3e12f",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "published": "2026-12-24T11:33:09+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51036170",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "cf480c31f40ebb28",
       "title": "Claude Code v2.1.358",
@@ -159,6 +234,21 @@
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=51027707",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "12e8114589503195",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "published": "2026-12-23T19:17:45+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51027595",
       "origin": "automatic",
       "brief": false
     },
@@ -774,7 +864,7 @@
       "origin": "editorial",
       "summary": "Shopify updated its embedded analytics components to version 1.1 on December 21. Apps using analytics-ui-1.js receive the changes automatically. A new date picker supports calendar ranges, presets and comparison periods, while the new metric card can display data calculated by the app itself, without requiring ShopifyQL.\n\nThe update also adds shopify.shopifyQL.updateQuery() for changing date ranges and other query clauses. Wait until analytics reports availability before calling it. The metrics bar exposes selected ranges directly, reducing the need to translate preset names manually. Card styling, startup retries and accessibility have also improved.\n\nApps using analytics-ui.js or analytics-ui-1.0.js stay on 1.0. Developers adopting the new components should update @shopify/analytics-ui-types to the matching 1.1 release and test custom cards and comparison periods.",
       "id": "9f2615639078ca5b",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Datasette Files (Datasette Advent Day 21)",
@@ -903,6 +993,21 @@
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=50992330",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "b21eeaaa71bef336",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "published": "2026-12-21T14:59:51+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=50991550",
       "origin": "automatic",
       "brief": false
     },
@@ -2123,7 +2228,7 @@
       "why": "This is closer to a scientific research pipeline than a chatbot; watch how many catalogue entries become independently reproduced results.",
       "discussion": "https://news.ycombinator.com/item?id=50938868",
       "id": "699859a80f98f8df",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Shopify adds translation provenance to the 2027-01 Admin API",
@@ -2140,7 +2245,7 @@
         "https://shopify.dev/changelog/translations-can-record-their-source"
       ],
       "id": "90be5862f792aa8e",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Shopify lets apps manage Events subscriptions shop by shop",
@@ -2578,7 +2683,7 @@
       "why": "Look for this in merchandising apps, feed builders and admin reports that distinguish collections by their source.",
       "action": "Find the field and filter in code and saved queries. Replace the assumption with the conditions the feature actually needs, then test with a manually adjusted rule-based collection.",
       "id": "4fa379dd279e5d25",
-      "brief": true
+      "brief": false
     },
     {
       "title": "New STORE_CREDIT_PAYMENT_FAILED error code for subscription billing attempts",
@@ -2765,7 +2870,7 @@
       "action": "Prototype one low-privilege integration, with separately scoped preview access. Local development does not perform real request signing.",
       "related": "https://developers.cloudflare.com/workers/configuration/federated-credentials/",
       "id": "e0b820f12fcf6e8d",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Anthropic and Arm are extending a standard for device control",
@@ -2781,7 +2886,7 @@
       "action": "If exploring this, pick a device that already solves a physical job and test one supervised operator interaction first.",
       "related": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
       "id": "cf141fdc12f8c7b1",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
