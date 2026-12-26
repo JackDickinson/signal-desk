@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T05:27:05+00:00",
+  "checkedAt": "2026-12-26T05:25:58+00:00",
   "sources": [
     {
       "name": "OpenAI",
@@ -83,10 +83,115 @@
       "name": "Hacker News",
       "home": "https://news.ycombinator.com/",
       "status": "ok",
-      "count": 47
+      "count": 39
     }
   ],
   "stories": [
+    {
+      "id": "6cd86eead6df6077",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "published": "2026-12-26T05:10:47+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 6,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "1259f653ad5863e4",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "published": "2026-12-25T19:58:31+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51053188",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "62f77d4ddf9d91aa",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "published": "2026-12-25T15:49:54+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51050669",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "6808078777b57734",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "published": "2026-12-25T15:45:33+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Deep read",
+      "score": 5,
+      "summary": "Simon Willison published a technical update. Open the original for the details.",
+      "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "977dd5f6b313084e",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "published": "2026-12-25T15:34:21+00:00",
+      "source": "Hacker News",
+      "topic": "AI models",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51050528",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "8561ce065e3cd2a9",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "published": "2026-12-25T13:35:44+00:00",
+      "source": "Hacker News",
+      "topic": "Dev tools",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51049398",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "ab31e03bd1d23021",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "published": "2026-12-25T11:31:54+00:00",
+      "source": "Simon Willison",
+      "topic": "Dev tools",
+      "kind": "Release",
+      "score": 7,
+      "summary": "Simon Willison published a product or platform update. Check the announcement for availability, prerequisites and what actually shipped.",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new…",
+      "discussion": "",
+      "origin": "automatic",
+      "brief": false
+    },
     {
       "id": "8fa5dc6547451b69",
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -159,6 +264,21 @@
       "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
       "excerpt": "",
       "discussion": "https://news.ycombinator.com/item?id=51036170",
+      "origin": "automatic",
+      "brief": false
+    },
+    {
+      "id": "f46febfc29e20fc7",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "published": "2026-12-24T08:12:25+00:00",
+      "source": "Hacker News",
+      "topic": "Dev tools",
+      "kind": "Discussion",
+      "score": 9,
+      "summary": "The Hacker News community is discussing this story. Open the original for evidence and the comments for practitioner reactions.",
+      "excerpt": "",
+      "discussion": "https://news.ycombinator.com/item?id=51034783",
       "origin": "automatic",
       "brief": false
     },
@@ -851,7 +971,7 @@
         "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot"
       ],
       "id": "12900a1e3ba9b8f1",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Analytics UI 1.1: ShopifyQL date picker, custom metric cards, and query updates",
@@ -905,7 +1025,7 @@
       "origin": "editorial",
       "summary": "Claude Code 2.1.354 adds Claude Opus and Sonnet 5.6 as defaults on many plans and providers, with advertised one-million-token contexts. The release lists Opus at $4 input and $20 output per million tokens, and Sonnet at $2 and $10 respectively. Existing saved 5.5 selections may move to 5.6; previous effort and compaction preferences do not automatically carry across.\n\nEnterprise rollout is admin-controlled and the available model can differ by provider and region. Opus 5.6 generally requires data retention unless the organisation has confirmed zero retention; check the approved model policy before changing a work account. The release also introduces connector file transfers with first-use confirmation and additional user-controlled sandbox filesystem prompts.\n\nCheck your selected model, quota and data policy rather than assuming the same settings behave identically after updating.",
       "id": "1609549fe24c1d29",
-      "brief": false
+      "brief": true
     },
     {
       "id": "b9ccceb15a6d9094",
@@ -949,7 +1069,7 @@
         "https://shopify.dev/changelog/posts/app-security-updates-update-your-shopify-app-packages"
       ],
       "id": "9fef80536ab7ef42",
-      "brief": false
+      "brief": true
     },
     {
       "id": "52890464b930b8e6",
@@ -1537,7 +1657,7 @@
       "origin": "editorial",
       "summary": "Shopify refreshed the Polaris 2.1 release candidate with numeric and single-currency money filters, support for showing only selected rows in more table setups, and a retry state when list filter values fail to load. Existing apps using the RC build receive the changes on refresh; the release notes also cover the `@shopify/polaris-types@next` package. This is still a release candidate, not a stable-release announcement.\n\nProgrammatic date picker changes now emit non-bubbling events so an enclosing App Bridge save bar does not treat server-populated values as merchant edits; user selections still bubble. Shopify also fixed React 18 hydration warnings for event handler props and says invalid events work on React 18 and 19. Recheck dates, discard/reset and table selections on an embedded app already running the RC.",
       "id": "a6d48510c5e02ad0",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Datasette links public data search directly to table import",
@@ -1658,7 +1778,7 @@
         "https://shopify.dev/changelog/write_market_metafields-scope-restricted-to-app-owned-market-metafields"
       ],
       "id": "121106b69782a68e",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Shopify adds last-updated timestamps to three inventory objects",
@@ -1690,7 +1810,7 @@
         "https://shopify.dev/changelog/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields"
       ],
       "id": "0a1a470847c21579",
-      "brief": false
+      "brief": true
     },
     {
       "title": "Shopify exposes bin-level stock and physical counts",
@@ -2094,7 +2214,7 @@
       "action": "Open the interactive demo and vary the rim reference. Look at which geometry checks could be reproduced independently.",
       "related": "https://tools.simonwillison.net/fits-in-grand-canyon",
       "id": "872a8b929c87769b",
-      "brief": true
+      "brief": false
     },
     {
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
@@ -2171,7 +2291,7 @@
       "action": "Read the trust boundaries before interpreting a claim of end-to-end correctness.",
       "discussion": "https://news.ycombinator.com/item?id=50953345",
       "id": "496e24f305498e1d",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Claude Code v2.1.352",
@@ -2228,7 +2348,7 @@
       "why": "This is closer to a scientific research pipeline than a chatbot; watch how many catalogue entries become independently reproduced results.",
       "discussion": "https://news.ycombinator.com/item?id=50938868",
       "id": "699859a80f98f8df",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Shopify adds translation provenance to the 2027-01 Admin API",
@@ -2245,7 +2365,7 @@
         "https://shopify.dev/changelog/translations-can-record-their-source"
       ],
       "id": "90be5862f792aa8e",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Shopify lets apps manage Events subscriptions shop by shop",
@@ -2414,7 +2534,7 @@
       "related": "https://epoch.ai/data/benchmark-reviews-documentation/included-benchmarks",
       "discussion": "https://news.ycombinator.com/item?id=50948647",
       "id": "259b49d0f833a9c1",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Shopify patches official JavaScript app packages",
@@ -2429,7 +2549,7 @@
       "why": "A version in package.json is not necessarily the version currently deployed. Prioritise client-facing apps and check the lockfile and deployed image.",
       "action": "Patch affected versions and run your normal authentication, session, proxy and webhook checks where those features are used.",
       "id": "43ad5750f55f7877",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Shopify corrects cart discount inputs for Functions",
@@ -2444,7 +2564,7 @@
       "why": "A workaround that corrected the old input can produce a new error as soon as the API version is upgraded.",
       "action": "Pair the version bump with removing affected workarounds. Test bundles, split quantities and fixed discounts against actual checkout totals.",
       "id": "03295cefc443f129",
-      "brief": true
+      "brief": false
     },
     {
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
